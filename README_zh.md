@@ -7,6 +7,7 @@
 
 **公开的混凝土抗压强度记录：跨数据集去重，逐行追溯到来源。**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24637120.svg)](https://doi.org/10.5281/zenodo.24637120)
 [![Licence: CC BY-NC 4.0](https://img.shields.io/badge/licence-CC%20BY--NC%204.0-lightgrey)](LICENSE.md)
 [![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
@@ -119,12 +120,14 @@ HPC 1,020 · 泡沫 34 · 其他 1,597。30.0% 的独立试验能追到论文。
   title        = {{ConcreteBench}: Public Concrete Compressive-Strength Records, De-duplicated and Traced to Their Sources},
   year         = {2026},
   version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24637121},
   howpublished = {\url{https://github.com/Elwyn921/ConcreteBench}},
   note         = {Dataset, CC BY-NC 4.0}
 }
 ```
 
-同时请署名所用行背后的原 deposit：`cb.cite(tests)` 返回每个 deposit 的署名文本和许可（即 `data/deposits.csv` 的 `attribution_text` 列）。[CITATION.cff](CITATION.cff) 是同一份元数据（GitHub 上的 "Cite this repository"）。
+同时请署名所用行背后的原 deposit：`cb.cite(tests)` 返回每个 deposit 的署名文本和许可（即 `data/deposits.csv` 的 `attribution_text` 列）。[CITATION.cff](CITATION.cff) 是同一份元数据（GitHub 上的 "Cite this repository"）。1.0.0 版的 DOI 是 [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121)；顶部徽章里的 DOI 始终指向最新版本。
 
 ## 许可
 

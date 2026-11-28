@@ -7,6 +7,7 @@
 
 **Public concrete compressive-strength records, de-duplicated across datasets and traced row by row to their sources.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24637120.svg)](https://doi.org/10.5281/zenodo.24637120)
 [![Licence: CC BY-NC 4.0](https://img.shields.io/badge/licence-CC%20BY--NC%204.0-lightgrey)](LICENSE.md)
 [![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
@@ -123,6 +124,8 @@ later version, together with the accompanying paper ([CHANGELOG.md](CHANGELOG.md
   title        = {{ConcreteBench}: Public Concrete Compressive-Strength Records, De-duplicated and Traced to Their Sources},
   year         = {2026},
   version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24637121},
   howpublished = {\url{https://github.com/Elwyn921/ConcreteBench}},
   note         = {Dataset, CC BY-NC 4.0}
 }
@@ -130,6 +133,7 @@ later version, together with the accompanying paper ([CHANGELOG.md](CHANGELOG.md
 
 Please also credit the original deposits behind the rows you use: `cb.cite(tests)` returns the attribution text and
 licence of each (`attribution_text` in `data/deposits.csv`). Same metadata: [CITATION.cff](CITATION.cff).
+DOI of release 1.0.0: [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121); the DOI in the badge above always points to the latest release.
 
 ## Licence
 
