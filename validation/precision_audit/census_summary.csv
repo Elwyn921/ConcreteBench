@@ -1,0 +1,11 @@
+stratum,correct,uncertain,n,mismerge_rate,uncertain_rate
+S1_strict_exact,6494,0,6494,0.0,0.0
+S2_strict_round,742,0,742,0.0,0.0
+S3_relaxed,503,128,631,0.0,0.2029
+S4_relaxed_scm_conflict,139,0,139,0.0,0.0
+S5_const_ratio,116,0,116,0.0,0.0
+S6_age_imputed,279,33,312,0.0,0.1058
+S7_within_source,2168,0,2168,0.0,0.0
+S8_pointer_gp2,129,4,133,0.0,0.0301
+S9_const_ratio_noage,161,6,167,0.0,0.0359
+ALL,10731,171,10902,0.0,0.0157

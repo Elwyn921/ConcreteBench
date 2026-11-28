@@ -1,0 +1,243 @@
+obs_cluster,stratum,n_members,verdict,reason
+OC016580,S1_strict_exact,3,correct,exact copy
+OC003205,S1_strict_exact,2,correct,exact copy
+OC002949,S1_strict_exact,2,correct,exact copy
+OC017783,S1_strict_exact,3,correct,exact copy
+OC004018,S1_strict_exact,2,correct,exact copy
+OC016688,S1_strict_exact,3,correct,exact copy
+OC001740,S1_strict_exact,2,correct,exact copy
+OC027289,S1_strict_exact,4,correct,column swap/drop inside established lineage (K matches 152): 
+OC005764,S1_strict_exact,2,correct,exact copy
+OC019257,S1_strict_exact,4,correct,exact copy
+OC017689,S1_strict_exact,2,correct,exact copy
+OC017404,S1_strict_exact,3,correct,exact copy
+OC017506,S1_strict_exact,2,correct,exact copy
+OC017105,S1_strict_exact,2,correct,exact copy
+OC019578,S1_strict_exact,2,correct,exact copy
+OC017120,S1_strict_exact,2,correct,exact copy
+OC039984,S1_strict_exact,3,correct,exact copy
+OC039905,S1_strict_exact,3,correct,exact copy
+OC019244,S1_strict_exact,3,correct,exact copy
+OC016356,S1_strict_exact,3,correct,exact copy
+OC039716,S1_strict_exact,3,correct,exact copy
+OC003136,S1_strict_exact,2,correct,exact copy
+OC003511,S1_strict_exact,2,correct,exact copy
+OC003276,S1_strict_exact,2,correct,exact copy
+OC019052,S1_strict_exact,3,correct,exact copy
+OC016481,S1_strict_exact,2,correct,exact copy
+OC039987,S1_strict_exact,3,correct,exact copy
+OC027817,S1_strict_exact,3,correct,"column swap/drop inside established lineage (K matches 137): limestone,inert_filler"
+OC008450,S1_strict_exact,2,correct,exact copy
+OC003872,S1_strict_exact,2,correct,exact copy
+OC008573,S2_strict_round,6,correct,exact copy
+OC038724,S2_strict_round,4,correct,exact copy
+OC002973,S2_strict_round,3,correct,exact copy
+OC038315,S2_strict_round,4,correct,exact copy
+OC038527,S2_strict_round,3,correct,exact copy
+OC008164,S2_strict_round,6,correct,column swap/drop inside established lineage (K matches 53): sp
+OC038189,S2_strict_round,3,correct,exact copy
+OC038628,S2_strict_round,3,correct,exact copy
+OC002976,S2_strict_round,3,correct,exact copy
+OC008272,S2_strict_round,7,correct,exact copy
+OC038073,S2_strict_round,3,correct,exact copy
+OC038709,S2_strict_round,4,correct,exact copy
+OC038705,S2_strict_round,4,correct,exact copy
+OC038107,S2_strict_round,3,correct,exact copy
+OC038267,S2_strict_round,4,correct,exact copy
+OC008143,S2_strict_round,7,correct,exact copy
+OC002969,S2_strict_round,3,correct,exact copy
+OC038728,S2_strict_round,4,correct,exact copy
+OC038226,S2_strict_round,4,correct,exact copy
+OC038197,S2_strict_round,3,correct,exact copy
+OC004226,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg"
+OC010865,S3_relaxed,3,correct,"column swap/drop inside established lineage (K matches 48): coarse_agg,fine_agg"
+OC004082,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg"
+OC001002,S3_relaxed,2,correct,column swap/drop inside established lineage (K matches 50): sp
+OC004186,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg"
+OC008147,S3_relaxed,11,correct,exact copy
+OC039449,S3_relaxed,4,correct,column swap/drop inside established lineage (K matches 23): 
+OC006211,S3_relaxed,2,uncertain,"K equal, columns differ (coarse_agg,fine_agg), weak lineage (K matches 9)"
+OC001026,S3_relaxed,2,correct,column swap/drop inside established lineage (K matches 50): sp
+OC001030,S3_relaxed,2,correct,column swap/drop inside established lineage (K matches 50): sp
+OC004060,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg"
+OC052100,S3_relaxed,2,uncertain,"K equal, columns differ (coarse_agg,fine_agg), weak lineage (K matches 8)"
+OC027820,S3_relaxed,7,correct,"column swap/drop inside established lineage (K matches 152): limestone,inert_filler"
+OC017068,S3_relaxed,2,correct,column swap/drop inside established lineage (K matches 2872): sp
+OC001032,S3_relaxed,2,correct,column swap/drop inside established lineage (K matches 50): sp
+OC004228,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg"
+OC010870,S3_relaxed,3,correct,column swap/drop inside established lineage (K matches 48): fine_agg
+OC002616,S3_relaxed,6,correct,column swap/drop inside established lineage (K matches 36): sp
+OC004108,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg"
+OC035098,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 45): coarse_agg,fine_agg"
+OC008245,S3_relaxed,12,correct,exact copy
+OC026928,S3_relaxed,2,correct,column swap/drop inside established lineage (K matches 152): inert_filler
+OC008633,S3_relaxed,3,uncertain,"K equal, columns differ (coarse_agg), weak lineage (K matches 0)"
+OC004132,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg"
+OC035430,S3_relaxed,4,correct,column swap/drop inside established lineage (K matches 137): sp
+OC039917,S3_relaxed,7,correct,exact copy
+OC004033,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg"
+OC002628,S3_relaxed,6,correct,column swap/drop inside established lineage (K matches 36): sp
+OC004062,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg"
+OC004054,S3_relaxed,2,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg"
+OC003755,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002063,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC003734,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003749,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003758,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002111,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC038058,S4_relaxed_scm_conflict,4,correct,exact copy
+OC002090,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC003756,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002066,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC003757,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003801,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002104,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC002114,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC003803,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002087,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC003736,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003787,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002088,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC003751,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002099,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC003802,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002101,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC002062,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC003762,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003743,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003807,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002089,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC016068,S4_relaxed_scm_conflict,2,correct,"column swap/drop inside established lineage (K matches 81): calcined_clay,sp,coarse_agg,fine_agg"
+OC003784,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003764,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003748,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002076,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC003767,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003809,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003814,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC039383,S4_relaxed_scm_conflict,4,correct,column swap/drop inside established lineage (K matches 23): other_scm
+OC003746,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC003768,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler"
+OC002086,S4_relaxed_scm_conflict,3,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm"
+OC003216,S5_const_ratio,4,correct,exact copy
+OC003266,S5_const_ratio,4,correct,exact copy
+OC057228,S5_const_ratio,3,correct,converted copy x0.9620
+OC003246,S5_const_ratio,8,correct,exact copy
+OC003302,S5_const_ratio,4,correct,exact copy
+OC003264,S5_const_ratio,4,correct,exact copy
+OC003248,S5_const_ratio,4,correct,exact copy
+OC003228,S5_const_ratio,4,correct,exact copy
+OC050198,S5_const_ratio,2,correct,converted copy x0.9143
+OC009652,S5_const_ratio,3,correct,converted copy x1.1765
+OC003243,S5_const_ratio,8,correct,exact copy
+OC003240,S5_const_ratio,8,correct,exact copy
+OC009816,S5_const_ratio,3,correct,converted copy x1.1765
+OC003214,S5_const_ratio,4,correct,exact copy
+OC057522,S5_const_ratio,2,correct,converted copy x0.9620
+OC057523,S5_const_ratio,2,correct,converted copy x0.9620
+OC003257,S5_const_ratio,4,correct,exact copy
+OC057519,S5_const_ratio,2,correct,converted copy x0.9620
+OC009810,S5_const_ratio,3,correct,converted copy x1.1765
+OC003226,S5_const_ratio,4,correct,exact copy
+OC057307,S5_const_ratio,3,correct,converted copy x0.9620
+OC009654,S5_const_ratio,3,correct,converted copy x1.1765
+OC003210,S5_const_ratio,4,correct,exact copy
+OC009801,S5_const_ratio,3,correct,converted copy x1.1765
+OC003206,S5_const_ratio,4,correct,exact copy
+OC003281,S5_const_ratio,4,correct,exact copy
+OC057515,S5_const_ratio,2,correct,converted copy x0.9620
+OC003202,S5_const_ratio,4,correct,exact copy
+OC039633,S5_const_ratio,3,correct,column swap/drop inside established lineage (K matches 23): 
+OC003289,S5_const_ratio,4,correct,exact copy
+OC009798,S5_const_ratio,3,correct,converted copy x1.1765
+OC003296,S5_const_ratio,4,correct,exact copy
+OC003224,S5_const_ratio,4,correct,exact copy
+OC003250,S5_const_ratio,4,correct,exact copy
+OC057315,S5_const_ratio,3,correct,converted copy x0.9620
+OC057249,S5_const_ratio,3,correct,converted copy x0.9620
+OC003262,S5_const_ratio,4,correct,exact copy
+OC057229,S5_const_ratio,3,correct,converted copy x0.9620
+OC003244,S5_const_ratio,8,correct,exact copy
+OC003209,S5_const_ratio,4,correct,exact copy
+OC026697,S6_age_imputed,2,correct,exact copy
+OC002141,S6_age_imputed,6,correct,column swap/drop inside established lineage (K matches 20): fine_agg
+OC008318,S6_age_imputed,7,uncertain,"K equal, columns differ (fly_ash,sp), weak lineage (K matches 0)"
+OC026604,S6_age_imputed,2,correct,exact copy
+OC026617,S6_age_imputed,2,correct,exact copy
+OC067807,S6_age_imputed,7,correct,exact copy
+OC038812,S6_age_imputed,8,correct,exact copy
+OC002042,S6_age_imputed,4,correct,exact copy
+OC026712,S6_age_imputed,2,correct,exact copy
+OC038423,S6_age_imputed,4,correct,exact copy
+OC008189,S6_age_imputed,2,uncertain,"K equal, columns differ (sp), weak lineage (K matches 0)"
+OC026731,S6_age_imputed,2,correct,exact copy
+OC026627,S6_age_imputed,2,correct,exact copy
+OC001736,S6_age_imputed,4,correct,exact copy
+OC038755,S6_age_imputed,4,correct,exact copy
+OC038754,S6_age_imputed,8,correct,exact copy
+OC038752,S6_age_imputed,7,correct,exact copy
+OC026645,S6_age_imputed,2,correct,exact copy
+OC026616,S6_age_imputed,2,correct,exact copy
+OC026672,S6_age_imputed,2,correct,exact copy
+OC026698,S6_age_imputed,2,correct,exact copy
+OC026688,S6_age_imputed,2,correct,exact copy
+OC026644,S6_age_imputed,2,correct,exact copy
+OC038847,S6_age_imputed,4,correct,exact copy
+OC014268,S6_age_imputed,2,correct,exact copy
+OC029979,S7_within_source,2,correct,exact copy
+OC055837,S7_within_source,2,correct,exact copy
+OC052647,S7_within_source,2,correct,exact copy
+OC053572,S7_within_source,2,correct,exact copy
+OC013162,S7_within_source,3,correct,exact copy
+OC054135,S7_within_source,3,correct,exact copy
+OC053345,S7_within_source,3,correct,exact copy
+OC069000,S7_within_source,3,correct,exact copy
+OC054228,S7_within_source,3,correct,exact copy
+OC053485,S7_within_source,8,correct,exact copy
+OC055831,S7_within_source,2,correct,exact copy
+OC052007,S7_within_source,2,correct,exact copy
+OC053611,S7_within_source,3,correct,exact copy
+OC069165,S7_within_source,4,correct,exact copy
+OC013847,S7_within_source,4,correct,exact copy
+OC055812,S7_within_source,2,correct,exact copy
+OC053504,S7_within_source,3,correct,exact copy
+OC068921,S7_within_source,4,correct,exact copy
+OC010395,S7_within_source,2,correct,exact copy
+OC043065,S7_within_source,2,correct,exact copy
+OC013034,S7_within_source,2,correct,exact copy
+OC014746,S7_within_source,2,correct,exact copy
+OC053753,S7_within_source,2,correct,exact copy
+OC051847,S7_within_source,2,correct,exact copy
+OC025561,S7_within_source,2,correct,exact copy
+OC057495,S8_pointer_gp2,2,correct,builder pointer (same observation)
+OC057156,S8_pointer_gp2,2,correct,builder pointer (same observation)
+OC053505,S8_pointer_gp2,12,correct,exact copy
+OC057483,S8_pointer_gp2,2,correct,builder pointer (same observation)
+OC057466,S8_pointer_gp2,2,correct,builder pointer (same observation)
+OC057210,S8_pointer_gp2,2,correct,builder pointer (same observation)
+OC057615,S8_pointer_gp2,2,correct,builder pointer (same observation)
+OC057494,S8_pointer_gp2,2,correct,builder pointer (same observation)
+OC053695,S8_pointer_gp2,6,correct,exact copy
+OC057546,S8_pointer_gp2,2,correct,builder pointer (same observation)
+OC057435,S8_pointer_gp2,2,correct,builder pointer (same observation)
+OC057416,S8_pointer_gp2,2,correct,builder pointer (same observation)
+OC001806,S9_const_ratio_noage,5,correct,exact copy
+OC004654,S9_const_ratio_noage,3,uncertain,"K equal, columns differ (coarse_agg,fine_agg), weak lineage (K matches 4)"
+OC026713,S9_const_ratio_noage,3,correct,exact copy
+OC002130,S9_const_ratio_noage,4,correct,exact copy
+OC002044,S9_const_ratio_noage,7,uncertain,"K equal, columns differ (sp), weak lineage (K matches 3)"
+OC003999,S9_const_ratio_noage,3,correct,exact copy
+OC026707,S9_const_ratio_noage,3,correct,exact copy
+OC000913,S9_const_ratio_noage,2,correct,"converted copy, age-less side x0.8500"
+OC002164,S9_const_ratio_noage,4,correct,exact copy
+OC002054,S9_const_ratio_noage,4,correct,exact copy
+OC005075,S9_const_ratio_noage,2,correct,"converted copy, age-less side x0.8500"
+OC002138,S9_const_ratio_noage,4,correct,exact copy
+OC004008,S9_const_ratio_noage,3,correct,exact copy
+OC002461,S9_const_ratio_noage,3,correct,exact copy
+OC001196,S9_const_ratio_noage,2,correct,"converted copy, age-less side x0.8500"
+OC002070,S9_const_ratio_noage,5,correct,exact copy
+OC000937,S9_const_ratio_noage,2,correct,"converted copy, age-less side x0.8500"
+OC000945,S9_const_ratio_noage,2,correct,"converted copy, age-less side x0.8500"
+OC002311,S9_const_ratio_noage,3,correct,exact copy
+OC004005,S9_const_ratio_noage,3,correct,exact copy

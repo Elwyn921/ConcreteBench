@@ -1,0 +1,6 @@
+bucket,link_type,rows
+cross_copy,age_imputed_relaxed,3
+cross_copy,age_imputed_strict,46
+cross_copy,lineage_relaxed,10
+cross_copy,strict_exact,64
+pointer,pointer_dd62_v3_v2,2

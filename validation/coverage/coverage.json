@@ -1,0 +1,37 @@
+{
+ "countries_in_independent_tests": 61,
+ "share_tests_with_country": 0.152,
+ "share_rows_with_specimen_shape": 0.345,
+ "share_tests_with_specimen_shape": 0.289,
+ "share_tests_with_specimen_size": 0.247,
+ "specimen_shape_counts_tests": {
+  "not recorded": 48293,
+  "cube": 12769,
+  "cylinder": 6658,
+  "prism": 215,
+  "other_AR": 32
+ },
+ "plant_or_field": {
+  "sources": {
+   "V3::MENDELEY_9jds3s6bp6_v1": "field (Sudan site cubes)",
+   "DL1029::ZENODO_23438204": "ready-mix plant trial batches (Sardone)"
+  },
+  "rows": 7932,
+  "share_rows": 0.0902,
+  "independent_tests": 7805,
+  "share_tests": 0.1148
+ },
+ "lab_reports_of_commercial_mixes": {
+  "sources": {
+   "DL1027::MENDELEY_gp2nvxn6zg_v1": "commercial mix-design lab reports (Sudan UofK)"
+  },
+  "rows": 3364,
+  "share_rows": 0.0383,
+  "independent_tests": 1208,
+  "share_tests": 0.0178
+ },
+ "families_spanning_ge2_public_deposits_single_link": 7,
+ "families_spanning_ge3_public_deposits_single_link": 5,
+ "families_spanning_ge2_public_deposits_hub_non_transitive": 11,
+ "families_spanning_ge3_public_deposits_hub_non_transitive": 8
+}

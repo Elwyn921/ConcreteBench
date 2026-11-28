@@ -1,0 +1,4 @@
+# Keep the release files byte-identical to SHA256SUMS on every platform (no line-ending conversion on checkout).
+data/** -text
+SHA256SUMS -text
+LICENSES/** -text

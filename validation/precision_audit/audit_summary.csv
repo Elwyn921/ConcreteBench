@@ -1,0 +1,11 @@
+stratum,population_clusters,sampled,correct,mismerge,uncertain,cp95_upper_mismerge,cp95_upper_mismerge_plus_uncertain,weighted_mismerge_rate,weighted_cp95_upper_mismerge,weighted_cp95_upper_mismerge_plus_uncertain,pooled_unweighted_cp95_upper
+S1_strict_exact,6494,30,30,0,0,0.116,0.116,,,,
+S2_strict_round,742,20,20,0,0,0.168,0.168,,,,
+S3_relaxed,631,30,27,0,3,0.116,0.265,,,,
+S4_relaxed_scm_conflict,139,40,40,0,0,0.088,0.088,,,,
+S5_const_ratio,116,40,40,0,0,0.088,0.088,,,,
+S6_age_imputed,312,25,23,0,2,0.137,0.26,,,,
+S7_within_source,2168,25,25,0,0,0.137,0.137,,,,
+S8_pointer_gp2,133,12,12,0,0,0.265,0.265,,,,
+S9_const_ratio_noage,167,20,18,0,2,0.168,0.317,,,,
+ALL (population-weighted),10902,242,235,0,7,,,0.0,0.1263,0.1407,0.0151

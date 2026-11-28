@@ -1,0 +1,25 @@
+# build intermediates and non-public build inputs (never commit)
+work/
+build_inputs/
+
+# Python (packaging output of `pip install .` goes to build/lib and build/bdist.*)
+__pycache__/
+*.egg-info/
+build/lib/
+build/bdist.*/
+dist/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# local environment and editor files
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+
+# outputs of the example commands
+cleaned.parquet

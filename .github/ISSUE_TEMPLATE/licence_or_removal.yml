@@ -1,0 +1,35 @@
+name: Licence or removal request
+description: Correct licence information, or ask for a source's rows to be withdrawn.
+title: "[licence] "
+labels: ["licence"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If you are the author or rights holder of a source, you can ask for its licence information to be corrected or for its rows to be withdrawn (to lineage only, or entirely) in the next release.
+  - type: input
+    id: deposit
+    attributes:
+      label: deposit_id
+      description: As listed in `data/deposits.csv`.
+      placeholder: ZENODO_0000000
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - Correct the licence information
+        - Withdraw the values (keep identifiers and lineage)
+        - Remove the source entirely
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason and evidence
+      description: For example a link to the current licence of the deposit, or your relation to the source.
+    validations:
+      required: true

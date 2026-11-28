@@ -1,0 +1,56 @@
+# Changelog
+
+All notable changes to ConcreteBench are recorded here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and release numbers follow MAJOR.MINOR.PATCH.
+
+## [1.0.0] - 2026-11-28
+
+First public release.
+
+### Data
+
+- 87,918 rows of concrete compressive-strength records from 81 public deposits (74 core-tier, 3 extension-tier and 4
+  lineage-only deposits), forming 69,255 independent tests. 101 columns: mix proportions in kg/m³, age and strength as
+  reported, provenance (deposit, original file, sheet, row), lineage (observation cluster, representative, link type,
+  source cluster, paper-level source), the licence tier of the source deposit, 28 flags and the implied aggregate
+  density.
+- Files: `records_core` and `records_ext` (Parquet and CSV), `members.csv`, `sources.csv`, `deposits.csv`, `papers.csv`,
+  `bcc_paper_licenses.csv`, `dataset_copy_lookup.csv`, `legacy_columns.parquet`, and the optional fill rules in
+  `data/scripts/`. Checksums in `SHA256SUMS`.
+- Values are as reported, apart from ten confirmed corrections of column-mapping errors (276 rows with changed values,
+  4 summary-statistics rows removed). Each correction is listed with its evidence in `build/corrections.csv` and
+  `build/corrections_rules.csv`, and each corrected row says so in `notes`. Nothing was cleaned or imputed.
+
+### Plausibility marks
+
+- `agg_density_implied` (the aggregate density each complete mix implies), `flag_volume_impossible`,
+  `flag_aggregate_packing`, `flag_agg_density_atypical` and `flag_wb_atypical`, computed from the released values by
+  `concretebench/plausibility.py`.
+- `load_tests()` drops the tests marked `flag_volume_impossible` or `flag_aggregate_packing` by default (445 tests): mixes
+  that no aggregate can explain. The other two marks are hints. The rules and their validation against the original
+  files are in `validation/plausibility/`.
+
+### Loader
+
+- `concretebench` (pandas and pyarrow only): `load_tests`, `load_rows`, `load_table`, `cite`, with the grouping keys for
+  source-grouped splits (`GROUP_KEYS`).
+- Installs with `pip install git+https://github.com/Elwyn921/ConcreteBench`. On first use it downloads the data files of
+  this release from the `v1.0.0` tag, checks them against the SHA-256 shipped with the package and caches them; in a
+  clone it reads `data/`. The fill rules (`data/scripts/`) are installed with the package; no code is downloaded.
+
+### Documentation and validation
+
+- README in English and Chinese; `docs/USAGE.md`, `docs/PROVENANCE.md`, `docs/LICENSING.md`; column reference in English
+  and Chinese (`docs/SCHEMA.md`, `docs/SCHEMA_zh.md`); `DATASHEET.md`; `KNOWN_ISSUES.md`.
+- `validation/`: precision audit and recall of the de-duplication, copy ledger, coverage tables, forensic checks of
+  suspected generated data, the plausibility validation, and the comparison of `wb` with the ratio each source reports.
+- `build/`: the code that produced `data/`, kept as a provenance record (its inputs are not distributed).
+- Tests of the release, the loader and the documentation; issue forms for data errors, new sources and licence or
+  removal requests.
+
+### Licence
+
+- The repository is released under CC BY-NC 4.0 (`LICENSES/CC-BY-NC-4.0.txt`); each row records the licence tier of its
+  source deposit (`docs/LICENSING.md`).
+
+[1.0.0]: https://github.com/Elwyn921/ConcreteBench/releases/tag/v1.0.0

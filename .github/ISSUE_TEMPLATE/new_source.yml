@@ -1,0 +1,38 @@
+name: New source
+description: Suggest a public data deposit that is not yet included.
+title: "[new source] "
+labels: ["new source"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sources need mix proportions convertible to kg/m³, an age and a measured compressive strength, under a licence that allows redistribution. Check `data/deposits.csv` first: the deposit may already be included or registered.
+  - type: input
+    id: url
+    attributes:
+      label: URL or DOI of the deposit
+      placeholder: https://doi.org/10.5281/zenodo.0000000
+    validations:
+      required: true
+  - type: input
+    id: licence
+    attributes:
+      label: Licence as stated on the deposit page
+      placeholder: CC BY 4.0
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Size
+      description: Number of rows, and whether mix proportions, ages and measured strengths are given.
+      placeholder: 1,200 rows; kg/m3 mixes; 7 and 28 d; measured cube strength
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Origin of the data (own tests, literature compilation, copy of another dataset), related article, anything else.
+    validations:
+      required: false

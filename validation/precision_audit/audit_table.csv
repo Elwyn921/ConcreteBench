@@ -1,0 +1,802 @@
+obs_cluster,stratum,record_id,node,link_type,verdict,reason,cement,slag,fly_ash,silica_fume,limestone,calcined_clay,other_scm,water,sp,coarse_agg,fine_agg,inert_filler,activator,age_d,fc_MPa
+OC016580,S1_strict_exact,V4-V3-063500,V3::ZENODO_7805018,strict_exact,correct,exact copy,,0.0,309.85,0.0,0.0,0.0,0.0,80.994935,6.19,1203.99,648.35,,170.41000003,7.0,40.8613
+OC016580,S1_strict_exact,V42-ZENODO_15313953-301,DL1027::ZENODO_15313953,strict_exact,correct,exact copy,,0.0,309.85,0.0,0.0,0.0,0.0,80.994935,6.19,1203.99,648.35,,170.41000003,7.0,40.8613
+OC016580,S1_strict_exact,V4-V3-029122,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,0.0,309.85,0.0,0.0,0.0,0.0,80.994935,6.19,1203.99,648.35,,170.41000003,7.0,40.8613
+OC003205,S1_strict_exact,V42-ZENODO_22132837-1887,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,280.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,988.0,777.0,,,182.0,32.4
+OC003205,S1_strict_exact,V4-BCC-003335,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,280.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,988.0,777.0,,,182.0,32.4
+OC002949,S1_strict_exact,V42-ZENODO_22132837-1482,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.049,strict_exact,correct,exact copy,480.6,0.0,0.0,59.4,0.0,0.0,0.0,164.7,3.24,820.0,853.0,,,1.0,66.01
+OC002949,S1_strict_exact,V4-BCC-003038,BCC::10.1016/j.conbuildmat.2010.04.049,rep,,representative,480.6,0.0,0.0,59.4,0.0,0.0,0.0,164.7,3.24,820.0,853.0,,,1.0,66.01
+OC017783,S1_strict_exact,V4-V3-064694,V3::ZENODO_7805018,strict_exact,correct,exact copy,,38.8,271.6,0.0,0.0,77.6,0.0,119.5893,0.0,1221.2,620.8,,194.0,28.0,50.0
+OC017783,S1_strict_exact,V4-V3-064730,V3::ZENODO_7805018,strict_exact,correct,exact copy,,38.8,271.6,0.0,0.0,77.6,0.0,119.5893,0.0,1221.2,620.8,,194.0,28.0,50.0
+OC017783,S1_strict_exact,V4-V3-030386,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,38.8,271.6,0.0,0.0,77.6,0.0,119.5893,0.0,1221.2,620.8,,194.0,28.0,50.0
+OC004018,S1_strict_exact,V42-ZENODO_22132837-3005,BCC_benchmark::ZENODO_22132837::10.1080/19648189.2019.1663268,strict_exact,correct,exact copy,375.0,75.0,0.0,0.0,0.0,50.0,0.0,190.0,7.5,650.0,900.0,,,7.0,44.3
+OC004018,S1_strict_exact,V4-BCC-004164,BCC::10.1080/19648189.2019.1663268,rep,,representative,375.0,75.0,0.0,0.0,0.0,50.0,0.0,190.0,7.5,650.0,900.0,,,7.0,44.3
+OC016688,S1_strict_exact,V4-V3-063590,V3::ZENODO_7805018,strict_exact,correct,exact copy,,0.0,450.0,0.0,0.0,0.0,0.0,110.97372,0.0,1211.9,579.35,,202.56,7.0,35.67
+OC016688,S1_strict_exact,V42-ZENODO_15313953-993,DL1027::ZENODO_15313953,strict_exact,correct,exact copy,,0.0,450.0,0.0,0.0,0.0,0.0,110.97372,0.0,1211.9,579.35,,202.56,7.0,35.67
+OC016688,S1_strict_exact,V4-V3-029250,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,0.0,450.0,0.0,0.0,0.0,0.0,110.97372,0.0,1211.9,579.35,,202.56,7.0,35.67
+OC001740,S1_strict_exact,V42-ZENODO_22132837-6,BCC_benchmark::ZENODO_22132837::10.1016/j.cemconcomp.2007.01.001,strict_exact,correct,exact copy,250.0,0.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1111.0,732.0,,,365.0,25.9
+OC001740,S1_strict_exact,V4-BCC-001807,BCC::10.1016/j.cemconcomp.2007.01.001,rep,,representative,250.0,0.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1111.0,732.0,,,365.0,25.9
+OC027289,S1_strict_exact,V4-V3-054801,V3::ZENODO_15473351,strict_exact,correct,column swap/drop inside established lineage (K matches 152): ,960.0,0.0,0.0,240.0,0.0,0.0,0.0,234.0,45.0,0.0,786.4,0.0,,7.0,118.1
+OC027289,S1_strict_exact,V4-V3-032743,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 137): ,960.0,0.0,0.0,240.0,0.0,0.0,0.0,234.0,45.0,0.0,786.4,0.0,,7.0,118.1
+OC027289,S1_strict_exact,V42-MENDELEY_85r7bh4zsz_v1-00607,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 137): ,960.0,0.0,0.0,240.0,0.0,0.0,0.0,234.0,45.0,0.0,786.4,0.0,,7.0,118.1
+OC027289,S1_strict_exact,V4-V3-040763,V3::MENDELEY_czb7ww5pkz_v2,rep,,representative,960.0,0.0,0.0,240.0,0.0,0.0,0.0,234.0,45.0,0.0,786.4,0.0,,7.0,118.0
+OC005764,S1_strict_exact,V42-ZENODO_22132837-1354,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.12.009,strict_exact,correct,exact copy,216.0,0.0,44.0,0.0,0.0,0.0,0.0,196.0,0.0,,,,,28.0,36.49
+OC005764,S1_strict_exact,V4-BCC-005941,BCC::10.1016/j.conbuildmat.2010.12.009,rep,,representative,216.0,0.0,44.0,0.0,0.0,0.0,0.0,196.0,0.0,,,,,28.0,36.49
+OC019257,S1_strict_exact,V4-V3-023664,V3::MENDELEY_36m95n7294_v1,strict_exact,correct,exact copy,,0.0,427.0,0.0,0.0,0.0,0.0,85.29325,0.0,1276.8,547.0,,149.45,28.0,42.11
+OC019257,S1_strict_exact,V4-V3-066039,V3::ZENODO_7805018,strict_exact,correct,exact copy,,0.0,427.0,0.0,0.0,0.0,0.0,85.29325,0.0,1276.8,547.0,,149.45,28.0,42.11
+OC019257,S1_strict_exact,V42-ZENODO_15313953-670,DL1027::ZENODO_15313953,strict_exact,correct,exact copy,,0.0,427.0,0.0,0.0,0.0,0.0,85.29325,0.0,1276.8,547.0,,149.45,28.0,42.11
+OC019257,S1_strict_exact,V4-V3-031869,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,0.0,427.0,0.0,0.0,0.0,0.0,85.29325,0.0,1276.8,547.0,,149.45,28.0,42.11
+OC017689,S1_strict_exact,V4-V3-064604,V3::ZENODO_7805018,strict_exact,correct,exact copy,,0.0,0.0,0.0,0.0,0.0,410.0,188.22,12.3,740.0,1110.0,,144.0,7.0,25.0
+OC017689,S1_strict_exact,V4-V3-030292,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,0.0,0.0,0.0,0.0,0.0,410.0,188.22,12.3,740.0,1110.0,,144.0,7.0,25.0
+OC017404,S1_strict_exact,V4-V3-064301,V3::ZENODO_7805018,strict_exact,correct,exact copy,,0.0,350.0,0.0,0.0,0.0,0.0,89.18551,0.0,1167.0,777.0,,176.78,3.0,20.5
+OC017404,S1_strict_exact,V42-ZENODO_15313953-101,DL1027::ZENODO_15313953,strict_exact,correct,exact copy,,0.0,350.0,0.0,0.0,0.0,0.0,89.18551,0.0,1167.0,777.0,,176.78,3.0,20.5
+OC017404,S1_strict_exact,V4-V3-029989,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,0.0,350.0,0.0,0.0,0.0,0.0,89.18551,0.0,1167.0,777.0,,176.78,3.0,20.5
+OC017506,S1_strict_exact,V4-V3-064403,V3::ZENODO_7805018,strict_exact,correct,exact copy,,315.0,0.0,0.0,0.0,0.0,79.0,158.313,5.91,1201.0,647.0,,158.0,28.0,51.46
+OC017506,S1_strict_exact,V4-V3-030091,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,315.0,0.0,0.0,0.0,0.0,79.0,158.313,5.91,1201.0,647.0,,158.0,28.0,51.46
+OC017105,S1_strict_exact,V4-V3-064045,V3::ZENODO_7805018,strict_exact,correct,exact copy,,40.0,360.0,0.0,0.0,0.0,0.0,85.2313,0.0,1209.0,651.0,,160.0,7.0,21.6216
+OC017105,S1_strict_exact,V4-V3-029690,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,40.0,360.0,0.0,0.0,0.0,0.0,85.2313,0.0,1209.0,651.0,,160.0,7.0,21.6216
+OC019578,S1_strict_exact,V42-MENDELEY_85r7bh4zsz_v1-00447,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,exact copy,545.875,0.0,0.0,0.0,0.0,0.0,4.125,137.5,9.9,0.0,1820.0,0.0,,7.0,76.0
+OC019578,S1_strict_exact,V4-V3-032583,V3::MENDELEY_98583gp5hp_v1,rep,,representative,545.875,0.0,0.0,0.0,0.0,0.0,4.125,137.5,9.9,0.0,1820.0,0.0,,7.0,76.0
+OC017120,S1_strict_exact,V4-V3-064060,V3::ZENODO_7805018,strict_exact,correct,exact copy,,356.36,0.0,0.0,0.0,0.0,0.0,100.7574,3.56,1284.29,467.12,,160.36,3.0,29.8462
+OC017120,S1_strict_exact,V4-V3-029705,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,356.36,0.0,0.0,0.0,0.0,0.0,100.7574,3.56,1284.29,467.12,,160.36,3.0,29.8462
+OC039984,S1_strict_exact,V4-V3-032434,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,exact copy,850.0,0.0,0.0,260.0,0.0,0.0,0.0,170.0,45.0,0.0,850.0,212.0,,28.0,207.8
+OC039984,S1_strict_exact,V42-MENDELEY_85r7bh4zsz_v1-00298,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,exact copy,850.0,0.0,0.0,260.0,0.0,0.0,0.0,170.0,45.0,0.0,850.0,212.0,,28.0,207.8
+OC039984,S1_strict_exact,V4-V3-055496,V3::ZENODO_15473351,rep,,representative,850.0,0.0,0.0,260.0,0.0,0.0,0.0,170.0,45.0,0.0,850.0,212.0,,28.0,207.8
+OC039905,S1_strict_exact,V4-V3-032899,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,exact copy,575.6,0.0,0.0,134.0,772.2,0.0,0.0,201.4,5.1,0.0,455.7,0.0,,56.0,171.0
+OC039905,S1_strict_exact,V42-MENDELEY_85r7bh4zsz_v1-00763,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,exact copy,575.6,0.0,0.0,134.0,772.2,0.0,0.0,201.4,5.1,0.0,455.7,0.0,,56.0,171.0
+OC039905,S1_strict_exact,V4-V3-055337,V3::ZENODO_15473351,rep,,representative,575.6,0.0,0.0,134.0,772.2,0.0,0.0,201.4,5.1,0.0,455.7,0.0,,56.0,171.0
+OC019244,S1_strict_exact,V4-V3-066026,V3::ZENODO_7805018,strict_exact,correct,exact copy,,0.0,430.0,0.0,0.0,0.0,0.0,110.2236,4.3,1246.0,505.0,,216.0,28.0,33.0303
+OC019244,S1_strict_exact,V42-ZENODO_15313953-1215,DL1027::ZENODO_15313953,strict_exact,correct,exact copy,,0.0,430.0,0.0,0.0,0.0,0.0,110.2236,4.3,1246.0,505.0,,216.0,28.0,33.0303
+OC019244,S1_strict_exact,V4-V3-031856,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,0.0,430.0,0.0,0.0,0.0,0.0,110.2236,4.3,1246.0,505.0,,216.0,28.0,33.0303
+OC016356,S1_strict_exact,V4-V3-063300,V3::ZENODO_7805018,strict_exact,correct,exact copy,,0.0,400.0,0.0,0.0,0.0,0.0,174.9633,28.0,950.0,850.0,,200.0,3.0,52.2
+OC016356,S1_strict_exact,V42-ZENODO_15313953-62,DL1027::ZENODO_15313953,strict_exact,correct,exact copy,,0.0,400.0,0.0,0.0,0.0,0.0,174.9633,28.0,950.0,850.0,,200.0,3.0,52.2
+OC016356,S1_strict_exact,V4-V3-028890,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,0.0,400.0,0.0,0.0,0.0,0.0,174.9633,28.0,950.0,850.0,,200.0,3.0,52.2
+OC039716,S1_strict_exact,V4-V3-032484,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,exact copy,932.0,0.0,0.0,255.0,0.0,0.0,19.0,189.0,31.0,0.0,873.0,0.0,,90.0,141.5
+OC039716,S1_strict_exact,V42-MENDELEY_85r7bh4zsz_v1-00348,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,exact copy,932.0,0.0,0.0,255.0,0.0,0.0,19.0,189.0,31.0,0.0,873.0,0.0,,90.0,141.5
+OC039716,S1_strict_exact,V4-V3-055099,V3::ZENODO_15473351,rep,,representative,932.0,0.0,0.0,255.0,0.0,0.0,19.0,189.0,31.0,0.0,873.0,0.0,,90.0,141.5
+OC003136,S1_strict_exact,V42-ZENODO_22132837-1673,BCC_benchmark::ZENODO_22132837::10.1016/j.cscm.2023.e02832,strict_exact,correct,exact copy,220.0,100.3,168.6,0.0,0.0,0.0,0.0,98.9,0.0,1041.0,854.5,,,28.0,62.2173
+OC003136,S1_strict_exact,V4-BCC-003225,BCC::10.1016/j.cscm.2023.e02832,rep,,representative,220.0,100.3,168.6,0.0,0.0,0.0,0.0,98.9,0.0,1041.0,854.5,,,28.0,62.2173
+OC003511,S1_strict_exact,V42-ZENODO_22132837-2207,BCC_benchmark::ZENODO_22132837::10.1016/S0008-8846(03)00004-8,strict_exact,correct,exact copy,213.0,0.0,142.0,0.0,0.0,0.0,0.0,153.0,0.8206,1146.0,763.0,,,28.0,53.0
+OC003511,S1_strict_exact,V4-BCC-003649,BCC::10.1016/S0008-8846(03)00004-8,rep,,representative,213.0,0.0,142.0,0.0,0.0,0.0,0.0,153.0,0.8206,1146.0,763.0,,,28.0,53.0
+OC003276,S1_strict_exact,V42-ZENODO_22132837-1958,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,136.0,0.0,544.0,0.0,0.0,0.0,0.0,163.0,5.39,1062.0,295.0,,,91.0,40.4
+OC003276,S1_strict_exact,V4-BCC-003406,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,136.0,0.0,544.0,0.0,0.0,0.0,0.0,163.0,5.39,1062.0,295.0,,,91.0,40.4
+OC019052,S1_strict_exact,V4-V3-023630,V3::MENDELEY_36m95n7294_v1,strict_exact,correct,exact copy,,360.0,120.0,0.0,0.0,0.0,0.0,297.1246,0.0,550.6,807.4,,240.0,28.0,11.4552
+OC019052,S1_strict_exact,V4-V3-065834,V3::ZENODO_7805018,strict_exact,correct,exact copy,,360.0,120.0,0.0,0.0,0.0,0.0,297.1246,0.0,550.6,807.4,,240.0,28.0,11.4552
+OC019052,S1_strict_exact,V4-V3-031664,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,360.0,120.0,0.0,0.0,0.0,0.0,297.1246,0.0,550.6,807.4,,240.0,28.0,11.4552
+OC016481,S1_strict_exact,V4-V3-063400,V3::ZENODO_7805018,strict_exact,correct,exact copy,,424.0,0.0,0.0,0.0,0.0,0.0,248.5100358,0.0,1078.0,575.0,,59.5,7.0,32.808
+OC016481,S1_strict_exact,V4-V3-029022,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,424.0,0.0,0.0,0.0,0.0,0.0,248.5100358,0.0,1078.0,575.0,,59.5,7.0,32.808
+OC039987,S1_strict_exact,V4-V3-032908,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,exact copy,788.5,0.0,0.0,433.7,0.0,0.0,0.0,160.3,52.6,0.0,867.4,0.0,,28.0,209.4
+OC039987,S1_strict_exact,V42-MENDELEY_85r7bh4zsz_v1-00772,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,exact copy,788.5,0.0,0.0,433.7,0.0,0.0,0.0,160.3,52.6,0.0,867.4,0.0,,28.0,209.4
+OC039987,S1_strict_exact,V4-V3-055499,V3::ZENODO_15473351,rep,,representative,788.5,0.0,0.0,433.7,0.0,0.0,0.0,160.3,52.6,0.0,867.4,0.0,,28.0,209.4
+OC027817,S1_strict_exact,V4-V3-032388,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,"column swap/drop inside established lineage (K matches 137): limestone,inert_filler",741.0,0.0,0.0,185.0,259.0,0.0,0.0,185.0,9.0,0.0,815.0,0.0,,1.0,82.0
+OC027817,S1_strict_exact,V42-MENDELEY_85r7bh4zsz_v1-00252,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,"column swap/drop inside established lineage (K matches 137): limestone,inert_filler",741.0,0.0,0.0,185.0,259.0,0.0,0.0,185.0,9.0,0.0,815.0,0.0,,1.0,82.0
+OC027817,S1_strict_exact,V4-V3-041296,V3::MENDELEY_czb7ww5pkz_v2,rep,,representative,741.0,0.0,0.0,185.0,0.0,0.0,0.0,185.0,9.0,0.0,815.0,259.0,,1.0,82.0
+OC008450,S1_strict_exact,V42-ZENODO_22132837-1738,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.12.066,strict_exact,correct,exact copy,200.0,0.0,200.0,0.0,0.0,0.0,0.0,142.0,4.1,1274.0,515.0,,,1.0,21.8
+OC008450,S1_strict_exact,V4-BCC-008843,BCC::10.1016/j.cemconres.2013.04.011,rep,,representative,200.0,0.0,200.0,0.0,0.0,0.0,0.0,142.0,4.1,1274.0,515.0,,,1.0,21.8
+OC003872,S1_strict_exact,V42-ZENODO_22132837-2836,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2018.04.206,strict_exact,correct,exact copy,216.0,108.0,109.0,0.0,0.0,0.0,0.0,149.0,0.0,1285.0,511.0,,,28.0,64.0
+OC003872,S1_strict_exact,V4-BCC-004017,BCC::10.1016/j.conbuildmat.2018.04.206,rep,,representative,216.0,108.0,109.0,0.0,0.0,0.0,0.0,149.0,0.0,1285.0,511.0,,,28.0,64.0
+OC008573,S2_strict_round,V4-V3-053887,V3::UCI_165,strict_exact,correct,exact copy,525.0,0.0,0.0,0.0,0.0,0.0,0.0,189.0,0.0,1125.0,613.0,,,28.0,55.94
+OC008573,S2_strict_round,V4-V3-026097,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,525.0,0.0,0.0,0.0,0.0,0.0,0.0,189.0,0.0,1125.0,613.0,,,28.0,55.94
+OC008573,S2_strict_round,V4-V3-017272,V3::FIGSHARE_21431478,strict_exact,correct,exact copy,525.0,0.0,0.0,0.0,0.0,0.0,0.0,189.0,0.0,1125.0,613.0,,,28.0,55.94
+OC008573,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00423,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,exact copy,525.0,0.0,0.0,0.0,0.0,0.0,0.0,189.0,0.0,1125.0,613.0,,,28.0,55.94
+OC008573,S2_strict_round,V4-V3-021072,V3::FIGSHARE_7028369,strict_round,correct,exact copy,525.0,0.0,0.0,0.0,0.0,0.0,0.0,189.0,0.0,1125.0,613.0,,,28.0,55.94408264
+OC008573,S2_strict_round,V4-BCC-008975,BCC::10.1016/j.cscm.2024.e03868,rep,,representative,525.0,0.0,0.0,0.0,0.0,0.0,0.0,189.0,0.0,1125.0,613.0,,,28.0,55.94
+OC038724,S2_strict_round,V4-V3-026070,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,349.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.0,,,180.0,41.05
+OC038724,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00279,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,exact copy,349.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.0,,,180.0,41.05
+OC038724,S2_strict_round,V4-V3-021484,V3::FIGSHARE_7028369,strict_round,correct,exact copy,349.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.0,,,180.0,41.05140104
+OC038724,S2_strict_round,V4-V3-053860,V3::UCI_165,rep,,representative,349.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.0,,,180.0,41.05
+OC002973,S2_strict_round,V4-BCC-001279,BCC::10.1016/j.measurement.2020.108951,strict_round,correct,exact copy,160.0,240.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1107.0,665.0,,,7.0,17.72
+OC002973,S2_strict_round,V42-ZENODO_22132837-1508,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.01.007,strict_exact,correct,exact copy,160.0,240.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1107.0,665.0,,,7.0,17.7
+OC002973,S2_strict_round,V4-BCC-003062,BCC::10.1016/j.conbuildmat.2010.01.007,rep,,representative,160.0,240.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1107.0,665.0,,,7.0,17.7
+OC038315,S2_strict_round,V4-V3-025589,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,295.7,0.0,95.6,0.0,0.0,0.0,0.0,171.5,8.9,955.1,859.2,,,14.0,35.23
+OC038315,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00058,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,exact copy,295.71,0.0,95.64,0.0,0.0,0.0,0.0,171.54,8.87,955.14,859.2,,,14.0,35.23
+OC038315,S2_strict_round,V4-V3-021077,V3::FIGSHARE_7028369,strict_round,correct,exact copy,295.71,0.0,95.64,0.0,0.0,0.0,0.0,171.54,8.87,955.14,859.2,,,14.0,35.2322236
+OC038315,S2_strict_round,V4-V3-053379,V3::UCI_165,rep,,representative,295.7,0.0,95.6,0.0,0.0,0.0,0.0,171.5,8.9,955.1,859.2,,,14.0,35.23
+OC038527,S2_strict_round,V4-V3-025833,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,238.2,158.8,0.0,0.0,0.0,0.0,0.0,185.7,0.0,1040.6,734.3,,,7.0,15.69
+OC038527,S2_strict_round,V4-V3-021268,V3::FIGSHARE_7028369,strict_round,correct,exact copy,238.2,158.8,0.0,0.0,0.0,0.0,0.0,185.7,0.0,1040.6,734.3,,,7.0,15.691094808
+OC038527,S2_strict_round,V4-V3-053623,V3::UCI_165,rep,,representative,238.2,158.8,0.0,0.0,0.0,0.0,0.0,185.7,0.0,1040.6,734.3,,,7.0,15.69
+OC008164,S2_strict_round,V4-V3-053455,V3::UCI_165,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,528.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,6.9,920.0,720.0,,,28.0,56.83
+OC008164,S2_strict_round,V4-V3-025665,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,528.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,6.9,920.0,720.0,,,28.0,56.83
+OC008164,S2_strict_round,V4-V3-017213,V3::FIGSHARE_21431478,strict_exact,correct,exact copy,528.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,0.0,920.0,720.0,,,28.0,56.83
+OC008164,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00307,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 55): sp,528.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,6.86,920.0,720.0,,,28.0,56.83
+OC008164,S2_strict_round,V4-V3-021640,V3::FIGSHARE_7028369,strict_round,correct,column swap/drop inside established lineage (K matches 55): sp,528.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,6.86,920.0,720.0,,,28.0,56.83350668
+OC008164,S2_strict_round,V4-BCC-008503,BCC::10.3390/ma14174934,rep,,representative,528.0,0.0,0.0,0.0,0.0,0.0,0.0,184.8,0.01,920.0,720.0,,,28.0,56.83
+OC038189,S2_strict_round,V4-V3-025437,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,439.0,177.0,0.0,0.0,0.0,0.0,0.0,186.0,11.1,884.9,707.9,,,56.0,71.7
+OC038189,S2_strict_round,V4-V3-021225,V3::FIGSHARE_7028369,strict_round,correct,exact copy,439.0,177.0,0.0,0.0,0.0,0.0,0.0,186.0,11.1,884.9,707.9,,,56.0,71.69860924
+OC038189,S2_strict_round,V4-V3-053227,V3::UCI_165,rep,,representative,439.0,177.0,0.0,0.0,0.0,0.0,0.0,186.0,11.1,884.9,707.9,,,56.0,71.7
+OC038628,S2_strict_round,V4-V3-025954,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,183.9,122.6,0.0,0.0,0.0,0.0,0.0,203.5,0.0,959.2,800.0,,,90.0,32.53
+OC038628,S2_strict_round,V4-V3-020853,V3::FIGSHARE_7028369,strict_round,correct,exact copy,183.9,122.6,0.0,0.0,0.0,0.0,0.0,203.5,0.0,959.2,800.0,,,90.0,32.53292506
+OC038628,S2_strict_round,V4-V3-053744,V3::UCI_165,rep,,representative,183.9,122.6,0.0,0.0,0.0,0.0,0.0,203.5,0.0,959.2,800.0,,,90.0,32.53
+OC002976,S2_strict_round,V4-BCC-001321,BCC::10.1016/j.measurement.2020.108951,strict_round,correct,exact copy,160.0,240.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1107.0,665.0,,,150.0,39.18
+OC002976,S2_strict_round,V42-ZENODO_22132837-1512,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.01.007,strict_exact,correct,exact copy,160.0,240.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1107.0,665.0,,,150.0,39.2
+OC002976,S2_strict_round,V4-BCC-003065,BCC::10.1016/j.conbuildmat.2010.01.007,rep,,representative,160.0,240.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1107.0,665.0,,,150.0,39.2
+OC008272,S2_strict_round,V4-BCC-007433,BCC::10.1016/j.cscm.2024.e03868,strict_exact,correct,exact copy,349.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.0,,,28.0,32.72
+OC008272,S2_strict_round,V4-V3-053858,V3::UCI_165,strict_exact,correct,exact copy,349.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.0,,,28.0,32.72
+OC008272,S2_strict_round,V4-V3-026068,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,349.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.0,,,28.0,32.72
+OC008272,S2_strict_round,V4-V3-017265,V3::FIGSHARE_21431478,strict_exact,correct,exact copy,349.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.0,,,28.0,32.72
+OC008272,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00267,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,exact copy,349.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.0,,,28.0,32.72
+OC008272,S2_strict_round,V4-V3-020895,V3::FIGSHARE_7028369,strict_round,correct,exact copy,349.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.0,,,28.0,32.72253096
+OC008272,S2_strict_round,V4-BCC-008645,BCC::10.3390/ma14174934,rep,,representative,349.0,0.0,0.0,0.0,0.0,0.0,0.0,191.95,0.0,1047.0,806.0,,,28.0,32.72
+OC038073,S2_strict_round,V4-V3-025302,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,139.6,209.4,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.9,,,180.0,44.21
+OC038073,S2_strict_round,V4-V3-021604,V3::FIGSHARE_7028369,strict_round,correct,exact copy,139.6,209.4,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.9,,,180.0,44.207822168
+OC038073,S2_strict_round,V4-V3-053092,V3::UCI_165,rep,,representative,139.6,209.4,0.0,0.0,0.0,0.0,0.0,192.0,0.0,1047.0,806.9,,,180.0,44.21
+OC038709,S2_strict_round,V4-V3-026047,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,331.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,978.0,825.0,,,180.0,39.0
+OC038709,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00028,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,exact copy,331.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,978.0,825.0,,,180.0,39.0
+OC038709,S2_strict_round,V4-V3-021888,V3::FIGSHARE_7028369,strict_round,correct,exact copy,331.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,978.0,825.0,,,180.0,38.99676256
+OC038709,S2_strict_round,V4-V3-053837,V3::UCI_165,rep,,representative,331.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,978.0,825.0,,,180.0,39.0
+OC038705,S2_strict_round,V4-V3-026042,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,385.0,0.0,0.0,0.0,0.0,0.0,0.0,186.0,0.0,966.0,763.0,,,1.0,6.27
+OC038705,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00246,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,exact copy,385.0,0.0,0.0,0.0,0.0,0.0,0.0,186.0,0.0,966.0,763.0,,,1.0,6.27
+OC038705,S2_strict_round,V4-V3-021483,V3::FIGSHARE_7028369,strict_round,correct,exact copy,385.0,0.0,0.0,0.0,0.0,0.0,0.0,186.0,0.0,966.0,763.0,,,1.0,6.26733684
+OC038705,S2_strict_round,V4-V3-053832,V3::UCI_165,rep,,representative,385.0,0.0,0.0,0.0,0.0,0.0,0.0,186.0,0.0,966.0,763.0,,,1.0,6.27
+OC038107,S2_strict_round,V4-V3-025336,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,198.6,132.4,0.0,0.0,0.0,0.0,0.0,192.0,0.0,978.4,825.5,,,3.0,9.13
+OC038107,S2_strict_round,V4-V3-021864,V3::FIGSHARE_7028369,strict_round,correct,exact copy,198.6,132.4,0.0,0.0,0.0,0.0,0.0,192.0,0.0,978.4,825.5,,,3.0,9.131420144
+OC038107,S2_strict_round,V4-V3-053126,V3::UCI_165,rep,,representative,198.6,132.4,0.0,0.0,0.0,0.0,0.0,192.0,0.0,978.4,825.5,,,3.0,9.13
+OC038267,S2_strict_round,V4-V3-025532,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,250.0,0.0,95.7,0.0,0.0,0.0,0.0,187.4,5.5,956.9,861.2,,,100.0,42.35
+OC038267,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00192,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,exact copy,250.0,0.0,95.69,0.0,0.0,0.0,0.0,187.42,5.53,956.86,861.17,,,100.0,42.35
+OC038267,S2_strict_round,V4-V3-021677,V3::FIGSHARE_7028369,strict_round,correct,exact copy,250.0,0.0,95.69,0.0,0.0,0.0,0.0,187.42,5.53,956.86,861.17,,,100.0,42.347615919999996
+OC038267,S2_strict_round,V4-V3-053322,V3::UCI_165,rep,,representative,250.0,0.0,95.7,0.0,0.0,0.0,0.0,187.4,5.5,956.9,861.2,,,100.0,42.35
+OC008143,S2_strict_round,V4-BCC-007453,BCC::10.1016/j.cscm.2024.e03868,strict_exact,correct,exact copy,540.0,0.0,0.0,0.0,0.0,0.0,0.0,173.0,0.0,1125.0,613.0,,,28.0,67.31
+OC008143,S2_strict_round,V4-V3-053822,V3::UCI_165,strict_exact,correct,exact copy,540.0,0.0,0.0,0.0,0.0,0.0,0.0,173.0,0.0,1125.0,613.0,,,28.0,67.31
+OC008143,S2_strict_round,V4-V3-026032,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,540.0,0.0,0.0,0.0,0.0,0.0,0.0,173.0,0.0,1125.0,613.0,,,28.0,67.31
+OC008143,S2_strict_round,V4-V3-017255,V3::FIGSHARE_21431478,strict_exact,correct,exact copy,540.0,0.0,0.0,0.0,0.0,0.0,0.0,173.0,0.0,1125.0,613.0,,,28.0,67.31
+OC008143,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00115,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,exact copy,540.0,0.0,0.0,0.0,0.0,0.0,0.0,173.0,0.0,1125.0,613.0,,,28.0,67.31
+OC008143,S2_strict_round,V4-V3-021441,V3::FIGSHARE_7028369,strict_round,correct,exact copy,540.0,0.0,0.0,0.0,0.0,0.0,0.0,173.0,0.0,1125.0,613.0,,,28.0,67.30664712
+OC008143,S2_strict_round,V4-BCC-008477,BCC::10.3390/ma14174934,rep,,representative,540.0,0.0,0.0,0.0,0.0,0.0,0.0,172.8,0.0,1125.0,613.0,,,28.0,67.31
+OC002969,S2_strict_round,V4-BCC-001294,BCC::10.1016/j.measurement.2020.108951,strict_round,correct,exact copy,240.0,160.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1107.0,665.0,,,56.0,47.18
+OC002969,S2_strict_round,V42-ZENODO_22132837-1503,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.01.007,strict_exact,correct,exact copy,240.0,160.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1107.0,665.0,,,56.0,47.2
+OC002969,S2_strict_round,V4-BCC-003058,BCC::10.1016/j.conbuildmat.2010.01.007,rep,,representative,240.0,160.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1107.0,665.0,,,56.0,47.2
+OC038728,S2_strict_round,V4-V3-026074,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,525.0,0.0,0.0,0.0,0.0,0.0,0.0,189.0,0.0,1125.0,613.0,,,180.0,61.92
+OC038728,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00313,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,exact copy,525.0,0.0,0.0,0.0,0.0,0.0,0.0,189.0,0.0,1125.0,613.0,,,180.0,61.92
+OC038728,S2_strict_round,V4-V3-021414,V3::FIGSHARE_7028369,strict_round,correct,exact copy,525.0,0.0,0.0,0.0,0.0,0.0,0.0,189.0,0.0,1125.0,613.0,,,180.0,61.921839559999995
+OC038728,S2_strict_round,V4-V3-053864,V3::UCI_165,rep,,representative,525.0,0.0,0.0,0.0,0.0,0.0,0.0,189.0,0.0,1125.0,613.0,,,180.0,61.92
+OC038226,S2_strict_round,V4-V3-025484,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,212.1,0.0,121.6,0.0,0.0,0.0,0.0,180.3,5.7,1057.6,779.3,,,14.0,20.92
+OC038226,S2_strict_round,V43-MENDELEY_c8g7smdgzs_v1-00374,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,exact copy,212.07,0.0,121.62,0.0,0.0,0.0,0.0,180.31,5.69,1057.6,779.32,,,14.0,20.92
+OC038226,S2_strict_round,V4-V3-021227,V3::FIGSHARE_7028369,strict_round,correct,exact copy,212.07,0.0,121.62,0.0,0.0,0.0,0.0,180.31,5.69,1057.6,779.32,,,14.0,20.91870184
+OC038226,S2_strict_round,V4-V3-053274,V3::UCI_165,rep,,representative,212.1,0.0,121.6,0.0,0.0,0.0,0.0,180.3,5.7,1057.6,779.3,,,14.0,20.92
+OC038197,S2_strict_round,V4-V3-025446,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,475.0,118.8,0.0,0.0,0.0,0.0,0.0,181.1,8.9,852.1,781.5,,,91.0,74.19
+OC038197,S2_strict_round,V4-V3-020913,V3::FIGSHARE_7028369,strict_round,correct,exact copy,475.0,118.8,0.0,0.0,0.0,0.0,0.0,181.1,8.9,852.1,781.5,,,91.0,74.19451236
+OC038197,S2_strict_round,V4-V3-053236,V3::UCI_165,rep,,representative,475.0,118.8,0.0,0.0,0.0,0.0,0.0,181.1,8.9,852.1,781.5,,,91.0,74.19
+OC004226,S3_relaxed,V42-ZENODO_22132837-2659,BCC_benchmark::ZENODO_22132837::10.1016/j.advengsoft.2008.05.005,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg",450.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,,,,,3.0,25.8
+OC004226,S3_relaxed,V4-BCC-004372,BCC::10.1016/j.advengsoft.2008.05.005,rep,,representative,450.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,961.7,668.3,,,3.0,25.8
+OC010865,S3_relaxed,V4-V3-023454,V3::MENDELEY_2pxdbh6vx7_v1,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 48): coarse_agg,fine_agg",300.0,0.0,0.0,0.0,0.0,0.0,0.0,135.0,,1943.333333333333,946.403333333333,,,,30.1999999999999
+OC010865,S3_relaxed,V4-V3-050347,V3::MENDELEY_wc898ff5pj_v2,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 137): fine_agg,300.0,0.0,0.0,0.0,0.0,0.0,0.0,135.0,0.0,1120.0,,,,,30.2
+OC010865,S3_relaxed,V4-V3-020656,V3::FIGSHARE_31792477,rep,,representative,300.0,0.0,0.0,0.0,0.0,0.0,0.0,135.0,0.0,1120.0,300.0,,,,30.2
+OC004082,S3_relaxed,V42-ZENODO_22132837-2515,BCC_benchmark::ZENODO_22132837::10.1016/j.advengsoft.2008.05.005,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg",280.0,70.0,0.0,0.0,0.0,0.0,0.0,175.0,0.0,,,,,7.0,41.2
+OC004082,S3_relaxed,V4-BCC-004228,BCC::10.1016/j.advengsoft.2008.05.005,rep,,representative,280.0,70.0,0.0,0.0,0.0,0.0,0.0,175.0,0.0,1085.6,754.4,,,7.0,41.2
+OC001002,S3_relaxed,V42-ZENODO_23397622_core-573,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 50): sp,328.8,0.0,164.4,54.79999999999994,0.0,0.0,0.0,178.6,,878.0,786.0,0.0,,28.0,40.47
+OC001002,S3_relaxed,V4-BCC-001029,BCC::10.1016/j.conbuildmat.2023.133997,rep,,representative,328.8,0.0,164.4,54.8,0.0,0.0,0.0,178.6,0.9864,878.0,786.0,,,28.0,40.47
+OC004186,S3_relaxed,V42-ZENODO_22132837-2619,BCC_benchmark::ZENODO_22132837::10.1016/j.advengsoft.2008.05.005,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg",270.0,180.0,0.0,0.0,0.0,0.0,0.0,135.0,11.7,,,,,3.0,49.8
+OC004186,S3_relaxed,V4-BCC-004332,BCC::10.1016/j.advengsoft.2008.05.005,rep,,representative,270.0,180.0,0.0,0.0,0.0,0.0,0.0,135.0,11.7,1091.5,758.5,,,3.0,49.8
+OC008147,S3_relaxed,V4-BCC-008483,BCC::10.3390/ma14174934,lineage_relaxed,correct,exact copy,145.0,0.0,134.0,0.0,0.0,0.0,0.0,181.35,0.08,979.0,812.0,,,28.0,13.2
+OC008147,S3_relaxed,V4-BCC-007458,BCC::10.1016/j.cscm.2024.e03868,strict_exact,correct,column swap/drop inside established lineage (K matches 46): sp,144.8,0.0,133.6,0.0,0.0,0.0,0.0,180.8,11.1,979.5,811.5,,,28.0,13.2
+OC008147,S3_relaxed,V4-BCC-007459,BCC::10.1016/j.cscm.2024.e03868,strict_exact,correct,column swap/drop inside established lineage (K matches 46): sp,145.0,0.0,134.0,0.0,0.0,0.0,0.0,181.0,11.0,979.0,812.0,,,28.0,13.2
+OC008147,S3_relaxed,V4-V3-053968,V3::UCI_165,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,145.0,0.0,134.0,0.0,0.0,0.0,0.0,181.0,11.0,979.0,812.0,,,28.0,13.2
+OC008147,S3_relaxed,V4-V3-054031,V3::UCI_165,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,144.8,0.0,133.6,0.0,0.0,0.0,0.0,180.8,11.1,979.5,811.5,,,28.0,13.2
+OC008147,S3_relaxed,V4-V3-026178,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,145.0,0.0,134.0,0.0,0.0,0.0,0.0,181.0,11.0,979.0,812.0,,,28.0,13.2
+OC008147,S3_relaxed,V4-V3-026241,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,144.8,0.0,133.6,0.0,0.0,0.0,0.0,180.8,11.1,979.5,811.5,,,28.0,13.2
+OC008147,S3_relaxed,V43-MENDELEY_c8g7smdgzs_v1-00141,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 55): sp,144.8,0.0,133.6,0.0,0.0,0.0,0.0,180.8,11.1,979.5,811.5,,,28.0,13.2
+OC008147,S3_relaxed,V43-MENDELEY_c8g7smdgzs_v1-00226,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 55): sp,145.0,0.0,134.0,0.0,0.0,0.0,0.0,181.0,11.0,979.0,812.0,,,28.0,13.2
+OC008147,S3_relaxed,V4-V3-021614,V3::FIGSHARE_7028369,strict_round,correct,column swap/drop inside established lineage (K matches 55): sp,144.8,0.0,133.6,0.0,0.0,0.0,0.0,180.8,11.1,979.5,811.5,,,28.0,13.202086448
+OC008147,S3_relaxed,V4-BCC-008482,BCC::10.3390/ma14174934,rep,,representative,144.8,0.0,133.6,0.0,0.0,0.0,0.0,180.96,0.08,979.5,811.5,,,28.0,13.2
+OC039449,S3_relaxed,V42-MENDELEY_dd62d5hyzr_v2-00159,V3_unparsed::MENDELEY_dd62d5hyzr_v2,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 23): ,594.2,0.0,0.0,0.0,265.3,0.0,24.8,176.9,44.2,0.0,1282.3,0.0,,7.0,113.79
+OC039449,S3_relaxed,V4-V3-032267,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,exact copy,594.2,0.0,0.0,0.0,265.3,0.0,24.8,176.9,44.2,0.0,1282.3,0.0,,7.0,113.89
+OC039449,S3_relaxed,V42-MENDELEY_85r7bh4zsz_v1-00131,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,exact copy,594.2,0.0,0.0,0.0,265.3,0.0,24.8,176.9,44.2,0.0,1282.3,0.0,,7.0,113.89
+OC039449,S3_relaxed,V4-V3-054739,V3::ZENODO_15473351,rep,,representative,594.2,0.0,0.0,0.0,265.3,0.0,24.8,176.9,44.2,0.0,1282.3,0.0,,7.0,113.89
+OC006211,S3_relaxed,V42-ZENODO_22132837-1838,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2014.01.066,lineage_relaxed,uncertain,"K equal, columns differ (coarse_agg,fine_agg), weak lineage (K matches 9)",470.0,0.0,0.0,0.0,0.0,0.0,0.0,188.0,4.606,,,,,28.0,74.8
+OC006211,S3_relaxed,V4-BCC-006416,BCC::10.1016/j.conbuildmat.2014.01.066,rep,,representative,470.0,0.0,0.0,0.0,0.0,0.0,0.0,188.0,4.606,1008.0,672.0,,,28.0,74.8
+OC001026,S3_relaxed,V42-ZENODO_23397622_core-144,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 50): sp,219.2,0.0,246.6,27.39999999999997,0.0,0.0,0.0,178.6,,878.0,786.0,0.0,,14.0,20.9
+OC001026,S3_relaxed,V4-BCC-001053,BCC::10.1016/j.conbuildmat.2023.133997,rep,,representative,219.2,0.0,246.6,27.4,0.0,0.0,0.0,178.6,0.7398,878.0,786.0,,,14.0,20.9
+OC001030,S3_relaxed,V42-ZENODO_23397622_core-133,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 50): sp,219.2,0.0,274.0,54.79999999999994,0.0,0.0,0.0,178.6,,878.0,786.0,0.0,,7.0,18.23
+OC001030,S3_relaxed,V4-BCC-001057,BCC::10.1016/j.conbuildmat.2023.133997,rep,,representative,219.2,0.0,274.0,54.8,0.0,0.0,0.0,178.6,0.822,878.0,786.0,,,7.0,18.23
+OC004060,S3_relaxed,V42-ZENODO_22132837-2493,BCC_benchmark::ZENODO_22132837::10.1016/j.advengsoft.2008.05.005,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg",280.0,70.0,0.0,0.0,0.0,0.0,0.0,140.0,4.2,,,,,360.0,76.7
+OC004060,S3_relaxed,V4-BCC-004206,BCC::10.1016/j.advengsoft.2008.05.005,rep,,representative,280.0,70.0,0.0,0.0,0.0,0.0,0.0,140.0,4.2,1138.7,791.3,,,360.0,76.7
+OC052100,S3_relaxed,V4-V3-059803,V3::ZENODO_19387776,lineage_relaxed,uncertain,"K equal, columns differ (coarse_agg,fine_agg), weak lineage (K matches 8)",569.0,0.0,0.0,0.0,0.0,0.0,0.0,170.0,5.67,1077.0,754.0,,,28.0,65.32
+OC052100,S3_relaxed,V42-ZENODO_8150177-368,DL1027::ZENODO_8150177,rep,,representative,570.0,0.0,0.0,0.0,0.0,0.0,0.0,169.86,5.7,,,0.0,,28.0,65.4
+OC027820,S3_relaxed,V4-V3-055202,V3::ZENODO_15473351,strict_exact,correct,"column swap/drop inside established lineage (K matches 152): limestone,inert_filler",741.0,0.0,0.0,185.0,259.0,0.0,0.0,185.0,9.0,0.0,815.0,0.0,,28.0,155.0
+OC027820,S3_relaxed,V42-MENDELEY_dd62d5hyzr_v2-00500,V3_unparsed::MENDELEY_dd62d5hyzr_v2,pointer_dd62_v3_v2,correct,builder pointer (same observation),741.0,0.0,0.0,185.0,0.0,0.0,0.0,185.0,9.0,0.0,815.0,259.0,,28.0,161.07
+OC027820,S3_relaxed,V4-V3-032400,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,"column swap/drop inside established lineage (K matches 137): limestone,inert_filler",741.0,0.0,0.0,185.0,259.0,0.0,0.0,185.0,9.0,0.0,815.0,0.0,,28.0,155.0
+OC027820,S3_relaxed,V4-V3-062075,V3::ZENODO_21051633,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 28): ,741.0,0.0,0.0,185.0,0.0,0.0,0.0,185.0,9.0,0.0,815.0,259.0,,28.0,154.9
+OC027820,S3_relaxed,V42-MENDELEY_dd62d5hyzr_v3-00108,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,161.0738462
+OC027820,S3_relaxed,V42-MENDELEY_85r7bh4zsz_v1-00264,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,"column swap/drop inside established lineage (K matches 137): limestone,inert_filler",741.0,0.0,0.0,185.0,259.0,0.0,0.0,185.0,9.0,0.0,815.0,0.0,,28.0,155.0
+OC027820,S3_relaxed,V4-V3-041299,V3::MENDELEY_czb7ww5pkz_v2,rep,,representative,741.0,0.0,0.0,185.0,0.0,0.0,0.0,185.0,9.0,0.0,815.0,259.0,,28.0,155.0
+OC017068,S3_relaxed,V4-V3-064008,V3::ZENODO_7805018,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 2872): sp,,231.72,231.72,0.0,0.0,0.0,0.0,126.687424,4.6344,1123.2,604.8,,208.55,3.0,57.24
+OC017068,S3_relaxed,V4-V3-029653,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,0.0,231.72,231.72,0.0,0.0,0.0,0.0,126.687424,0.0,1123.2,604.8,,208.55,3.0,57.24
+OC001032,S3_relaxed,V42-ZENODO_23397622_core-579,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 50): sp,219.2,0.0,274.0,54.79999999999994,0.0,0.0,0.0,178.6,,878.0,786.0,0.0,,28.0,25.07
+OC001032,S3_relaxed,V4-BCC-001059,BCC::10.1016/j.conbuildmat.2023.133997,rep,,representative,219.2,0.0,274.0,54.8,0.0,0.0,0.0,178.6,0.822,878.0,786.0,,,28.0,25.07
+OC004228,S3_relaxed,V42-ZENODO_22132837-2661,BCC_benchmark::ZENODO_22132837::10.1016/j.advengsoft.2008.05.005,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg",450.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,,,,,28.0,48.7
+OC004228,S3_relaxed,V4-BCC-004374,BCC::10.1016/j.advengsoft.2008.05.005,rep,,representative,450.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,961.7,668.3,,,28.0,48.7
+OC010870,S3_relaxed,V4-V3-023464,V3::MENDELEY_2pxdbh6vx7_v1,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 48): fine_agg,300.0,0.0,0.0,0.0,0.0,0.0,0.0,150.0,,1265.0,1283.403333333333,,,,34.6
+OC010870,S3_relaxed,V4-V3-050357,V3::MENDELEY_wc898ff5pj_v2,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 137): fine_agg,300.0,0.0,0.0,0.0,0.0,0.0,0.0,150.0,0.0,1265.0,,,,,34.6
+OC010870,S3_relaxed,V4-V3-020662,V3::FIGSHARE_31792477,rep,,representative,300.0,0.0,0.0,0.0,0.0,0.0,0.0,150.0,0.0,1265.0,300.0,,,,34.6
+OC002616,S3_relaxed,V42-ZENODO_23397622_ext-14,DL1027::ZENODO_23397622_ext,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 36): sp,206.0,0.0,309.0,0.0,0.0,0.0,0.0,180.0,,621.0,1001.0,0.0,,28.0,52.6
+OC002616,S3_relaxed,V43-MENDELEY_3ph7nk4jzz_v1-00583,DL1029::MENDELEY_3ph7nk4jzz_v1,strict_exact,correct,converted copy x1.1765,206.0,0.0,309.0,0.0,0.0,0.0,0.0,180.0,0.9766,621.0,1001.0,,,28.0,44.71
+OC002616,S3_relaxed,V4-V3-040036,V3::MENDELEY_c246hf3znb_v1,strict_exact,correct,converted copy x1.1765,206.0,0.0,309.0,0.0,0.0,0.0,0.0,180.0,0.9766,621.0,1001.0,,,28.0,44.71
+OC002616,S3_relaxed,V42-ZENODO_22132837-925,BCC_benchmark::ZENODO_22132837::10.1016/j.matdes.2014.07.042,strict_exact,correct,exact copy,206.0,0.0,309.0,0.0,0.0,0.0,0.0,180.0,0.9785,621.0,1001.0,,,28.0,52.6
+OC002616,S3_relaxed,V4-V3-047557,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,"converted copy, age-less side x0.8500",206.0,0.0,309.0,0.0,0.0,0.0,0.0,180.0,0.9766,621.0,1001.0,,,,44.71
+OC002616,S3_relaxed,V4-BCC-002683,BCC::10.1016/j.matdes.2014.07.042,rep,,representative,206.0,0.0,309.0,0.0,0.0,0.0,0.0,180.0,0.9785,621.0,1001.0,,,28.0,52.6
+OC004108,S3_relaxed,V42-ZENODO_22132837-2541,BCC_benchmark::ZENODO_22132837::10.1016/j.advengsoft.2008.05.005,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg",320.0,80.0,0.0,0.0,0.0,0.0,0.0,120.0,14.0,,,,,28.0,81.4
+OC004108,S3_relaxed,V4-BCC-004254,BCC::10.1016/j.advengsoft.2008.05.005,rep,,representative,320.0,80.0,0.0,0.0,0.0,0.0,0.0,120.0,14.0,1144.6,795.4,,,28.0,81.4
+OC035098,S3_relaxed,V4-V3-017147,V3::FIGSHARE_21431478,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 45): coarse_agg,fine_agg",450.0,0.0,0.0,0.0,0.0,0.0,0.0,229.5,0.0,855.0,626.0,,,28.0,42.68
+OC035098,S3_relaxed,V4-V3-049933,V3::MENDELEY_vcnngh2nch_v1,rep,,representative,450.0,0.0,0.0,0.0,0.0,0.0,0.0,229.5,0.0,891.0,175.5,,,28.0,42.7
+OC008245,S3_relaxed,V4-BCC-008609,BCC::10.3390/ma14174934,lineage_relaxed,correct,exact copy,145.4,0.0,178.9,0.0,0.0,0.0,0.0,201.066,0.05,824.0,868.7,,,28.0,10.54
+OC008245,S3_relaxed,V4-BCC-007460,BCC::10.1016/j.cscm.2024.e03868,strict_exact,correct,column swap/drop inside established lineage (K matches 46): sp,145.0,0.0,179.0,0.0,0.0,0.0,0.0,202.0,8.0,824.0,869.0,,,28.0,10.54
+OC008245,S3_relaxed,V4-BCC-007461,BCC::10.1016/j.cscm.2024.e03868,strict_exact,correct,column swap/drop inside established lineage (K matches 46): sp,145.4,0.0,178.9,0.0,0.0,0.0,0.0,201.7,7.8,824.0,868.7,,,28.0,10.54
+OC008245,S3_relaxed,V4-V3-053987,V3::UCI_165,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,145.0,0.0,179.0,0.0,0.0,0.0,0.0,202.0,8.0,824.0,869.0,,,28.0,10.54
+OC008245,S3_relaxed,V4-V3-054050,V3::UCI_165,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,145.4,0.0,178.9,0.0,0.0,0.0,0.0,201.7,7.8,824.0,868.7,,,28.0,10.54
+OC008245,S3_relaxed,V4-V3-026197,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,145.0,0.0,179.0,0.0,0.0,0.0,0.0,202.0,8.0,824.0,869.0,,,28.0,10.54
+OC008245,S3_relaxed,V4-V3-026260,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,145.4,0.0,178.9,0.0,0.0,0.0,0.0,201.7,7.8,824.0,868.7,,,28.0,10.54
+OC008245,S3_relaxed,V43-MENDELEY_c8g7smdgzs_v1-00172,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 55): sp,145.0,0.0,179.0,0.0,0.0,0.0,0.0,202.0,8.0,824.0,869.0,,,28.0,10.54
+OC008245,S3_relaxed,V43-MENDELEY_c8g7smdgzs_v1-00218,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 55): sp,145.4,0.0,178.9,0.0,0.0,0.0,0.0,201.7,7.8,824.0,868.7,,,28.0,10.54
+OC008245,S3_relaxed,V4-V3-021402,V3::FIGSHARE_7028369,strict_round,correct,column swap/drop inside established lineage (K matches 55): sp,145.4,0.0,178.9,0.0,0.0,0.0,0.0,201.7,7.8,824.0,868.7,,,28.0,10.535882756
+OC008245,S3_relaxed,V4-V3-021889,V3::FIGSHARE_7028369,strict_round,correct,column swap/drop inside established lineage (K matches 55): sp,145.0,0.0,179.0,0.0,0.0,0.0,0.0,202.0,8.0,824.0,869.0,,,28.0,10.53519328
+OC008245,S3_relaxed,V4-BCC-008606,BCC::10.3390/ma14174934,rep,,representative,145.0,0.0,179.0,0.0,0.0,0.0,0.0,200.88,0.06,824.0,869.0,,,28.0,10.54
+OC026928,S3_relaxed,V4-V3-054813,V3::ZENODO_15473351,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 152): inert_filler,726.0,0.0,0.0,181.0,0.0,0.0,0.0,196.9,23.1,0.0,789.0,0.0,,28.0,119.0
+OC026928,S3_relaxed,V4-V3-040397,V3::MENDELEY_czb7ww5pkz_v2,rep,,representative,726.0,0.0,0.0,181.0,0.0,0.0,0.0,196.9,23.1,0.0,789.0,290.0,,28.0,119.0
+OC008633,S3_relaxed,V4-V3-055880,V3::ZENODO_16400488,lineage_relaxed,correct,exact copy,353.0,0.0,0.0,0.0,0.0,0.0,0.0,209.0,0.0,1093.0,666.0,,,,46.0
+OC008633,S3_relaxed,V4-V3-020290,V3::FIGSHARE_31792477,lineage_relaxed,uncertain,"K equal, columns differ (coarse_agg), weak lineage (K matches 0)",353.0,0.0,0.0,0.0,0.0,0.0,0.0,209.0,0.0,1091.0,666.0,,,,46.0
+OC008633,S3_relaxed,V4-V3-017309,V3::FIGSHARE_21431478,rep,,representative,353.0,0.0,0.0,0.0,0.0,0.0,0.0,209.0,0.0,1093.0,667.0,,,28.0,46.0
+OC004132,S3_relaxed,V42-ZENODO_22132837-2565,BCC_benchmark::ZENODO_22132837::10.1016/j.advengsoft.2008.05.005,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg",320.0,80.0,0.0,0.0,0.0,0.0,0.0,160.0,4.0,,,,,7.0,51.5
+OC004132,S3_relaxed,V4-BCC-004278,BCC::10.1016/j.advengsoft.2008.05.005,rep,,representative,320.0,80.0,0.0,0.0,0.0,0.0,0.0,160.0,4.0,1082.65,752.35,,,7.0,51.5
+OC035430,S3_relaxed,V4-V3-020529,V3::FIGSHARE_31792477,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 137): sp,350.0,0.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1041.0,706.0,,,,42.9
+OC035430,S3_relaxed,V4-V3-020733,V3::FIGSHARE_31792477,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 137): sp,350.0,0.0,0.0,0.0,0.0,0.0,0.0,180.0,0.0,1041.0,706.0,,,,42.9
+OC035430,S3_relaxed,V4-V3-023493,V3::MENDELEY_2pxdbh6vx7_v1,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 52): sp,coarse_agg,fine_agg",350.0,0.0,0.0,0.0,0.0,0.0,0.0,180.0,,1864.333333333333,905.646666666666,,,,42.8999999999999
+OC035430,S3_relaxed,V4-V3-050277,V3::MENDELEY_wc898ff5pj_v2,rep,,representative,350.0,0.0,0.0,0.0,0.0,0.0,0.0,180.0,3.5,1041.0,706.0,,,,42.9
+OC039917,S3_relaxed,V4-V3-055353,V3::ZENODO_15473351,lineage_relaxed,correct,exact copy,630.0,180.0,0.0,90.0,0.0,0.0,0.0,162.0,18.0,923.0,616.0,0.0,,365.0,174.0
+OC039917,S3_relaxed,V42-MENDELEY_dd62d5hyzr_v2-00570,V3_unparsed::MENDELEY_dd62d5hyzr_v2,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 23): slag,coarse_agg,fine_agg",630.0,14.0,0.0,90.0,0.0,0.0,0.0,162.0,18.0,1003.08,535.92,0.0,,365.0,173.92
+OC039917,S3_relaxed,V4-V3-032183,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,"column swap/drop inside established lineage (K matches 593): coarse_agg,fine_agg",630.0,180.0,0.0,90.0,0.0,0.0,0.0,162.0,18.0,0.0,1539.0,0.0,,365.0,174.0
+OC039917,S3_relaxed,V4-V3-032186,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,"column swap/drop inside established lineage (K matches 593): coarse_agg,fine_agg",630.0,180.0,0.0,90.0,0.0,0.0,0.0,162.0,18.0,0.0,1539.0,0.0,,365.0,174.0
+OC039917,S3_relaxed,V42-MENDELEY_85r7bh4zsz_v1-00047,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,"column swap/drop inside established lineage (K matches 593): coarse_agg,fine_agg",630.0,180.0,0.0,90.0,0.0,0.0,0.0,162.0,18.0,0.0,1539.0,0.0,,365.0,174.0
+OC039917,S3_relaxed,V42-MENDELEY_85r7bh4zsz_v1-00050,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,"column swap/drop inside established lineage (K matches 593): coarse_agg,fine_agg",630.0,180.0,0.0,90.0,0.0,0.0,0.0,162.0,18.0,0.0,1539.0,0.0,,365.0,174.0
+OC039917,S3_relaxed,V4-V3-055352,V3::ZENODO_15473351,rep,,representative,630.0,180.0,0.0,90.0,0.0,0.0,0.0,162.0,18.0,923.0,616.0,0.0,,365.0,174.0
+OC004033,S3_relaxed,V42-ZENODO_22132837-2466,BCC_benchmark::ZENODO_22132837::10.1016/j.advengsoft.2008.05.005,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg",280.0,70.0,0.0,0.0,0.0,0.0,0.0,105.0,11.55,,,,,28.0,81.4
+OC004033,S3_relaxed,V4-BCC-004179,BCC::10.1016/j.advengsoft.2008.05.005,rep,,representative,280.0,70.0,0.0,0.0,0.0,0.0,0.0,105.0,11.55,1194.75,830.25,,,28.0,81.4
+OC002628,S3_relaxed,V42-ZENODO_23397622_ext-17,DL1027::ZENODO_23397622_ext,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 36): sp,463.0,0.0,0.0,51.0,0.0,0.0,0.0,180.0,,621.0,1110.0,0.0,,28.0,91.6
+OC002628,S3_relaxed,V43-MENDELEY_3ph7nk4jzz_v1-00586,DL1029::MENDELEY_3ph7nk4jzz_v1,strict_exact,correct,converted copy x1.1765,463.0,0.0,0.0,51.0,0.0,0.0,0.0,180.0,8.995,621.0,1110.0,,,28.0,77.86
+OC002628,S3_relaxed,V4-V3-040039,V3::MENDELEY_c246hf3znb_v1,strict_exact,correct,converted copy x1.1765,463.0,0.0,0.0,51.0,0.0,0.0,0.0,180.0,8.995,621.0,1110.0,,,28.0,77.86
+OC002628,S3_relaxed,V42-ZENODO_22132837-937,BCC_benchmark::ZENODO_22132837::10.1016/j.matdes.2014.07.042,strict_exact,correct,exact copy,463.0,0.0,0.0,51.0,0.0,0.0,0.0,180.0,8.995,621.0,1110.0,,,28.0,91.6
+OC002628,S3_relaxed,V4-V3-047560,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,"converted copy, age-less side x0.8500",463.0,0.0,0.0,51.0,0.0,0.0,0.0,180.0,8.995,621.0,1110.0,,,,77.86
+OC002628,S3_relaxed,V4-BCC-002695,BCC::10.1016/j.matdes.2014.07.042,rep,,representative,463.0,0.0,0.0,51.0,0.0,0.0,0.0,180.0,8.995,621.0,1110.0,,,28.0,91.6
+OC004062,S3_relaxed,V42-ZENODO_22132837-2495,BCC_benchmark::ZENODO_22132837::10.1016/j.advengsoft.2008.05.005,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg",210.0,140.0,0.0,0.0,0.0,0.0,0.0,140.0,3.5,,,,,7.0,49.1
+OC004062,S3_relaxed,V4-BCC-004208,BCC::10.1016/j.advengsoft.2008.05.005,rep,,representative,210.0,140.0,0.0,0.0,0.0,0.0,0.0,140.0,3.5,1135.75,789.25,,,7.0,49.1
+OC004054,S3_relaxed,V42-ZENODO_22132837-2487,BCC_benchmark::ZENODO_22132837::10.1016/j.advengsoft.2008.05.005,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 225): coarse_agg,fine_agg",350.0,0.0,0.0,0.0,0.0,0.0,0.0,140.0,5.25,,,,,90.0,71.3
+OC004054,S3_relaxed,V4-BCC-004200,BCC::10.1016/j.advengsoft.2008.05.005,rep,,representative,350.0,0.0,0.0,0.0,0.0,0.0,0.0,140.0,5.25,1144.6,795.4,,,90.0,71.3
+OC003755,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-274,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",327.5,0.0,121.89999999999984,35.09999999999997,0.0,0.0,0.0,206.2,6.02,784.0,784.0,33.499999999999964,,28.0,46.0
+OC003755,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2716,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,327.5,0.0,121.9,35.1,33.5,0.0,0.0,206.2,6.02,784.0,784.0,,,28.0,46.0
+OC003755,S4_relaxed_scm_conflict,V4-BCC-003897,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,327.5,0.0,121.9,35.1,33.5,0.0,0.0,206.2,6.02,784.0,784.0,,,28.0,46.0
+OC002063,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-667,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",522.5,0.0,0.0,0.0,0.0,0.0,27.5,176.0,11.0,932.0,725.0,0.0,,90.0,103.5
+OC002063,S4_relaxed_scm_conflict,V42-ZENODO_22132837-329,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,522.5,0.0,0.0,0.0,0.0,27.5,0.0,176.0,11.0,932.0,725.0,,,90.0,103.5
+OC002063,S4_relaxed_scm_conflict,V4-BCC-002130,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,522.5,0.0,0.0,0.0,0.0,27.5,0.0,176.0,11.0,932.0,725.0,,,90.0,103.5
+OC003734,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-253,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",382.5,0.0,85.30000000000017,16.699999999999978,0.0,0.0,0.0,206.2,6.02,793.1,793.1,33.499999999999964,,28.0,38.7
+OC003734,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2695,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,382.5,0.0,85.3,16.7,33.5,0.0,0.0,206.2,6.02,793.1,793.1,,,28.0,38.7
+OC003734,S4_relaxed_scm_conflict,V4-BCC-003876,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,382.5,0.0,85.3,16.7,33.5,0.0,0.0,206.2,6.02,793.1,793.1,,,28.0,38.7
+OC003749,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-268,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",345.9,0.0,85.30000000000017,16.699999999999978,0.0,0.0,0.0,206.2,6.93,790.2,790.2,70.09999999999982,,28.0,28.7
+OC003749,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2710,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,345.9,0.0,85.3,16.7,70.1,0.0,0.0,206.2,6.93,790.2,790.2,,,28.0,28.7
+OC003749,S4_relaxed_scm_conflict,V4-BCC-003891,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,345.9,0.0,85.3,16.7,70.1,0.0,0.0,206.2,6.93,790.2,790.2,,,28.0,28.7
+OC003758,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-277,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",325.0,0.0,100.0,25.0,0.0,0.0,0.0,190.0,6.25,816.7,816.7,50.0,,28.0,43.8
+OC003758,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2719,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,325.0,0.0,100.0,25.0,50.0,0.0,0.0,190.0,6.25,816.7,816.7,,,28.0,43.8
+OC003758,S4_relaxed_scm_conflict,V4-BCC-003900,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,325.0,0.0,100.0,25.0,50.0,0.0,0.0,190.0,6.25,816.7,816.7,,,28.0,43.8
+OC002111,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-691,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",440.0,82.5,0.0,13.75,0.0,0.0,13.75,176.0,7.0,928.0,722.0,0.0,,90.0,113.1
+OC002111,S4_relaxed_scm_conflict,V42-ZENODO_22132837-377,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,440.0,82.5,0.0,13.75,0.0,13.75,0.0,176.0,7.0,928.0,722.0,,,90.0,113.1
+OC002111,S4_relaxed_scm_conflict,V4-BCC-002178,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,440.0,82.5,0.0,13.75,0.0,13.75,0.0,176.0,7.0,928.0,722.0,,,90.0,113.1
+OC038058,S4_relaxed_scm_conflict,V4-V3-025286,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,380.0,95.0,0.0,0.0,0.0,0.0,0.0,228.0,0.0,932.0,594.0,,,28.0,36.45
+OC038058,S4_relaxed_scm_conflict,V4-V3-017905,V3::FIGSHARE_21431478,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 81): slag,coarse_agg,fine_agg",380.0,0.0,0.0,0.0,0.0,0.0,0.0,228.0,0.0,794.0,912.0,,,28.0,36.5
+OC038058,S4_relaxed_scm_conflict,V4-V3-020847,V3::FIGSHARE_7028369,strict_round,correct,exact copy,380.0,95.0,0.0,0.0,0.0,0.0,0.0,228.0,0.0,932.0,594.0,,,28.0,36.447769788
+OC038058,S4_relaxed_scm_conflict,V4-V3-053076,V3::UCI_165,rep,,representative,380.0,95.0,0.0,0.0,0.0,0.0,0.0,228.0,0.0,932.0,594.0,,,28.0,36.45
+OC002090,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-417,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",220.0,247.5,0.0,0.0,0.0,0.0,82.5,176.0,8.0,919.0,715.0,0.0,,28.0,83.1
+OC002090,S4_relaxed_scm_conflict,V42-ZENODO_22132837-356,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,220.0,247.5,0.0,0.0,0.0,82.5,0.0,176.0,8.0,919.0,715.0,,,28.0,83.1
+OC002090,S4_relaxed_scm_conflict,V4-BCC-002157,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,220.0,247.5,0.0,0.0,0.0,82.5,0.0,176.0,8.0,919.0,715.0,,,28.0,83.1
+OC003756,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-275,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",309.2,0.0,121.89999999999998,16.69999999999999,0.0,0.0,0.0,206.2,6.93,784.2,784.2,70.10000000000014,,28.0,27.8
+OC003756,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2717,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,309.2,0.0,121.9,16.7,70.1,0.0,0.0,206.2,6.93,784.2,784.2,,,28.0,27.8
+OC003756,S4_relaxed_scm_conflict,V4-BCC-003898,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,309.2,0.0,121.9,16.7,70.1,0.0,0.0,206.2,6.93,784.2,784.2,,,28.0,27.8
+OC002066,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-405,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",467.5,0.0,0.0,0.0,0.0,0.0,82.5,176.0,11.0,927.0,721.0,0.0,,28.0,98.6
+OC002066,S4_relaxed_scm_conflict,V42-ZENODO_22132837-332,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,467.5,0.0,0.0,0.0,0.0,82.5,0.0,176.0,11.0,927.0,721.0,,,28.0,98.6
+OC002066,S4_relaxed_scm_conflict,V4-BCC-002133,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,467.5,0.0,0.0,0.0,0.0,82.5,0.0,176.0,11.0,927.0,721.0,,,28.0,98.6
+OC003757,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-276,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",364.2,0.0,85.29999999999995,35.1,0.0,0.0,0.0,206.2,6.02,790.1,790.1,33.49999999999998,,28.0,51.2
+OC003757,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2718,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,364.2,0.0,85.3,35.1,33.5,0.0,0.0,206.2,6.02,790.1,790.1,,,28.0,51.2
+OC003757,S4_relaxed_scm_conflict,V4-BCC-003899,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,364.2,0.0,85.3,35.1,33.5,0.0,0.0,206.2,6.02,790.1,790.1,,,28.0,51.2
+OC003801,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-323,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",287.7,0.0,113.50000000000023,15.599999999999985,0.0,0.0,0.0,174.5,6.45,842.6,842.6,65.3000000000002,,28.0,31.9
+OC003801,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2765,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,287.7,0.0,113.5,15.6,65.3,0.0,0.0,174.5,6.45,842.6,842.6,,,28.0,31.9
+OC003801,S4_relaxed_scm_conflict,V4-BCC-003946,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,287.7,0.0,113.5,15.6,65.3,0.0,0.0,174.5,6.45,842.6,842.6,,,28.0,31.9
+OC002104,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-424,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",440.0,0.0,82.5,13.75,0.0,0.0,13.75,176.0,7.5,917.0,714.0,0.0,,28.0,78.5
+OC002104,S4_relaxed_scm_conflict,V42-ZENODO_22132837-370,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,440.0,0.0,82.5,13.75,0.0,13.75,0.0,176.0,7.5,917.0,714.0,,,28.0,78.5
+OC002104,S4_relaxed_scm_conflict,V4-BCC-002171,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,440.0,0.0,82.5,13.75,0.0,13.75,0.0,176.0,7.5,917.0,714.0,,,28.0,78.5
+OC002114,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-429,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",220.0,247.5,0.0,41.25,0.0,0.0,41.25,176.0,7.55,915.0,713.0,0.0,,28.0,74.1
+OC002114,S4_relaxed_scm_conflict,V42-ZENODO_22132837-380,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,220.0,247.5,0.0,41.25,0.0,41.25,0.0,176.0,7.55,915.0,713.0,,,28.0,74.1
+OC002114,S4_relaxed_scm_conflict,V4-BCC-002181,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,220.0,247.5,0.0,41.25,0.0,41.25,0.0,176.0,7.55,915.0,713.0,,,28.0,74.1
+OC003803,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-325,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",327.5,0.0,121.89999999999984,35.09999999999997,0.0,0.0,0.0,187.5,6.02,808.3,808.3,33.499999999999964,,28.0,55.4
+OC003803,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2767,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,327.5,0.0,121.9,35.1,33.5,0.0,0.0,187.5,6.02,808.3,808.3,,,28.0,55.4
+OC003803,S4_relaxed_scm_conflict,V4-BCC-003948,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,327.5,0.0,121.9,35.1,33.5,0.0,0.0,187.5,6.02,808.3,808.3,,,28.0,55.4
+OC002087,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-679,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",440.0,82.5,0.0,0.0,0.0,0.0,27.5,176.0,8.0,929.0,724.0,0.0,,90.0,106.2
+OC002087,S4_relaxed_scm_conflict,V42-ZENODO_22132837-353,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,440.0,82.5,0.0,0.0,0.0,27.5,0.0,176.0,8.0,929.0,724.0,,,90.0,106.2
+OC002087,S4_relaxed_scm_conflict,V4-BCC-002154,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,440.0,82.5,0.0,0.0,0.0,27.5,0.0,176.0,8.0,929.0,724.0,,,90.0,106.2
+OC003736,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-255,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",327.5,0.0,85.30000000000017,35.09999999999997,0.0,0.0,0.0,206.2,6.93,787.2,787.2,70.09999999999982,,28.0,47.7
+OC003736,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2697,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,327.5,0.0,85.3,35.1,70.1,0.0,0.0,206.2,6.93,787.2,787.2,,,28.0,47.7
+OC003736,S4_relaxed_scm_conflict,V4-BCC-003878,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,327.5,0.0,85.3,35.1,70.1,0.0,0.0,206.2,6.93,787.2,787.2,,,28.0,47.7
+OC003787,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-309,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",325.0,0.0,100.0,25.0,0.0,0.0,0.0,190.0,6.25,816.7,816.7,50.0,,28.0,37.6
+OC003787,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2751,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,325.0,0.0,100.0,25.0,50.0,0.0,0.0,190.0,6.25,816.7,816.7,,,28.0,37.6
+OC003787,S4_relaxed_scm_conflict,V4-BCC-003932,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,325.0,0.0,100.0,25.0,50.0,0.0,0.0,190.0,6.25,816.7,816.7,,,28.0,37.6
+OC002088,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-416,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",330.0,165.0,0.0,0.0,0.0,0.0,55.0,176.0,8.0,924.0,720.0,0.0,,28.0,81.2
+OC002088,S4_relaxed_scm_conflict,V42-ZENODO_22132837-354,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,330.0,165.0,0.0,0.0,0.0,55.0,0.0,176.0,8.0,924.0,720.0,,,28.0,81.2
+OC002088,S4_relaxed_scm_conflict,V4-BCC-002155,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,330.0,165.0,0.0,0.0,0.0,55.0,0.0,176.0,8.0,924.0,720.0,,,28.0,81.2
+OC003751,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-270,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",290.9,0.0,121.89999999999984,35.09999999999997,0.0,0.0,0.0,187.5,6.93,805.4,805.4,70.09999999999982,,28.0,50.8
+OC003751,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2712,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,290.9,0.0,121.9,35.1,70.1,0.0,0.0,187.5,6.93,805.4,805.4,,,28.0,50.8
+OC003751,S4_relaxed_scm_conflict,V4-BCC-003893,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,290.9,0.0,121.9,35.1,70.1,0.0,0.0,187.5,6.93,805.4,805.4,,,28.0,50.8
+OC002099,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-685,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",522.5,0.0,0.0,13.75,0.0,0.0,13.75,176.0,9.0,931.0,724.0,0.0,,90.0,100.7
+OC002099,S4_relaxed_scm_conflict,V42-ZENODO_22132837-365,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,522.5,0.0,0.0,13.75,0.0,13.75,0.0,176.0,9.0,931.0,724.0,,,90.0,100.7
+OC002099,S4_relaxed_scm_conflict,V4-BCC-002166,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,522.5,0.0,0.0,13.75,0.0,13.75,0.0,176.0,9.0,931.0,724.0,,,90.0,100.7
+OC003802,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-324,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",321.8,0.0,113.50000000000024,15.599999999999968,0.0,0.0,0.0,191.8,5.6,822.7,822.7,31.099999999999955,,28.0,30.4
+OC003802,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2766,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,321.8,0.0,113.5,15.6,31.1,0.0,0.0,191.8,5.6,822.7,822.7,,,28.0,30.4
+OC003802,S4_relaxed_scm_conflict,V4-BCC-003947,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,321.8,0.0,113.5,15.6,31.1,0.0,0.0,191.8,5.6,822.7,822.7,,,28.0,30.4
+OC002101,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-686,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",495.0,0.0,0.0,27.5,0.0,0.0,27.5,176.0,9.7,927.0,721.0,0.0,,90.0,107.2
+OC002101,S4_relaxed_scm_conflict,V42-ZENODO_22132837-367,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,495.0,0.0,0.0,27.5,0.0,27.5,0.0,176.0,9.7,927.0,721.0,,,90.0,107.2
+OC002101,S4_relaxed_scm_conflict,V4-BCC-002168,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,495.0,0.0,0.0,27.5,0.0,27.5,0.0,176.0,9.7,927.0,721.0,,,90.0,107.2
+OC002062,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-403,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",522.5,0.0,0.0,0.0,0.0,0.0,27.5,176.0,11.0,932.0,725.0,0.0,,28.0,96.3
+OC002062,S4_relaxed_scm_conflict,V42-ZENODO_22132837-328,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,522.5,0.0,0.0,0.0,0.0,27.5,0.0,176.0,11.0,932.0,725.0,,,28.0,96.3
+OC002062,S4_relaxed_scm_conflict,V4-BCC-002129,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,522.5,0.0,0.0,0.0,0.0,27.5,0.0,176.0,11.0,932.0,725.0,,,28.0,96.3
+OC003762,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-281,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",309.2,0.0,121.89999999999998,16.69999999999999,0.0,0.0,0.0,206.2,6.02,785.2,785.2,70.10000000000014,,28.0,26.4
+OC003762,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2723,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,309.2,0.0,121.9,16.7,70.1,0.0,0.0,206.2,6.02,785.2,785.2,,,28.0,26.4
+OC003762,S4_relaxed_scm_conflict,V4-BCC-003904,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,309.2,0.0,121.9,16.7,70.1,0.0,0.0,206.2,6.02,785.2,785.2,,,28.0,26.4
+OC003743,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-262,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",345.9,0.0,85.30000000000017,16.699999999999978,0.0,0.0,0.0,206.2,6.02,791.2,791.2,70.09999999999982,,28.0,29.4
+OC003743,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2704,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,345.9,0.0,85.3,16.7,70.1,0.0,0.0,206.2,6.02,791.2,791.2,,,28.0,29.4
+OC003743,S4_relaxed_scm_conflict,V4-BCC-003885,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,345.9,0.0,85.3,16.7,70.1,0.0,0.0,206.2,6.02,791.2,791.2,,,28.0,29.4
+OC003807,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-329,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",356.0,0.0,79.29999999999977,15.599999999999968,0.0,0.0,0.0,174.5,5.6,850.9,850.9,31.099999999999955,,28.0,41.7
+OC003807,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2771,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,356.0,0.0,79.3,15.6,31.1,0.0,0.0,174.5,5.6,850.9,850.9,,,28.0,41.7
+OC003807,S4_relaxed_scm_conflict,V4-BCC-003952,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,356.0,0.0,79.3,15.6,31.1,0.0,0.0,174.5,5.6,850.9,850.9,,,28.0,41.7
+OC002089,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-680,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",330.0,165.0,0.0,0.0,0.0,0.0,55.0,176.0,8.0,924.0,720.0,0.0,,90.0,103.7
+OC002089,S4_relaxed_scm_conflict,V42-ZENODO_22132837-355,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,330.0,165.0,0.0,0.0,0.0,55.0,0.0,176.0,8.0,924.0,720.0,,,90.0,103.7
+OC002089,S4_relaxed_scm_conflict,V4-BCC-002156,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,330.0,165.0,0.0,0.0,0.0,55.0,0.0,176.0,8.0,924.0,720.0,,,90.0,103.7
+OC016068,S4_relaxed_scm_conflict,V4-V3-017758,V3::FIGSHARE_21431478,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 81): calcined_clay,sp,coarse_agg,fine_agg",340.0,0.0,0.0,0.0,0.0,0.0,0.0,170.0,0.0,1430.0,600.0,,,28.0,38.4
+OC016068,S4_relaxed_scm_conflict,V4-V3-028587,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,340.0,0.0,0.0,0.0,0.0,85.0,0.0,170.0,3.7,580.0,1172.0,,,28.0,38.5
+OC003784,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-306,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",325.0,0.0,100.0,25.0,0.0,0.0,0.0,190.0,6.25,816.7,816.7,50.0,,28.0,42.9
+OC003784,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2748,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,325.0,0.0,100.0,25.0,50.0,0.0,0.0,190.0,6.25,816.7,816.7,,,28.0,42.9
+OC003784,S4_relaxed_scm_conflict,V4-BCC-003929,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,325.0,0.0,100.0,25.0,50.0,0.0,0.0,190.0,6.25,816.7,816.7,,,28.0,42.9
+OC003764,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-285,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",292.5,0.0,90.0,22.5,0.0,0.0,0.0,171.0,5.63,865.0,865.0,45.0,,28.0,34.7
+OC003764,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2727,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,292.5,0.0,90.0,22.5,45.0,0.0,0.0,171.0,5.63,865.0,865.0,,,28.0,34.7
+OC003764,S4_relaxed_scm_conflict,V4-BCC-003908,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,292.5,0.0,90.0,22.5,45.0,0.0,0.0,171.0,5.63,865.0,865.0,,,28.0,34.7
+OC003748,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-267,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",327.5,0.0,121.89999999999984,35.09999999999997,0.0,0.0,0.0,187.5,6.93,807.3,807.3,33.499999999999964,,28.0,56.9
+OC003748,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2709,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,327.5,0.0,121.9,35.1,33.5,0.0,0.0,187.5,6.93,807.3,807.3,,,28.0,56.9
+OC003748,S4_relaxed_scm_conflict,V4-BCC-003890,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,327.5,0.0,121.9,35.1,33.5,0.0,0.0,187.5,6.93,807.3,807.3,,,28.0,56.9
+OC002076,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-410,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",330.0,0.0,165.0,0.0,0.0,0.0,55.0,176.0,6.0,903.0,703.0,0.0,,28.0,84.2
+OC002076,S4_relaxed_scm_conflict,V42-ZENODO_22132837-342,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,330.0,0.0,165.0,0.0,0.0,55.0,0.0,176.0,6.0,903.0,703.0,,,28.0,84.2
+OC002076,S4_relaxed_scm_conflict,V4-BCC-002143,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,330.0,0.0,165.0,0.0,0.0,55.0,0.0,176.0,6.0,903.0,703.0,,,28.0,84.2
+OC003767,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-288,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",290.9,0.0,121.89999999999984,35.09999999999997,0.0,0.0,0.0,187.5,6.02,806.4,806.4,70.09999999999982,,28.0,48.3
+OC003767,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2730,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,290.9,0.0,121.9,35.1,70.1,0.0,0.0,187.5,6.02,806.4,806.4,,,28.0,48.3
+OC003767,S4_relaxed_scm_conflict,V4-BCC-003911,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,290.9,0.0,121.9,35.1,70.1,0.0,0.0,187.5,6.02,806.4,806.4,,,28.0,48.3
+OC003809,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-331,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",304.8,0.0,79.29999999999977,32.59999999999999,0.0,0.0,0.0,174.5,5.6,846.3,846.3,65.30000000000024,,28.0,33.3
+OC003809,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2773,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,304.8,0.0,79.3,32.6,65.3,0.0,0.0,174.5,5.6,846.3,846.3,,,28.0,33.3
+OC003809,S4_relaxed_scm_conflict,V4-BCC-003954,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,304.8,0.0,79.3,32.6,65.3,0.0,0.0,174.5,5.6,846.3,846.3,,,28.0,33.3
+OC003814,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-336,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",321.8,0.0,79.29999999999977,15.599999999999968,0.0,0.0,0.0,191.8,5.6,826.6,826.6,65.30000000000024,,28.0,27.2
+OC003814,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2778,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,321.8,0.0,79.3,15.6,65.3,0.0,0.0,191.8,5.6,826.6,826.6,,,28.0,27.2
+OC003814,S4_relaxed_scm_conflict,V4-BCC-003959,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,321.8,0.0,79.3,15.6,65.3,0.0,0.0,191.8,5.6,826.6,826.6,,,28.0,27.2
+OC039383,S4_relaxed_scm_conflict,V42-MENDELEY_dd62d5hyzr_v2-00042,V3_unparsed::MENDELEY_dd62d5hyzr_v2,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 23): other_scm,874.9,0.0,0.0,44.0,0.0,0.0,43.7,202.1,45.9,0.0,1273.4,0.0,,7.0,106.67
+OC039383,S4_relaxed_scm_conflict,V4-V3-032193,V3::MENDELEY_98583gp5hp_v1,strict_exact,correct,exact copy,874.9,0.0,0.0,43.7,0.0,0.0,0.0,202.1,45.9,0.0,1273.4,0.0,,7.0,106.71
+OC039383,S4_relaxed_scm_conflict,V42-MENDELEY_85r7bh4zsz_v1-00057,V3_unparsed::MENDELEY_85r7bh4zsz_v1,strict_exact,correct,exact copy,874.9,0.0,0.0,43.7,0.0,0.0,0.0,202.1,45.9,0.0,1273.4,0.0,,7.0,106.71
+OC039383,S4_relaxed_scm_conflict,V4-V3-054656,V3::ZENODO_15473351,rep,,representative,874.9,0.0,0.0,43.7,0.0,0.0,0.0,202.1,45.9,0.0,1273.4,0.0,,7.0,106.71
+OC003746,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-265,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",345.9,0.0,121.89999999999984,16.699999999999978,0.0,0.0,0.0,206.2,6.93,786.1,786.1,33.499999999999964,,28.0,32.8
+OC003746,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2707,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,345.9,0.0,121.9,16.7,33.5,0.0,0.0,206.2,6.93,786.1,786.1,,,28.0,32.8
+OC003746,S4_relaxed_scm_conflict,V4-BCC-003888,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,345.9,0.0,121.9,16.7,33.5,0.0,0.0,206.2,6.93,786.1,786.1,,,28.0,32.8
+OC003768,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-289,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 90): limestone,inert_filler",309.2,0.0,121.89999999999998,16.69999999999999,0.0,0.0,0.0,187.5,6.02,809.4,809.4,70.10000000000014,,28.0,35.9
+OC003768,S4_relaxed_scm_conflict,V42-ZENODO_22132837-2731,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2020.118781,strict_exact,correct,exact copy,309.2,0.0,121.9,16.7,70.1,0.0,0.0,187.5,6.02,809.4,809.4,,,28.0,35.9
+OC003768,S4_relaxed_scm_conflict,V4-BCC-003912,BCC::10.1016/j.conbuildmat.2020.118781,rep,,representative,309.2,0.0,121.9,16.7,70.1,0.0,0.0,187.5,6.02,809.4,809.4,,,28.0,35.9
+OC002086,S4_relaxed_scm_conflict,V42-ZENODO_23397622_core-415,DL1027::ZENODO_23397622_core,lineage_relaxed,correct,"column swap/drop inside established lineage (K matches 130): calcined_clay,other_scm",440.0,82.5,0.0,0.0,0.0,0.0,27.5,176.0,8.0,929.0,724.0,0.0,,28.0,89.7
+OC002086,S4_relaxed_scm_conflict,V42-ZENODO_22132837-352,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,440.0,82.5,0.0,0.0,0.0,27.5,0.0,176.0,8.0,929.0,724.0,,,28.0,89.7
+OC002086,S4_relaxed_scm_conflict,V4-BCC-002153,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,440.0,82.5,0.0,0.0,0.0,27.5,0.0,176.0,8.0,929.0,724.0,,,28.0,89.7
+OC003216,S5_const_ratio,V4-V3-018467,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,168.0,0.0,112.0,0.0,0.0,0.0,0.0,157.0,2.1,1041.0,802.0,,,3.0,10.4
+OC003216,S5_const_ratio,V43-ZENODO_18239422-00207,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,168.0,0.0,112.0,0.0,0.0,0.0,0.0,157.0,2.1,1041.0,802.0,,,3.0,9.006400000000001
+OC003216,S5_const_ratio,V42-ZENODO_22132837-1898,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,168.0,0.0,112.0,0.0,0.0,0.0,0.0,157.0,2.31,1041.0,802.0,,,3.0,10.4
+OC003216,S5_const_ratio,V4-BCC-003346,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,168.0,0.0,112.0,0.0,0.0,0.0,0.0,157.0,2.31,1041.0,802.0,,,3.0,10.4
+OC003266,S5_const_ratio,V4-V3-018499,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,3.3,1089.0,756.0,,,28.0,34.5
+OC003266,S5_const_ratio,V43-ZENODO_18239422-00257,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,3.3,1089.0,756.0,,,28.0,29.877
+OC003266,S5_const_ratio,V42-ZENODO_22132837-1948,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,3.63,1089.0,756.0,,,28.0,34.5
+OC003266,S5_const_ratio,V4-BCC-003396,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,3.63,1089.0,756.0,,,28.0,34.5
+OC057228,S5_const_ratio,V4-V3-062149,V3::ZENODO_21051633,const_ratio,correct,converted copy x0.9620,792.0,0.0,0.0,264.0,0.0,0.0,0.0,173.0,21.1,0.0,1056.0,0.0,,28.0,145.7
+OC057228,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v3-00026,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,151.5
+OC057228,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v2-00085,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,792.0,0.0,0.0,264.0,0.0,0.0,0.0,173.0,21.1,0.0,1056.0,0.0,,28.0,151.5
+OC003246,S5_const_ratio,V4-BCC-003416,BCC::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,365.0,44.6
+OC003246,S5_const_ratio,V4-V3-018484,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,365.0,44.6
+OC003246,S5_const_ratio,V4-V3-018508,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,365.0,44.6
+OC003246,S5_const_ratio,V43-ZENODO_18239422-00237,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,365.0,38.6236
+OC003246,S5_const_ratio,V43-ZENODO_18239422-00277,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,365.0,38.6236
+OC003246,S5_const_ratio,V42-ZENODO_22132837-1928,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,365.0,44.6
+OC003246,S5_const_ratio,V42-ZENODO_22132837-1968,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,365.0,44.6
+OC003246,S5_const_ratio,V4-BCC-003376,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,365.0,44.6
+OC003302,S5_const_ratio,V4-V3-018526,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,5.0,1089.0,756.0,,,365.0,55.8
+OC003302,S5_const_ratio,V43-ZENODO_18239422-00301,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,5.0,1089.0,756.0,,,365.0,48.322799999999994
+OC003302,S5_const_ratio,V42-ZENODO_22132837-1992,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,5.5,1089.0,756.0,,,365.0,55.8
+OC003302,S5_const_ratio,V4-BCC-003440,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,5.5,1089.0,756.0,,,365.0,55.8
+OC003264,S5_const_ratio,V4-V3-018497,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,3.3,1089.0,756.0,,,3.0,13.3
+OC003264,S5_const_ratio,V43-ZENODO_18239422-00255,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,3.3,1089.0,756.0,,,3.0,11.517800000000001
+OC003264,S5_const_ratio,V42-ZENODO_22132837-1946,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,3.63,1089.0,756.0,,,3.0,13.3
+OC003264,S5_const_ratio,V4-BCC-003394,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,3.63,1089.0,756.0,,,3.0,13.3
+OC003248,S5_const_ratio,V4-V3-018485,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,0.8,985.0,743.0,,,3.0,17.6
+OC003248,S5_const_ratio,V43-ZENODO_18239422-00239,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,0.8,985.0,743.0,,,3.0,15.241600000000002
+OC003248,S5_const_ratio,V42-ZENODO_22132837-1930,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,0.88,985.0,743.0,,,3.0,17.6
+OC003248,S5_const_ratio,V4-BCC-003378,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,0.88,985.0,743.0,,,3.0,17.6
+OC003228,S5_const_ratio,V4-V3-018477,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,3.9,1106.0,801.0,,,91.0,30.6
+OC003228,S5_const_ratio,V43-ZENODO_18239422-00219,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,3.9,1106.0,801.0,,,91.0,26.4996
+OC003228,S5_const_ratio,V42-ZENODO_22132837-1910,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,4.29,1106.0,801.0,,,91.0,30.6
+OC003228,S5_const_ratio,V4-BCC-003358,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,4.29,1106.0,801.0,,,91.0,30.6
+OC050198,S5_const_ratio,V4-V3-017347,V3::FIGSHARE_21431478,const_ratio,correct,converted copy x0.9143,430.0,0.0,0.0,0.0,0.0,0.0,0.0,184.9,0.0,1295.0,555.0,,,28.0,42.1
+OC050198,S5_const_ratio,V42-MENDELEY_3xvfyycp8d_v1-892,DL1027::MENDELEY_3xvfyycp8d_v1,rep,,representative,430.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,0.0,1295.0,555.0,,,28.0,38.4
+OC009652,S5_const_ratio,V4-V3-040058,V3::MENDELEY_c246hf3znb_v1,const_ratio,correct,converted copy x1.1765,176.0,0.0,176.0,0.0,0.0,0.0,0.0,211.0,0.0,940.0,872.0,,,28.0,29.07
+OC009652,S5_const_ratio,V4-V3-047674,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,"converted copy, age-less side x0.8500",176.0,0.0,176.0,0.0,0.0,0.0,0.0,211.0,0.0,940.0,872.0,,,,29.07
+OC009652,S5_const_ratio,V4-V3-018388,V3::FIGSHARE_25139018,rep,,representative,176.0,0.0,176.0,0.0,0.0,0.0,0.0,211.0,0.0,940.0,872.0,,,28.0,34.2
+OC003243,S5_const_ratio,V4-BCC-003413,BCC::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,56.0,37.2
+OC003243,S5_const_ratio,V4-V3-018482,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,56.0,37.2
+OC003243,S5_const_ratio,V4-V3-018506,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,56.0,37.2
+OC003243,S5_const_ratio,V43-ZENODO_18239422-00234,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,56.0,32.2152
+OC003243,S5_const_ratio,V43-ZENODO_18239422-00274,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,56.0,32.2152
+OC003243,S5_const_ratio,V42-ZENODO_22132837-1925,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,56.0,37.2
+OC003243,S5_const_ratio,V42-ZENODO_22132837-1965,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,56.0,37.2
+OC003243,S5_const_ratio,V4-BCC-003373,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,56.0,37.2
+OC003240,S5_const_ratio,V4-BCC-003410,BCC::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,3.0,20.4
+OC003240,S5_const_ratio,V4-V3-018479,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,3.0,20.4
+OC003240,S5_const_ratio,V4-V3-018503,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,3.0,20.4
+OC003240,S5_const_ratio,V43-ZENODO_18239422-00231,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,3.0,17.6664
+OC003240,S5_const_ratio,V43-ZENODO_18239422-00271,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,3.0,17.6664
+OC003240,S5_const_ratio,V42-ZENODO_22132837-1922,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,3.0,20.4
+OC003240,S5_const_ratio,V42-ZENODO_22132837-1962,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,3.0,20.4
+OC003240,S5_const_ratio,V4-BCC-003370,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,3.0,20.4
+OC009816,S5_const_ratio,V4-V3-040172,V3::MENDELEY_c246hf3znb_v1,const_ratio,correct,converted copy x1.1765,260.0,0.0,120.0,20.0,0.0,0.0,0.0,180.0,0.0,858.0,930.0,,,28.0,22.1
+OC009816,S5_const_ratio,V4-V3-048317,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,"converted copy, age-less side x0.8500",260.0,0.0,120.0,20.0,0.0,0.0,0.0,180.0,0.0,858.0,930.0,,,,22.099999999999998
+OC009816,S5_const_ratio,V4-V3-018718,V3::FIGSHARE_25139018,rep,,representative,260.0,0.0,120.0,20.0,0.0,0.0,0.0,180.0,0.0,858.0,930.0,,,28.0,26.0
+OC003214,S5_const_ratio,V4-V3-018466,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.5,1003.0,788.0,,,365.0,43.2
+OC003214,S5_const_ratio,V43-ZENODO_18239422-00205,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.5,1003.0,788.0,,,365.0,37.4112
+OC003214,S5_const_ratio,V42-ZENODO_22132837-1896,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.55,1003.0,788.0,,,365.0,43.2
+OC003214,S5_const_ratio,V4-BCC-003344,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.55,1003.0,788.0,,,365.0,43.2
+OC057522,S5_const_ratio,V4-V3-062324,V3::ZENODO_21051633,const_ratio,correct,converted copy x0.9620,850.34,0.0,0.0,149.66,0.0,0.0,0.0,200.0,14.03,0.0,1173.47,0.0,,7.0,126.2
+OC057522,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v2-00413,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,850.34,0.0,0.0,149.66,0.0,0.0,0.0,200.0,14.03,0.0,1173.47,0.0,,7.0,131.16
+OC057523,S5_const_ratio,V4-V3-062351,V3::ZENODO_21051633,const_ratio,correct,converted copy x0.9620,850.34,0.0,0.0,149.66,0.0,0.0,0.0,200.0,10.03,0.0,1181.97,0.0,,7.0,123.5
+OC057523,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v2-00414,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,850.34,0.0,0.0,149.66,0.0,0.0,0.0,200.0,10.03,0.0,1181.97,0.0,,7.0,128.35
+OC003257,S5_const_ratio,V4-V3-018492,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,1.7,1017.0,752.0,,,7.0,24.7
+OC003257,S5_const_ratio,V43-ZENODO_18239422-00248,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,1.7,1017.0,752.0,,,7.0,21.3902
+OC003257,S5_const_ratio,V42-ZENODO_22132837-1939,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,1.87,1017.0,752.0,,,7.0,24.7
+OC003257,S5_const_ratio,V4-BCC-003387,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,1.87,1017.0,752.0,,,7.0,24.7
+OC057519,S5_const_ratio,V4-V3-062377,V3::ZENODO_21051633,const_ratio,correct,converted copy x0.9620,750.19,0.0,0.0,249.81,0.0,0.0,0.0,200.0,12.0,0.0,1140.29,0.0,,7.0,120.8
+OC057519,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v2-00410,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,750.19,0.0,0.0,249.81,0.0,0.0,0.0,200.0,12.0,0.0,1140.29,0.0,,7.0,125.52
+OC009810,S5_const_ratio,V4-V3-040170,V3::MENDELEY_c246hf3znb_v1,const_ratio,correct,converted copy x1.1765,340.0,0.0,40.0,20.0,0.0,0.0,0.0,180.0,0.0,863.0,935.0,,,28.0,23.8
+OC009810,S5_const_ratio,V4-V3-048315,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,"converted copy, age-less side x0.8500",340.0,0.0,40.0,20.0,0.0,0.0,0.0,180.0,0.0,863.0,935.0,,,,23.8
+OC009810,S5_const_ratio,V4-V3-018712,V3::FIGSHARE_25139018,rep,,representative,340.0,0.0,40.0,20.0,0.0,0.0,0.0,180.0,0.0,863.0,935.0,,,28.0,28.0
+OC003226,S5_const_ratio,V4-V3-018475,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,3.9,1106.0,801.0,,,28.0,23.5
+OC003226,S5_const_ratio,V43-ZENODO_18239422-00217,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,3.9,1106.0,801.0,,,28.0,20.351
+OC003226,S5_const_ratio,V42-ZENODO_22132837-1908,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,4.29,1106.0,801.0,,,28.0,23.5
+OC003226,S5_const_ratio,V4-BCC-003356,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,4.29,1106.0,801.0,,,28.0,23.5
+OC057307,S5_const_ratio,V4-V3-062097,V3::ZENODO_21051633,const_ratio,correct,converted copy x0.9620,960.0,0.0,0.0,240.0,0.0,0.0,0.0,207.0,24.0,0.0,960.0,0.0,,28.0,150.2
+OC057307,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v3-00046,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,156.1392529
+OC057307,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v2-00196,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,960.0,0.0,0.0,240.0,0.0,0.0,0.0,207.0,24.0,0.0,960.0,0.0,,28.0,156.14
+OC009654,S5_const_ratio,V4-V3-040059,V3::MENDELEY_c246hf3znb_v1,const_ratio,correct,converted copy x1.1765,176.0,88.0,88.0,0.0,0.0,0.0,0.0,211.0,0.0,951.0,881.0,,,28.0,36.465
+OC009654,S5_const_ratio,V4-V3-047675,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,"converted copy, age-less side x0.8500",176.0,88.0,88.0,0.0,0.0,0.0,0.0,211.0,0.0,951.0,881.0,,,,36.464999999999996
+OC009654,S5_const_ratio,V4-V3-018390,V3::FIGSHARE_25139018,rep,,representative,176.0,88.0,88.0,0.0,0.0,0.0,0.0,211.0,0.0,951.0,881.0,,,28.0,42.9
+OC003210,S5_const_ratio,V4-V3-018463,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.5,1003.0,788.0,,,28.0,25.4
+OC003210,S5_const_ratio,V43-ZENODO_18239422-00201,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.5,1003.0,788.0,,,28.0,21.996399999999998
+OC003210,S5_const_ratio,V42-ZENODO_22132837-1892,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.55,1003.0,788.0,,,28.0,25.4
+OC003210,S5_const_ratio,V4-BCC-003340,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.55,1003.0,788.0,,,28.0,25.4
+OC009801,S5_const_ratio,V4-V3-040167,V3::MENDELEY_c246hf3znb_v1,const_ratio,correct,converted copy x1.1765,280.0,0.0,120.0,0.0,0.0,0.0,0.0,180.0,0.0,852.0,933.0,,,28.0,17.85
+OC009801,S5_const_ratio,V4-V3-048312,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,"converted copy, age-less side x0.8500",280.0,0.0,120.0,0.0,0.0,0.0,0.0,180.0,0.0,852.0,933.0,,,,17.849999999999998
+OC009801,S5_const_ratio,V4-V3-018703,V3::FIGSHARE_25139018,rep,,representative,280.0,0.0,120.0,0.0,0.0,0.0,0.0,180.0,0.0,852.0,933.0,,,28.0,21.0
+OC003206,S5_const_ratio,V4-V3-018460,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,280.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,988.0,777.0,,,365.0,36.5
+OC003206,S5_const_ratio,V43-ZENODO_18239422-00197,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,280.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,988.0,777.0,,,365.0,31.608999999999998
+OC003206,S5_const_ratio,V42-ZENODO_22132837-1888,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,280.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,988.0,777.0,,,365.0,36.5
+OC003206,S5_const_ratio,V4-BCC-003336,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,280.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,988.0,777.0,,,365.0,36.5
+OC003281,S5_const_ratio,V4-V3-018510,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,1.5,985.0,743.0,,,7.0,22.4
+OC003281,S5_const_ratio,V43-ZENODO_18239422-00280,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,1.5,985.0,743.0,,,7.0,19.3984
+OC003281,S5_const_ratio,V42-ZENODO_22132837-1971,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,1.65,985.0,743.0,,,7.0,22.4
+OC003281,S5_const_ratio,V4-BCC-003419,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,1.65,985.0,743.0,,,7.0,22.4
+OC057515,S5_const_ratio,V4-V3-062347,V3::ZENODO_21051633,const_ratio,correct,converted copy x0.9620,720.0,0.0,0.0,180.0,0.0,0.0,0.0,180.0,12.6,0.0,1296.0,0.0,,7.0,124.0
+OC057515,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v2-00406,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,720.0,0.0,0.0,180.0,0.0,0.0,0.0,180.0,12.6,0.0,1296.0,0.0,,7.0,128.85
+OC003202,S5_const_ratio,V4-V3-018457,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,280.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,988.0,777.0,,,28.0,25.0
+OC003202,S5_const_ratio,V43-ZENODO_18239422-00193,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,280.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,988.0,777.0,,,28.0,21.65
+OC003202,S5_const_ratio,V42-ZENODO_22132837-1884,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,280.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,988.0,777.0,,,28.0,25.0
+OC003202,S5_const_ratio,V4-BCC-003332,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,280.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,988.0,777.0,,,28.0,25.0
+OC039633,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v2-00480,V3_unparsed::MENDELEY_dd62d5hyzr_v2,lineage_relaxed,correct,column swap/drop inside established lineage (K matches 23): ,720.0,0.0,0.0,80.0,0.0,0.0,0.0,160.0,29.6,0.0,1422.9,0.0,,90.0,130.2
+OC039633,S5_const_ratio,V4-V3-062331,V3::ZENODO_21051633,const_ratio,correct,converted copy x0.9620,720.0,0.0,0.0,80.0,0.0,0.0,0.0,160.0,29.6,0.0,1422.9,0.0,,90.0,125.3
+OC039633,S5_const_ratio,V4-V3-054996,V3::ZENODO_15473351,rep,,representative,720.0,0.0,0.0,80.0,0.0,0.0,0.0,160.0,29.6,0.0,1422.9,0.0,,90.0,130.283018867924
+OC003289,S5_const_ratio,V4-V3-018516,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,2.7,1017.0,752.0,,,7.0,21.5
+OC003289,S5_const_ratio,V43-ZENODO_18239422-00288,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,2.7,1017.0,752.0,,,7.0,18.619
+OC003289,S5_const_ratio,V42-ZENODO_22132837-1979,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,2.97,1017.0,752.0,,,7.0,21.5
+OC003289,S5_const_ratio,V4-BCC-003427,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,2.97,1017.0,752.0,,,7.0,21.5
+OC009798,S5_const_ratio,V4-V3-040166,V3::MENDELEY_c246hf3znb_v1,const_ratio,correct,converted copy x1.1765,320.0,0.0,80.0,0.0,0.0,0.0,0.0,180.0,0.0,865.0,937.0,,,28.0,22.1
+OC009798,S5_const_ratio,V4-V3-048311,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,"converted copy, age-less side x0.8500",320.0,0.0,80.0,0.0,0.0,0.0,0.0,180.0,0.0,865.0,937.0,,,,22.099999999999998
+OC009798,S5_const_ratio,V4-V3-018700,V3::FIGSHARE_25139018,rep,,representative,320.0,0.0,80.0,0.0,0.0,0.0,0.0,180.0,0.0,865.0,937.0,,,28.0,26.0
+OC003296,S5_const_ratio,V4-V3-018521,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,5.0,1089.0,756.0,,,3.0,12.1
+OC003296,S5_const_ratio,V43-ZENODO_18239422-00295,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,5.0,1089.0,756.0,,,3.0,10.4786
+OC003296,S5_const_ratio,V42-ZENODO_22132837-1986,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,5.5,1089.0,756.0,,,3.0,12.1
+OC003296,S5_const_ratio,V4-BCC-003434,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,136.0,0.0,204.0,0.0,0.0,0.0,0.0,124.0,5.5,1089.0,756.0,,,3.0,12.1
+OC003224,S5_const_ratio,V4-V3-018473,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,3.9,1106.0,801.0,,,3.0,9.7
+OC003224,S5_const_ratio,V43-ZENODO_18239422-00215,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,3.9,1106.0,801.0,,,3.0,8.4002
+OC003224,S5_const_ratio,V42-ZENODO_22132837-1906,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,4.29,1106.0,801.0,,,3.0,9.7
+OC003224,S5_const_ratio,V4-BCC-003354,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,112.0,0.0,168.0,0.0,0.0,0.0,0.0,124.0,4.29,1106.0,801.0,,,3.0,9.7
+OC003250,S5_const_ratio,V4-V3-018487,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,0.8,985.0,743.0,,,28.0,36.5
+OC003250,S5_const_ratio,V43-ZENODO_18239422-00241,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,0.8,985.0,743.0,,,28.0,31.608999999999998
+OC003250,S5_const_ratio,V42-ZENODO_22132837-1932,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,0.88,985.0,743.0,,,28.0,36.5
+OC003250,S5_const_ratio,V4-BCC-003380,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,272.0,0.0,68.0,0.0,0.0,0.0,0.0,188.0,0.88,985.0,743.0,,,28.0,36.5
+OC057315,S5_const_ratio,V4-V3-062227,V3::ZENODO_21051633,const_ratio,correct,converted copy x0.9620,960.0,0.0,0.0,240.0,0.0,0.0,0.0,260.0,24.0,0.0,960.0,0.0,,28.0,136.4
+OC057315,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v3-00048,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,141.7846799
+OC057315,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v2-00204,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,960.0,0.0,0.0,240.0,0.0,0.0,0.0,260.0,24.0,0.0,960.0,0.0,,28.0,141.78
+OC057249,S5_const_ratio,V4-V3-062282,V3::ZENODO_21051633,const_ratio,correct,converted copy x0.9620,950.0,0.0,0.0,255.0,0.0,0.0,0.0,189.0,31.0,0.0,873.0,0.0,,28.0,130.8
+OC057249,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v3-00034,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,136.0
+OC057249,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v2-00108,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,950.0,0.0,0.0,255.0,0.0,0.0,0.0,189.0,31.0,0.0,873.0,0.0,,28.0,136.0
+OC003262,S5_const_ratio,V4-V3-018496,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,1.7,1017.0,752.0,,,365.0,62.4
+OC003262,S5_const_ratio,V43-ZENODO_18239422-00253,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,1.7,1017.0,752.0,,,365.0,54.038399999999996
+OC003262,S5_const_ratio,V42-ZENODO_22132837-1944,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,1.87,1017.0,752.0,,,365.0,62.4
+OC003262,S5_const_ratio,V4-BCC-003392,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,204.0,0.0,136.0,0.0,0.0,0.0,0.0,163.0,1.87,1017.0,752.0,,,365.0,62.4
+OC057229,S5_const_ratio,V4-V3-062088,V3::ZENODO_21051633,const_ratio,correct,converted copy x0.9620,784.0,0.0,0.0,261.0,0.0,0.0,0.0,171.0,20.9,0.0,1045.0,0.0,,28.0,152.0
+OC057229,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v3-00027,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,158.0
+OC057229,S5_const_ratio,V42-MENDELEY_dd62d5hyzr_v2-00086,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,784.0,0.0,0.0,261.0,0.0,0.0,0.0,171.0,20.9,0.0,1045.0,0.0,,28.0,158.0
+OC003244,S5_const_ratio,V4-BCC-003414,BCC::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,91.0,40.3
+OC003244,S5_const_ratio,V4-V3-018483,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,91.0,40.3
+OC003244,S5_const_ratio,V4-V3-018507,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,91.0,40.3
+OC003244,S5_const_ratio,V43-ZENODO_18239422-00235,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,91.0,34.8998
+OC003244,S5_const_ratio,V43-ZENODO_18239422-00275,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.4,977.0,737.0,,,91.0,34.8998
+OC003244,S5_const_ratio,V42-ZENODO_22132837-1926,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,91.0,40.3
+OC003244,S5_const_ratio,V42-ZENODO_22132837-1966,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,91.0,40.3
+OC003244,S5_const_ratio,V4-BCC-003374,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,340.0,0.0,0.0,0.0,0.0,0.0,0.0,203.0,0.44,977.0,737.0,,,91.0,40.3
+OC003209,S5_const_ratio,V4-V3-018462,V3::FIGSHARE_25139018,strict_exact,correct,exact copy,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.5,1003.0,788.0,,,7.0,18.9
+OC003209,S5_const_ratio,V43-ZENODO_18239422-00200,DL1029::ZENODO_18239422,const_ratio,correct,converted copy x0.8660,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.5,1003.0,788.0,,,7.0,16.3674
+OC003209,S5_const_ratio,V42-ZENODO_22132837-1891,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2013.04.016,strict_exact,correct,exact copy,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.55,1003.0,788.0,,,7.0,18.9
+OC003209,S5_const_ratio,V4-BCC-003339,BCC::10.1016/j.conbuildmat.2013.04.016,rep,,representative,224.0,0.0,56.0,0.0,0.0,0.0,0.0,185.0,0.55,1003.0,788.0,,,7.0,18.9
+OC026697,S6_age_imputed,V4-V3-048198,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,430.1,0.0,84.99150000000002,0.0,0.0,0.0,0.0,185.5,11.332013,746.8,830.2,,,,46.546
+OC026697,S6_age_imputed,V4-V3-040158,V3::MENDELEY_c246hf3znb_v1,rep,,representative,430.1,0.0,84.99150000000002,0.0,0.0,0.0,0.0,185.5,11.332013,746.8,830.2,,,28.0,46.546
+OC002141,S6_age_imputed,V4-BCC-002966,BCC::10.1016/j.conbuildmat.2008.09.015,strict_exact,correct,column swap/drop inside established lineage (K matches 20): fine_agg,180.0,270.0,0.0,0.0,0.0,0.0,0.0,198.0,2.8,861.0,863.8,,,90.0,65.7
+OC002141,S6_age_imputed,V42-ZENODO_23397622_core-706,DL1027::ZENODO_23397622_core,strict_exact,correct,exact copy,180.0,270.0,0.0,0.0,0.0,0.0,0.0,198.0,2.8,860.0,819.0,0.0,,90.0,65.7
+OC002141,S6_age_imputed,V42-ZENODO_22132837-1394,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2008.09.015,strict_exact,correct,column swap/drop inside established lineage (K matches 20): fine_agg,180.0,270.0,0.0,0.0,0.0,0.0,0.0,198.0,2.8,861.0,863.8,,,90.0,65.7
+OC002141,S6_age_imputed,V42-ZENODO_22132837-407,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,180.0,270.0,0.0,0.0,0.0,0.0,0.0,198.0,2.8,860.0,819.0,,,90.0,65.7
+OC002141,S6_age_imputed,V4-V3-047635,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,180.0,270.0,0.0,0.0,0.0,0.0,0.0,198.0,2.8,861.0,819.0,,,,65.7
+OC002141,S6_age_imputed,V4-BCC-002208,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,180.0,270.0,0.0,0.0,0.0,0.0,0.0,198.0,2.8,860.0,819.0,,,90.0,65.7
+OC008318,S6_age_imputed,V4-BCC-007495,BCC::10.1016/j.cscm.2024.e03868,strict_exact,correct,column swap/drop inside established lineage (K matches 46): sp,213.5,0.0,174.2,0.0,0.0,0.0,0.0,159.2,11.7,1043.6,771.9,,,28.0,44.64
+OC008318,S6_age_imputed,V4-V3-053511,V3::UCI_165,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,213.5,0.0,174.2,0.0,0.0,0.0,0.0,159.2,11.7,1043.6,771.9,,,28.0,44.64
+OC008318,S6_age_imputed,V4-V3-025721,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 53): sp,213.5,0.0,174.2,0.0,0.0,0.0,0.0,159.2,11.7,1043.6,771.9,,,28.0,44.64
+OC008318,S6_age_imputed,V43-MENDELEY_c8g7smdgzs_v1-00118,DL1029::MENDELEY_c8g7smdgzs_v1,strict_exact,correct,column swap/drop inside established lineage (K matches 55): sp,213.5,0.0,174.24,0.0,0.0,0.0,0.0,159.21,11.66,1043.6,771.9,,,28.0,44.64
+OC008318,S6_age_imputed,V4-V3-020923,V3::FIGSHARE_7028369,strict_round,correct,column swap/drop inside established lineage (K matches 55): sp,213.5,0.0,174.24,0.0,0.0,0.0,0.0,159.21,11.66,1043.6,771.9,,,28.0,44.63667624
+OC008318,S6_age_imputed,V4-V3-047355,V3::MENDELEY_npwgdyy4np_v2,age_imputed_relaxed,uncertain,"K equal, columns differ (fly_ash,sp), weak lineage (K matches 0)",213.5,0.0,124.8,0.0,0.0,0.0,0.0,159.2,11.7,1043.6,771.9,,,,44.61
+OC008318,S6_age_imputed,V4-BCC-008704,BCC::10.3390/ma14174934,rep,,representative,213.5,0.0,174.24,0.0,0.0,0.0,0.0,158.9734,0.05,1043.6,771.9,,,28.0,44.64
+OC026604,S6_age_imputed,V4-V3-047748,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,424.0,0.0,51.0,39.0,0.0,0.0,0.0,204.0,10.28,785.0,908.0,,,,35.7
+OC026604,S6_age_imputed,V4-V3-040064,V3::MENDELEY_c246hf3znb_v1,rep,,representative,424.0,0.0,51.0,39.0,0.0,0.0,0.0,204.0,10.28,785.0,908.0,,,28.0,35.7
+OC026617,S6_age_imputed,V4-V3-047761,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,308.0,0.0,154.0,51.0,0.0,0.0,0.0,204.0,10.26,785.0,908.0,,,,25.59
+OC026617,S6_age_imputed,V4-V3-040077,V3::MENDELEY_c246hf3znb_v1,rep,,representative,308.0,0.0,154.0,51.0,0.0,0.0,0.0,204.0,10.26,785.0,908.0,,,28.0,25.59
+OC067807,S6_age_imputed,V43-MENDELEY_3ph7nk4jzz_v1-00456,DL1029::MENDELEY_3ph7nk4jzz_v1,strict_exact,correct,exact copy,410.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,1048.0,642.0,,,28.0,48.6
+OC067807,S6_age_imputed,V4-V3-017314,V3::FIGSHARE_21431478,strict_exact,correct,exact copy,410.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,1048.0,642.0,,,28.0,48.6
+OC067807,S6_age_imputed,V4-V3-017318,V3::FIGSHARE_21431478,strict_exact,correct,exact copy,410.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,1048.0,642.0,,,28.0,48.6
+OC067807,S6_age_imputed,V4-V3-017327,V3::FIGSHARE_21431478,strict_exact,correct,exact copy,410.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,1048.0,642.0,,,28.0,48.6
+OC067807,S6_age_imputed,V4-V3-050647,V3::MENDELEY_wc898ff5pj_v2,age_imputed_strict,correct,exact copy,410.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,1048.0,642.0,,,,48.6
+OC067807,S6_age_imputed,V4-V3-050691,V3::MENDELEY_wc898ff5pj_v2,age_imputed_strict,correct,exact copy,410.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,1048.0,642.0,,,,48.6
+OC067807,S6_age_imputed,V43-MENDELEY_3ph7nk4jzz_v1-00431,DL1029::MENDELEY_3ph7nk4jzz_v1,rep,,representative,410.0,0.0,0.0,0.0,0.0,0.0,0.0,225.0,0.0,1048.0,642.0,,,28.0,48.6
+OC038812,S6_age_imputed,V4-V3-054054,V3::UCI_165,strict_exact,correct,exact copy,255.3,98.8,77.0,0.0,0.0,0.0,0.0,188.6,6.5,919.0,749.3,,,28.0,33.8
+OC038812,S6_age_imputed,V4-V3-026201,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,255.0,99.0,77.0,0.0,0.0,0.0,0.0,189.0,6.0,919.0,749.0,,,28.0,33.8
+OC038812,S6_age_imputed,V4-V3-026264,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,255.3,98.8,77.0,0.0,0.0,0.0,0.0,188.6,6.5,919.0,749.3,,,28.0,33.8
+OC038812,S6_age_imputed,V4-V3-021536,V3::FIGSHARE_7028369,strict_round,correct,exact copy,255.0,99.0,77.0,0.0,0.0,0.0,0.0,189.0,6.0,919.0,749.0,,,28.0,33.79811352
+OC038812,S6_age_imputed,V4-V3-021945,V3::FIGSHARE_7028369,strict_round,correct,exact copy,255.3,98.8,77.0,0.0,0.0,0.0,0.0,188.6,6.5,919.0,749.3,,,28.0,33.798802996
+OC038812,S6_age_imputed,V4-V3-047402,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,255.0,99.0,77.0,0.0,0.0,0.0,0.0,189.0,6.0,919.0,749.0,,,,33.8
+OC038812,S6_age_imputed,V4-V3-047468,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,255.3,98.8,77.0,0.0,0.0,0.0,0.0,188.6,6.5,919.0,749.3,,,,33.8
+OC038812,S6_age_imputed,V4-V3-053991,V3::UCI_165,rep,,representative,255.0,99.0,77.0,0.0,0.0,0.0,0.0,189.0,6.0,919.0,749.0,,,28.0,33.8
+OC002042,S6_age_imputed,V42-ZENODO_23397622_core-393,DL1027::ZENODO_23397622_core,strict_exact,correct,exact copy,550.0,0.0,0.0,0.0,0.0,0.0,0.0,176.0,8.43,935.0,728.0,0.0,,28.0,80.9
+OC002042,S6_age_imputed,V42-ZENODO_22132837-308,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,550.0,0.0,0.0,0.0,0.0,0.0,0.0,176.0,8.43,935.0,728.0,,,28.0,80.9
+OC002042,S6_age_imputed,V42-MENDELEY_4wg28f2352_v1-00029,V3_unparsed::MENDELEY_4wg28f2352_v1,age_imputed_strict,correct,exact copy,550.0,0.0,0.0,0.0,0.0,0.0,0.0,176.0,8.43,935.0,728.0,,,,80.9
+OC002042,S6_age_imputed,V4-BCC-002109,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,550.0,0.0,0.0,0.0,0.0,0.0,0.0,176.0,8.43,935.0,728.0,,,28.0,80.9
+OC026712,S6_age_imputed,V4-V3-048370,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,294.0,0.0,126.0,0.0,0.0,0.0,0.0,159.6,1.26,855.0,855.0,,,,44.199999999999996
+OC026712,S6_age_imputed,V4-V3-040181,V3::MENDELEY_c246hf3znb_v1,rep,,representative,294.0,0.0,126.0,0.0,0.0,0.0,0.0,159.6,1.26,855.0,855.0,,,28.0,44.2
+OC038423,S6_age_imputed,V4-V3-025718,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,173.8,93.4,159.9,0.0,0.0,0.0,0.0,172.3,9.7,1007.2,746.6,,,28.0,37.81
+OC038423,S6_age_imputed,V4-V3-021507,V3::FIGSHARE_7028369,strict_exact,correct,exact copy,173.81,93.37,159.9,0.0,0.0,0.0,0.0,172.34,9.73,1007.2,746.6,,,28.0,37.810863839999996
+OC038423,S6_age_imputed,V4-V3-047439,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,173.8,93.4,159.9,0.0,0.0,0.0,0.0,172.3,9.7,1007.2,746.6,,,,37.81
+OC038423,S6_age_imputed,V4-V3-053508,V3::UCI_165,rep,,representative,173.8,93.4,159.9,0.0,0.0,0.0,0.0,172.3,9.7,1007.2,746.6,,,28.0,37.81
+OC008189,S6_age_imputed,V42-MENDELEY_4wg28f2352_v1-00002,V3_unparsed::MENDELEY_4wg28f2352_v1,age_imputed_relaxed,uncertain,"K equal, columns differ (sp), weak lineage (K matches 0)",280.0,0.0,120.0,0.0,0.0,0.0,0.0,156.0,1.4,900.0,946.0,,,,45.0
+OC008189,S6_age_imputed,V4-BCC-008536,BCC::10.3390/ma14174934,rep,,representative,280.0,0.0,120.0,0.0,0.0,0.0,0.0,156.0,0.35,900.0,946.0,,,28.0,45.0
+OC026731,S6_age_imputed,V4-V3-048400,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,270.0,135.0,0.0,45.0,0.0,0.0,0.0,189.0,1.8,778.0,979.4,,,,40.0
+OC026731,S6_age_imputed,V4-V3-040200,V3::MENDELEY_c246hf3znb_v1,rep,,representative,270.0,135.0,0.0,45.0,0.0,0.0,0.0,189.0,1.8,778.0,979.4,,,28.0,40.0
+OC026627,S6_age_imputed,V4-V3-047876,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,200.0,0.0,192.0,8.0,0.0,0.0,0.0,90.0,0.6,1014.0,739.0,,,,36.97
+OC026627,S6_age_imputed,V4-V3-040087,V3::MENDELEY_c246hf3znb_v1,rep,,representative,200.0,0.0,192.0,8.0,0.0,0.0,0.0,90.0,0.6,1014.0,739.0,,,28.0,36.97
+OC001736,S6_age_imputed,V4-V3-017116,V3::FIGSHARE_21431478,strict_exact,correct,exact copy,250.0,0.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1111.0,732.0,,,28.0,22.7
+OC001736,S6_age_imputed,V42-ZENODO_22132837-2,BCC_benchmark::ZENODO_22132837::10.1016/j.cemconcomp.2007.01.001,strict_exact,correct,exact copy,250.0,0.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1111.0,732.0,,,28.0,22.7
+OC001736,S6_age_imputed,V4-V3-055539,V3::ZENODO_16400488,age_imputed_strict,correct,exact copy,250.0,0.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1111.0,732.0,,,,22.7
+OC001736,S6_age_imputed,V4-BCC-001803,BCC::10.1016/j.cemconcomp.2007.01.001,rep,,representative,250.0,0.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1111.0,732.0,,,28.0,22.7
+OC038755,S6_age_imputed,V4-V3-026113,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,310.0,143.0,111.0,0.0,0.0,0.0,0.0,168.0,22.0,914.0,651.0,,,28.0,33.69
+OC038755,S6_age_imputed,V4-V3-021721,V3::FIGSHARE_7028369,strict_round,correct,exact copy,310.0,143.0,111.0,0.0,0.0,0.0,0.0,168.0,22.0,914.0,651.0,,,28.0,33.68779736
+OC038755,S6_age_imputed,V4-V3-047455,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,310.0,143.0,111.0,0.0,0.0,0.0,0.0,168.0,22.0,914.0,651.0,,,,33.69
+OC038755,S6_age_imputed,V4-V3-053903,V3::UCI_165,rep,,representative,310.0,143.0,111.0,0.0,0.0,0.0,0.0,168.0,22.0,914.0,651.0,,,28.0,33.69
+OC038754,S6_age_imputed,V4-V3-054059,V3::UCI_165,strict_exact,correct,exact copy,151.8,178.1,138.7,0.0,0.0,0.0,0.0,167.5,18.3,944.0,694.6,,,28.0,36.35
+OC038754,S6_age_imputed,V4-V3-026112,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,152.0,178.0,139.0,0.0,0.0,0.0,0.0,168.0,18.0,944.0,695.0,,,28.0,36.35
+OC038754,S6_age_imputed,V4-V3-026269,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,151.8,178.1,138.7,0.0,0.0,0.0,0.0,167.5,18.3,944.0,694.6,,,28.0,36.35
+OC038754,S6_age_imputed,V4-V3-021140,V3::FIGSHARE_7028369,strict_exact,correct,exact copy,151.8,178.1,138.7,0.0,0.0,0.0,0.0,167.5,18.3,944.0,694.6,,,28.0,36.349864196
+OC038754,S6_age_imputed,V4-V3-021260,V3::FIGSHARE_7028369,strict_exact,correct,exact copy,152.0,178.0,139.0,0.0,0.0,0.0,0.0,168.0,18.0,944.0,695.0,,,28.0,36.34917472
+OC038754,S6_age_imputed,V4-V3-047399,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,151.8,178.1,138.7,0.0,0.0,0.0,0.0,167.5,18.3,944.0,694.6,,,,36.35
+OC038754,S6_age_imputed,V4-V3-047470,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,152.0,178.0,139.0,0.0,0.0,0.0,0.0,168.0,18.0,944.0,695.0,,,,36.35
+OC038754,S6_age_imputed,V4-V3-053902,V3::UCI_165,rep,,representative,152.0,178.0,139.0,0.0,0.0,0.0,0.0,168.0,18.0,944.0,695.0,,,28.0,36.35
+OC038752,S6_age_imputed,V4-V3-054057,V3::UCI_165,strict_exact,correct,exact copy,153.6,144.2,112.3,0.0,0.0,0.0,0.0,220.1,10.1,923.2,657.9,,,28.0,16.5
+OC038752,S6_age_imputed,V4-V3-026110,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,154.0,144.0,112.0,0.0,0.0,0.0,0.0,220.0,10.0,923.0,658.0,,,28.0,16.5
+OC038752,S6_age_imputed,V4-V3-026267,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,153.6,144.2,112.3,0.0,0.0,0.0,0.0,220.1,10.1,923.2,657.9,,,28.0,16.5
+OC038752,S6_age_imputed,V4-V3-021075,V3::FIGSHARE_7028369,strict_exact,correct,exact copy,154.0,144.0,112.0,0.0,0.0,0.0,0.0,220.0,10.0,923.0,658.0,,,28.0,16.49916068
+OC038752,S6_age_imputed,V4-V3-047504,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,153.6,144.2,112.3,0.0,0.0,0.0,0.0,220.1,10.1,923.2,657.9,,,,16.5
+OC038752,S6_age_imputed,V4-V3-047510,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,154.0,144.0,112.0,0.0,0.0,0.0,0.0,220.0,10.0,923.0,658.0,,,,16.5
+OC038752,S6_age_imputed,V4-V3-053900,V3::UCI_165,rep,,representative,154.0,144.0,112.0,0.0,0.0,0.0,0.0,220.0,10.0,923.0,658.0,,,28.0,16.5
+OC026645,S6_age_imputed,V4-V3-047937,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,178.5,210.0,0.0,31.5,0.0,0.0,0.0,67.83,2.016,861.0,861.0,,,,33.66
+OC026645,S6_age_imputed,V4-V3-040105,V3::MENDELEY_c246hf3znb_v1,rep,,representative,178.5,210.0,0.0,31.5,0.0,0.0,0.0,67.83,2.016,861.0,861.0,,,28.0,33.66
+OC026616,S6_age_imputed,V4-V3-047760,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,321.0,0.0,154.0,39.0,0.0,0.0,0.0,204.0,10.28,785.0,908.0,,,,27.2
+OC026616,S6_age_imputed,V4-V3-040076,V3::MENDELEY_c246hf3znb_v1,rep,,representative,321.0,0.0,154.0,39.0,0.0,0.0,0.0,204.0,10.28,785.0,908.0,,,28.0,27.2
+OC026672,S6_age_imputed,V4-V3-048112,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,384.85,0.0,0.0,47.57,0.0,0.0,0.0,151.35,5.19,1144.6,706.5,,,,64.6
+OC026672,S6_age_imputed,V4-V3-040133,V3::MENDELEY_c246hf3znb_v1,rep,,representative,384.85,0.0,0.0,47.57,0.0,0.0,0.0,151.35,5.19,1144.6,706.5,,,28.0,64.6
+OC026698,S6_age_imputed,V4-V3-048204,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,401.8,0.0,113.322,0.0,0.0,0.0,0.0,185.5,11.332684,729.4,810.9,,,,45.475
+OC026698,S6_age_imputed,V4-V3-040159,V3::MENDELEY_c246hf3znb_v1,rep,,representative,401.8,0.0,113.322,0.0,0.0,0.0,0.0,185.5,11.332684,729.4,810.9,,,28.0,45.475
+OC026688,S6_age_imputed,V4-V3-048167,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,355.0,296.0,0.0,89.0,0.0,0.0,0.0,151.0,8.88,1069.0,507.0,,,,122.5785
+OC026688,S6_age_imputed,V4-V3-040149,V3::MENDELEY_c246hf3znb_v1,rep,,representative,355.0,296.0,0.0,89.0,0.0,0.0,0.0,151.0,8.88,1069.0,507.0,,,28.0,122.5785
+OC026644,S6_age_imputed,V4-V3-047936,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,189.0,210.0,0.0,21.0,0.0,0.0,0.0,71.82000000000001,2.016,863.0,863.0,,,,34.0
+OC026644,S6_age_imputed,V4-V3-040104,V3::MENDELEY_c246hf3znb_v1,rep,,representative,189.0,210.0,0.0,21.0,0.0,0.0,0.0,71.82000000000001,2.016,863.0,863.0,,,28.0,34.0
+OC038847,S6_age_imputed,V4-V3-026306,V3::MENDELEY_7ns5bvy6ry_v1,strict_exact,correct,exact copy,148.5,139.4,108.6,0.0,0.0,0.0,0.0,192.7,6.1,892.4,780.0,,,28.0,23.7
+OC038847,S6_age_imputed,V4-V3-020925,V3::FIGSHARE_7028369,strict_round,correct,exact copy,148.5,139.4,108.6,0.0,0.0,0.0,0.0,192.7,6.1,892.4,780.0,,,28.0,23.696600644
+OC038847,S6_age_imputed,V4-V3-047484,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,148.5,139.4,108.6,0.0,0.0,0.0,0.0,192.7,6.1,892.4,780.0,,,,23.7
+OC038847,S6_age_imputed,V4-V3-054096,V3::UCI_165,rep,,representative,148.5,139.4,108.6,0.0,0.0,0.0,0.0,192.7,6.1,892.4,780.0,,,28.0,23.7
+OC014268,S6_age_imputed,V4-V3-055828,V3::ZENODO_16400488,age_imputed_strict,correct,exact copy,348.36,0.0,0.0,0.0,0.0,0.0,0.0,191.6,0.0,1189.5,572.74,,,,27.0
+OC014268,S6_age_imputed,V4-V3-026678,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,348.36,0.0,0.0,0.0,0.0,0.0,0.0,191.598,0.0,1189.5,572.74,,,28.0,27.0
+OC029979,S7_within_source,V4-V3-043521,V3::MENDELEY_czb7ww5pkz_v2,within_source,correct,exact copy,923.0769230769229,0.0,92.30769230769229,184.61538461538458,0.0,0.0,0.0,177.2307692307692,16.61538461538461,0.0,1015.3846153846152,184.61538461538458,,7.0,108.2
+OC029979,S7_within_source,V4-V3-043501,V3::MENDELEY_czb7ww5pkz_v2,rep,,representative,923.0769230769229,0.0,92.30769230769229,184.61538461538458,0.0,0.0,0.0,177.2307692307692,16.61538461538461,0.0,1015.3846153846152,184.61538461538458,,7.0,108.2
+OC055837,S7_within_source,V42-ZENODO_12200570-1594,DL1027::ZENODO_12200570,within_source,correct,exact copy,,,,,,,,,,,,,,31.0,47.55360632264525
+OC055837,S7_within_source,V42-ZENODO_12200570-1558,DL1027::ZENODO_12200570,rep,,representative,,,,,,,,,,,,,,31.0,47.55360632264525
+OC052647,S7_within_source,V42-ZENODO_8150177-421,DL1027::ZENODO_8150177,within_source,correct,exact copy,438.0,0.0,0.0,0.0,0.0,0.0,0.0,175.2,6.84,,,303.3,,28.0,69.4444
+OC052647,S7_within_source,V42-ZENODO_8150177-1078,DL1027::ZENODO_8150177,rep,,representative,438.0,0.0,0.0,0.0,0.0,0.0,0.0,175.2,6.84,,,303.3,,28.0,69.4444
+OC053572,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-538,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,380.0,0.0,0.0,0.0,0.0,0.0,0.0,210.0,0.0,1000.0,815.0,,,28.0,34.4
+OC053572,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-1341,DL1027::MENDELEY_gp2nvxn6zg_v1,rep,,representative,380.0,0.0,0.0,0.0,0.0,0.0,0.0,210.0,0.0,1000.0,815.0,,,28.0,34.4
+OC013162,S7_within_source,V4-V3-024476,V3::MENDELEY_545xsxk8h7_v1,within_source,correct,exact copy,320.0,,,,,,,,,,,,,28.0,54.2
+OC013162,S7_within_source,V4-V3-024499,V3::MENDELEY_545xsxk8h7_v1,within_source,correct,exact copy,320.0,,,,,,,,,,,,,28.0,54.2
+OC013162,S7_within_source,V4-V3-024472,V3::MENDELEY_545xsxk8h7_v1,rep,,representative,320.0,,,,,,,,,,,,,28.0,54.2
+OC054135,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-2774,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,375.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,4.5,1185.0,695.0,,,28.0,50.6
+OC054135,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-3356,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,375.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,4.5,1185.0,695.0,,,28.0,50.6
+OC054135,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-2157,DL1027::MENDELEY_gp2nvxn6zg_v1,rep,,representative,375.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,4.5,1185.0,695.0,,,28.0,50.6
+OC053345,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-1404,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,160.0,4.2,1170.0,720.0,,,28.0,41.3
+OC053345,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-632,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,160.0,4.2,1170.0,720.0,,,28.0,41.3
+OC053345,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-1011,DL1027::MENDELEY_gp2nvxn6zg_v1,rep,,representative,350.0,0.0,0.0,0.0,0.0,0.0,0.0,160.0,4.2,1170.0,720.0,,,28.0,41.3
+OC069000,S7_within_source,V43-ZENODO_22641358-00560,DL1029::ZENODO_22641358,within_source,correct,exact copy,,,,,,,,172.0,,,,,,,56.0
+OC069000,S7_within_source,V43-ZENODO_22641358-00562,DL1029::ZENODO_22641358,within_source,correct,exact copy,,,,,,,,172.0,,,,,,,56.0
+OC069000,S7_within_source,V43-ZENODO_22641358-00532,DL1029::ZENODO_22641358,rep,,representative,,,,,,,,172.0,,,,,,,56.0
+OC054228,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-2718,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,300.0,0.0,0.0,0.0,0.0,0.0,0.0,145.0,3.45,1150.0,830.0,,,28.0,43.2
+OC054228,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-3198,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,300.0,0.0,0.0,0.0,0.0,0.0,0.0,145.0,3.45,1150.0,830.0,,,28.0,43.2
+OC054228,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-2254,DL1027::MENDELEY_gp2nvxn6zg_v1,rep,,representative,300.0,0.0,0.0,0.0,0.0,0.0,0.0,145.0,3.45,1150.0,830.0,,,28.0,43.2
+OC053485,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-1220,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,335.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.618,1160.0,770.0,,,7.0,34.1
+OC053485,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-210,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,335.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.618,1160.0,770.0,,,7.0,34.1
+OC053485,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-211,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,335.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.618,1160.0,770.0,,,7.0,34.1
+OC053485,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-212,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,335.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.618,1160.0,770.0,,,7.0,34.1
+OC053485,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-858,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,335.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.618,1160.0,770.0,,,7.0,34.1
+OC053485,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-859,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,335.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.618,1160.0,770.0,,,7.0,34.1
+OC053485,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-860,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,335.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.618,1160.0,770.0,,,7.0,34.1
+OC053485,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-1219,DL1027::MENDELEY_gp2nvxn6zg_v1,rep,,representative,335.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.618,1160.0,770.0,,,7.0,34.1
+OC055831,S7_within_source,V42-ZENODO_12200570-1588,DL1027::ZENODO_12200570,within_source,correct,exact copy,,,,,,,,,,,,,,31.0,51.58087569401662
+OC055831,S7_within_source,V42-ZENODO_12200570-1552,DL1027::ZENODO_12200570,rep,,representative,,,,,,,,,,,,,,31.0,51.58087569401662
+OC052007,S7_within_source,V42-ZENODO_8150177-703,DL1027::ZENODO_8150177,within_source,correct,exact copy,500.0,0.0,0.0,0.0,0.0,0.0,0.0,170.0,0.0,,,0.0,,28.0,61.87
+OC052007,S7_within_source,V42-ZENODO_8150177-269,DL1027::ZENODO_8150177,rep,,representative,500.0,0.0,0.0,0.0,0.0,0.0,0.0,170.0,0.0,,,0.0,,28.0,61.87
+OC053611,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-563,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,310.0,0.0,0.0,0.0,0.0,0.0,0.0,160.0,3.348,1115.0,805.0,,,28.0,39.0
+OC053611,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-998,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,310.0,0.0,0.0,0.0,0.0,0.0,0.0,160.0,3.348,1115.0,805.0,,,28.0,39.0
+OC053611,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-1386,DL1027::MENDELEY_gp2nvxn6zg_v1,rep,,representative,310.0,0.0,0.0,0.0,0.0,0.0,0.0,160.0,3.348,1115.0,805.0,,,28.0,39.0
+OC069165,S7_within_source,V43-ZENODO_22641358-00838,DL1029::ZENODO_22641358,within_source,correct,exact copy,426.0,0.0,0.0,0.0,0.0,0.0,0.0,170.4,,,,,,28.0,45.8
+OC069165,S7_within_source,V43-ZENODO_22641358-00880,DL1029::ZENODO_22641358,within_source,correct,exact copy,426.0,0.0,0.0,0.0,0.0,0.0,0.0,170.4,,,,,,28.0,45.8
+OC069165,S7_within_source,V43-ZENODO_22641358-00883,DL1029::ZENODO_22641358,within_source,correct,exact copy,426.0,0.0,0.0,0.0,0.0,0.0,0.0,170.4,,,,,,28.0,45.8
+OC069165,S7_within_source,V43-ZENODO_22641358-00832,DL1029::ZENODO_22641358,rep,,representative,426.0,0.0,0.0,0.0,0.0,0.0,0.0,170.4,,,,,,28.0,45.8
+OC013847,S7_within_source,V4-V3-025204,V3::MENDELEY_7chtgrwkv3_v2,within_source,correct,exact copy,500.0,,,,,,,,0.0,1221.9,523.7,,,28.0,48.9
+OC013847,S7_within_source,V4-V3-025210,V3::MENDELEY_7chtgrwkv3_v2,within_source,correct,exact copy,500.0,,,,,,,,0.0,1221.9,523.7,,,28.0,48.9
+OC013847,S7_within_source,V4-V3-025215,V3::MENDELEY_7chtgrwkv3_v2,within_source,correct,exact copy,500.0,,,,,,,,0.0,1221.9,523.7,,,28.0,48.9
+OC013847,S7_within_source,V4-V3-025198,V3::MENDELEY_7chtgrwkv3_v2,rep,,representative,500.0,,,,,,,,0.0,1221.9,523.7,,,28.0,48.9
+OC055812,S7_within_source,V42-ZENODO_12200570-1569,DL1027::ZENODO_12200570,within_source,correct,exact copy,,,,,,,,,,,,,,31.0,34.14739529940063
+OC055812,S7_within_source,V42-ZENODO_12200570-1533,DL1027::ZENODO_12200570,rep,,representative,,,,,,,,,,,,,,31.0,34.14739529940063
+OC053504,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-236,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,3.5,1170.0,715.0,,,7.0,33.9
+OC053504,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-871,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,3.5,1170.0,715.0,,,7.0,33.9
+OC053504,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-1249,DL1027::MENDELEY_gp2nvxn6zg_v1,rep,,representative,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,3.5,1170.0,715.0,,,7.0,33.9
+OC068921,S7_within_source,V43-ZENODO_22641358-00404,DL1029::ZENODO_22641358,within_source,correct,exact copy,385.0,0.0,0.0,0.0,0.0,0.0,0.0,175.175,,,,,,,42.8
+OC068921,S7_within_source,V43-ZENODO_22641358-00407,DL1029::ZENODO_22641358,within_source,correct,exact copy,385.0,0.0,0.0,0.0,0.0,0.0,0.0,175.175,,,,,,,42.8
+OC068921,S7_within_source,V43-ZENODO_22641358-00410,DL1029::ZENODO_22641358,within_source,correct,exact copy,385.0,0.0,0.0,0.0,0.0,0.0,0.0,175.175,,,,,,,42.8
+OC068921,S7_within_source,V43-ZENODO_22641358-00401,DL1029::ZENODO_22641358,rep,,representative,385.0,0.0,0.0,0.0,0.0,0.0,0.0,175.175,,,,,,,42.8
+OC010395,S7_within_source,V4-V3-020082,V3::FIGSHARE_27108202,within_source,correct,exact copy,,0.0,400.0,0.0,0.0,0.0,0.0,,10.5,875.0,875.0,,,,27.0
+OC010395,S7_within_source,V4-V3-020079,V3::FIGSHARE_27108202,rep,,representative,,0.0,400.0,0.0,0.0,0.0,0.0,,10.5,875.0,875.0,,,,27.0
+OC043065,S7_within_source,V4-V3-058728,V3::ZENODO_19387776,within_source,correct,exact copy,530.0,0.0,0.0,0.0,0.0,0.0,0.0,170.0,0.0,1044.0,756.0,,,28.0,54.2
+OC043065,S7_within_source,V4-V3-058712,V3::ZENODO_19387776,rep,,representative,530.0,0.0,0.0,0.0,0.0,0.0,0.0,170.0,0.0,1044.0,756.0,,,28.0,54.2
+OC013034,S7_within_source,V4-V3-024341,V3::MENDELEY_3p2w6ggbd3_v1,within_source,correct,exact copy,,,,,,,,,,,,,,28.0,85.0
+OC013034,S7_within_source,V4-V3-024340,V3::MENDELEY_3p2w6ggbd3_v1,rep,,representative,,,,,,,,,,,,,,28.0,85.0
+OC014746,S7_within_source,V4-V3-027408,V3::MENDELEY_7ns5bvy6ry_v1,within_source,correct,exact copy,325.13,0.0,0.0,0.0,0.0,0.0,57.37,153.0,3.25,1394.06,482.5,,,28.0,38.85
+OC014746,S7_within_source,V4-V3-027156,V3::MENDELEY_7ns5bvy6ry_v1,rep,,representative,325.13,0.0,0.0,0.0,0.0,0.0,57.37,153.0,3.2513,1394.06,482.46,,,28.0,38.85
+OC053753,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-1630,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,400.0,0.0,0.0,0.0,0.0,0.0,0.0,200.0,0.0,1235.0,585.0,,,7.0,29.2
+OC053753,S7_within_source,V42-MENDELEY_gp2nvxn6zg_v1-1629,DL1027::MENDELEY_gp2nvxn6zg_v1,rep,,representative,400.0,0.0,0.0,0.0,0.0,0.0,0.0,200.0,0.0,1235.0,585.0,,,7.0,29.2
+OC051847,S7_within_source,V42-ZENODO_8150177-619,DL1027::ZENODO_8150177,within_source,correct,exact copy,475.0,0.0,104.0,74.0,0.0,0.0,0.0,151.05,0.0,,,0.0,,28.0,107.0
+OC051847,S7_within_source,V42-ZENODO_8150177-107,DL1027::ZENODO_8150177,rep,,representative,475.0,0.0,104.0,74.0,0.0,0.0,0.0,151.05,0.0,,,0.0,,28.0,107.0
+OC025561,S7_within_source,V4-V3-039635,V3::MENDELEY_9jds3s6bp6_v1,within_source,correct,exact copy,,,,,,,,,,,,,,,31.468316912955817
+OC025561,S7_within_source,V4-V3-038855,V3::MENDELEY_9jds3s6bp6_v1,rep,,representative,,,,,,,,,,,,,,,31.468432183962502
+OC057495,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v3-00090,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,68.66135696
+OC057495,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v2-00386,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,720.0,0.0,0.0,180.0,0.0,0.0,0.0,180.0,9.0,0.0,1310.4,0.0,,28.0,68.66
+OC057156,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v3-00005,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,110.8333214
+OC057156,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v2-00005,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,614.9,274.5,0.0,0.0,0.0,0.0,25.6,151.5,45.8,0.0,1326.8,0.0,,28.0,110.83
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-1251,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,7.0,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-1257,DL1027::MENDELEY_gp2nvxn6zg_v1,gp2_sp_ignored,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,4.025,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-1258,DL1027::MENDELEY_gp2nvxn6zg_v1,gp2_sp_ignored,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,4.025,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-237,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,7.0,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-238,DL1027::MENDELEY_gp2nvxn6zg_v1,gp2_sp_ignored,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,4.025,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-239,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,7.0,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-241,DL1027::MENDELEY_gp2nvxn6zg_v1,gp2_sp_ignored,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,4.025,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-761,DL1027::MENDELEY_gp2nvxn6zg_v1,gp2_sp_ignored,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,4.025,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-872,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,7.0,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-874,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,7.0,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-917,DL1027::MENDELEY_gp2nvxn6zg_v1,gp2_sp_ignored,correct,exact copy,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,4.025,1170.0,715.0,,,7.0,27.8
+OC053505,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-1250,DL1027::MENDELEY_gp2nvxn6zg_v1,rep,,representative,350.0,0.0,0.0,0.0,0.0,0.0,0.0,165.0,7.0,1170.0,715.0,,,7.0,27.8
+OC057483,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v3-00078,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,58.21970271
+OC057483,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v2-00374,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,640.0,0.0,0.0,160.0,0.0,0.0,0.0,160.0,9.6,0.0,1446.4,0.0,,28.0,58.22
+OC057466,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v3-00071,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,106.3973064
+OC057466,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v2-00355,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,700.0,0.0,150.0,50.0,0.0,0.0,0.0,180.0,30.0,0.0,1104.0,0.0,,28.0,106.4
+OC057210,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v3-00016,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,125.0394331
+OC057210,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v2-00063,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,874.9,0.0,0.0,44.0,0.0,0.0,43.7,202.1,45.9,0.0,1273.4,0.0,,28.0,125.04
+OC057615,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v3-00114,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,142.0751466
+OC057615,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v2-00527,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,634.0,159.0,0.0,264.0,0.0,0.0,0.0,173.0,21.1,0.0,1056.0,0.0,,28.0,142.08
+OC057494,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v3-00089,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,71.12196538
+OC057494,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v2-00385,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,720.0,0.0,0.0,180.0,0.0,0.0,0.0,180.0,12.6,0.0,1296.0,0.0,,28.0,71.12
+OC053695,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-1535,DL1027::MENDELEY_gp2nvxn6zg_v1,gp2_sp_ignored,correct,exact copy,370.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.191,1135.0,760.0,,,7.0,35.0
+OC053695,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-2363,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,370.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,4.255,1135.0,760.0,,,7.0,35.0
+OC053695,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-2366,DL1027::MENDELEY_gp2nvxn6zg_v1,gp2_sp_ignored,correct,exact copy,370.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.191,1135.0,760.0,,,7.0,35.0
+OC053695,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-2984,DL1027::MENDELEY_gp2nvxn6zg_v1,within_source,correct,exact copy,370.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,4.255,1135.0,760.0,,,7.0,35.0
+OC053695,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-2988,DL1027::MENDELEY_gp2nvxn6zg_v1,gp2_sp_ignored,correct,exact copy,370.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,3.191,1135.0,760.0,,,7.0,35.0
+OC053695,S8_pointer_gp2,V42-MENDELEY_gp2nvxn6zg_v1-1534,DL1027::MENDELEY_gp2nvxn6zg_v1,rep,,representative,370.0,0.0,0.0,0.0,0.0,0.0,0.0,185.0,4.255,1135.0,760.0,,,7.0,35.0
+OC057546,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v3-00100,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,116.9829467
+OC057546,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v2-00437,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,792.0,0.0,0.0,0.0,0.0,0.0,8.0,160.0,28.8,0.0,1450.8,0.0,,28.0,116.98
+OC057435,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v3-00066,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,116.2333119
+OC057435,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v2-00324,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,960.0,0.0,0.0,144.0,0.0,0.0,0.0,163.0,34.0,300.0,717.0,115.0,,28.0,116.23
+OC057416,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v3-00064,V3_unparsed::MENDELEY_dd62d5hyzr_v3,pointer_dd62_v3_v2,correct,builder pointer (same observation),,,,,,,,,,,,,,28.0,165.9813084
+OC057416,S8_pointer_gp2,V42-MENDELEY_dd62d5hyzr_v2-00305,V3_unparsed::MENDELEY_dd62d5hyzr_v2,rep,,representative,825.8,0.0,0.0,192.3,486.2,0.0,0.0,201.4,10.5,0.0,444.4,0.0,,28.0,165.98
+OC001806,S9_const_ratio_noage,V42-ZENODO_22132837-72,BCC_benchmark::ZENODO_22132837::10.1016/j.cemconcomp.2007.01.001,strict_exact,correct,exact copy,210.0,45.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1106.0,729.0,,,28.0,23.6
+OC001806,S9_const_ratio_noage,V42-PLOSONE_Tran2021_GGBFS-44,DL1027::PLOSONE_Tran2021_GGBFS,strict_exact,correct,exact copy,210.0,45.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1106.0,729.0,,,28.0,23.6
+OC001806,S9_const_ratio_noage,V4-V3-048516,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",210.0,45.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1106.0,729.0,,,,20.060000000000002
+OC001806,S9_const_ratio_noage,V4-V3-055548,V3::ZENODO_16400488,age_imputed_strict,correct,exact copy,210.0,45.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1106.0,729.0,,,,23.6
+OC001806,S9_const_ratio_noage,V4-BCC-001873,BCC::10.1016/j.cemconcomp.2007.01.001,rep,,representative,210.0,45.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,1106.0,729.0,,,28.0,23.6
+OC004654,S9_const_ratio_noage,V42-ZENODO_8150177-427,DL1027::ZENODO_8150177,lineage_relaxed,uncertain,"K equal, columns differ (coarse_agg,fine_agg), weak lineage (K matches 4)",450.0,0.0,0.0,50.0,0.0,0.0,0.0,175.0,11.71,,,0.0,,28.0,67.5
+OC004654,S9_const_ratio_noage,V4-V3-047298,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",450.0,0.0,0.0,50.0,0.0,0.0,0.0,175.0,11.71,1203.0,647.0,,,,57.38
+OC004654,S9_const_ratio_noage,V4-BCC-004808,BCC::10.1016/j.cemconcomp.2007.09.006,rep,,representative,450.0,0.0,0.0,50.0,0.0,0.0,0.0,175.0,11.71,1203.0,647.0,,,28.0,67.5
+OC026713,S9_const_ratio_noage,V4-V3-048371,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,346.5,0.0,63.0,10.5,0.0,0.0,0.0,159.6,1.6800000000000002,864.0,864.0,,,,53.125
+OC026713,S9_const_ratio_noage,V4-V3-055622,V3::ZENODO_16400488,const_ratio_noage,correct,"converted copy, age-less side x1.1669",346.5,0.0,63.0,10.5,0.0,0.0,0.0,160.0,1.68,864.0,864.0,,,,62.0
+OC026713,S9_const_ratio_noage,V4-V3-040182,V3::MENDELEY_c246hf3znb_v1,rep,,representative,346.5,0.0,63.0,10.5,0.0,0.0,0.0,159.6,1.68,864.0,864.0,,,28.0,53.125
+OC002130,S9_const_ratio_noage,V42-ZENODO_23397622_core-437,DL1027::ZENODO_23397622_core,strict_exact,correct,exact copy,360.0,0.0,90.0,0.0,0.0,0.0,0.0,198.0,3.2,855.0,813.0,0.0,,28.0,52.1
+OC002130,S9_const_ratio_noage,V42-ZENODO_22132837-396,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,360.0,0.0,90.0,0.0,0.0,0.0,0.0,198.0,3.2,855.0,813.0,,,28.0,52.1
+OC002130,S9_const_ratio_noage,V4-V3-047609,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",360.0,0.0,90.0,0.0,0.0,0.0,0.0,198.0,3.2,855.0,813.0,,,,44.28
+OC002130,S9_const_ratio_noage,V4-BCC-002197,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,360.0,0.0,90.0,0.0,0.0,0.0,0.0,198.0,3.2,855.0,813.0,,,28.0,52.1
+OC002044,S9_const_ratio_noage,V4-BCC-008643,BCC::10.3390/ma14174934,lineage_relaxed,uncertain,"K equal, columns differ (sp), weak lineage (K matches 3)",440.0,0.0,110.0,0.0,0.0,0.0,0.0,176.0,0.69,917.0,714.0,,,28.0,69.8
+OC002044,S9_const_ratio_noage,V42-ZENODO_23397622_core-394,DL1027::ZENODO_23397622_core,strict_exact,correct,exact copy,440.0,0.0,110.0,0.0,0.0,0.0,0.0,176.0,7.43,917.0,714.0,0.0,,28.0,69.8
+OC002044,S9_const_ratio_noage,V42-ZENODO_22132837-310,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,440.0,0.0,110.0,0.0,0.0,0.0,0.0,176.0,7.43,917.0,714.0,,,28.0,69.8
+OC002044,S9_const_ratio_noage,V42-MENDELEY_4wg28f2352_v1-00031,V3_unparsed::MENDELEY_4wg28f2352_v1,age_imputed_strict,correct,exact copy,440.0,0.0,110.0,0.0,0.0,0.0,0.0,176.0,7.43,917.0,714.0,,,,69.8
+OC002044,S9_const_ratio_noage,V4-V3-047589,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",440.0,0.0,110.0,0.0,0.0,0.0,0.0,176.0,7.43,917.0,714.0,,,,59.33
+OC002044,S9_const_ratio_noage,V4-V3-048468,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",440.0,0.0,110.0,0.0,0.0,0.0,0.0,176.0,7.43,917.0,714.0,,,,59.33
+OC002044,S9_const_ratio_noage,V4-BCC-002111,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,440.0,0.0,110.0,0.0,0.0,0.0,0.0,176.0,7.43,917.0,714.0,,,28.0,69.8
+OC003999,S9_const_ratio_noage,V42-ZENODO_22132837-2986,BCC_benchmark::ZENODO_22132837::10.1080/24705314.2020.1765269,strict_exact,correct,exact copy,374.0,0.0,0.0,16.0,0.0,0.0,0.0,140.0,8.58,1045.0,862.0,,,28.0,70.21
+OC003999,S9_const_ratio_noage,V4-V3-047728,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",374.0,0.0,0.0,16.0,0.0,0.0,0.0,140.0,8.58,1045.0,862.0,,,,59.68
+OC003999,S9_const_ratio_noage,V4-BCC-004145,BCC::10.1080/24705314.2020.1765269,rep,,representative,374.0,0.0,0.0,16.0,0.0,0.0,0.0,140.0,8.58,1045.0,862.0,,,28.0,70.21
+OC026707,S9_const_ratio_noage,V4-V3-048365,V3::MENDELEY_npwgdyy4np_v2,age_imputed_strict,correct,exact copy,409.5,0.0,0.0,10.5,0.0,0.0,0.0,159.6,2.016,869.0,869.0,,,,61.709999999999994
+OC026707,S9_const_ratio_noage,V4-V3-055614,V3::ZENODO_16400488,const_ratio_noage,correct,"converted copy, age-less side x1.1669",409.5,0.0,0.0,10.5,0.0,0.0,0.0,160.0,2.016,869.0,869.0,,,,72.0
+OC026707,S9_const_ratio_noage,V4-V3-040176,V3::MENDELEY_c246hf3znb_v1,rep,,representative,409.5,0.0,0.0,10.5,0.0,0.0,0.0,159.6,2.016,869.0,869.0,,,28.0,61.70999999999999
+OC000913,S9_const_ratio_noage,V4-V3-048037,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",370.5,0.0,123.5,0.0,0.0,0.0,0.0,158.0,4.94,1151.0,647.0,,,,51.17
+OC000913,S9_const_ratio_noage,V4-BCC-000940,BCC::10.1016/j.conbuildmat.2022.126694,rep,,representative,370.5,0.0,123.5,0.0,0.0,0.0,0.0,158.0,4.94,1151.0,647.0,,,28.0,60.2
+OC002164,S9_const_ratio_noage,V42-ZENODO_23397622_core-454,DL1027::ZENODO_23397622_core,strict_exact,correct,exact copy,180.0,135.0,135.0,0.0,0.0,0.0,0.0,198.0,2.8,845.0,803.0,0.0,,28.0,45.9
+OC002164,S9_const_ratio_noage,V42-ZENODO_22132837-430,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,180.0,135.0,135.0,0.0,0.0,0.0,0.0,198.0,2.8,845.0,803.0,,,28.0,45.9
+OC002164,S9_const_ratio_noage,V4-V3-047626,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",180.0,135.0,135.0,0.0,0.0,0.0,0.0,198.0,2.8,845.0,803.0,,,,39.01
+OC002164,S9_const_ratio_noage,V4-BCC-002231,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,180.0,135.0,135.0,0.0,0.0,0.0,0.0,198.0,2.8,845.0,803.0,,,28.0,45.9
+OC002054,S9_const_ratio_noage,V42-ZENODO_23397622_core-399,DL1027::ZENODO_23397622_core,strict_exact,correct,exact copy,220.0,330.0,0.0,0.0,0.0,0.0,0.0,176.0,8.89,924.0,720.0,0.0,,28.0,78.1
+OC002054,S9_const_ratio_noage,V42-ZENODO_22132837-320,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,220.0,330.0,0.0,0.0,0.0,0.0,0.0,176.0,8.89,924.0,720.0,,,28.0,78.1
+OC002054,S9_const_ratio_noage,V4-V3-048473,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",220.0,330.0,0.0,0.0,0.0,0.0,0.0,176.0,8.89,924.0,720.0,,,,66.38499999999999
+OC002054,S9_const_ratio_noage,V4-BCC-002121,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,220.0,330.0,0.0,0.0,0.0,0.0,0.0,176.0,8.89,924.0,720.0,,,28.0,78.1
+OC005075,S9_const_ratio_noage,V4-V3-047346,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",720.0,0.0,80.0,0.0,0.0,0.0,0.0,197.0,34.0,710.0,730.0,,,,90.61
+OC005075,S9_const_ratio_noage,V4-BCC-005249,BCC::10.1016/j.cemconcomp.2019.05.012,rep,,representative,720.0,0.0,80.0,0.0,0.0,0.0,0.0,197.0,34.0,710.0,730.0,,,28.0,106.6
+OC002138,S9_const_ratio_noage,V42-ZENODO_23397622_core-441,DL1027::ZENODO_23397622_core,strict_exact,correct,exact copy,270.0,180.0,0.0,0.0,0.0,0.0,0.0,198.0,3.44,863.0,821.0,0.0,,28.0,58.0
+OC002138,S9_const_ratio_noage,V42-ZENODO_22132837-404,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,270.0,180.0,0.0,0.0,0.0,0.0,0.0,198.0,3.44,863.0,821.0,,,28.0,58.0
+OC002138,S9_const_ratio_noage,V4-V3-047613,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",270.0,180.0,0.0,0.0,0.0,0.0,0.0,198.0,3.44,863.0,821.0,,,,49.3
+OC002138,S9_const_ratio_noage,V4-BCC-002205,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,270.0,180.0,0.0,0.0,0.0,0.0,0.0,198.0,3.44,863.0,821.0,,,28.0,58.0
+OC004008,S9_const_ratio_noage,V42-ZENODO_22132837-2995,BCC_benchmark::ZENODO_22132837::10.1080/24705314.2020.1765269,strict_exact,correct,exact copy,340.0,0.0,0.0,30.0,0.0,0.0,0.0,140.0,8.14,1050.0,866.0,,,28.0,69.51
+OC004008,S9_const_ratio_noage,V4-V3-047737,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",340.0,0.0,0.0,30.0,0.0,0.0,0.0,140.0,8.139999999999999,1050.0,866.0,,,,59.08
+OC004008,S9_const_ratio_noage,V4-BCC-004154,BCC::10.1080/24705314.2020.1765269,rep,,representative,340.0,0.0,0.0,30.0,0.0,0.0,0.0,140.0,8.14,1050.0,866.0,,,28.0,69.51
+OC002461,S9_const_ratio_noage,V42-ZENODO_22132837-769,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.12.013,strict_exact,correct,exact copy,405.0,0.0,0.0,45.0,0.0,0.0,0.0,126.0,14.0,1125.0,675.0,,,28.0,113.9
+OC002461,S9_const_ratio_noage,V4-V3-048597,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",405.0,0.0,0.0,45.0,0.0,0.0,0.0,126.0,14.0,1125.0,675.0,,,,96.815
+OC002461,S9_const_ratio_noage,V4-BCC-002528,BCC::10.1016/j.conbuildmat.2010.12.013,rep,,representative,405.0,0.0,0.0,45.0,0.0,0.0,0.0,126.0,14.0,1125.0,675.0,,,28.0,113.9
+OC001196,S9_const_ratio_noage,V4-V3-047585,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",440.0,0.0,110.0,0.0,0.0,0.0,0.0,228.6,11.01,590.0,910.0,,,,28.18
+OC001196,S9_const_ratio_noage,V4-BCC-001223,BCC::10.1016/j.matdes.2010.08.043,rep,,representative,440.0,0.0,110.0,0.0,0.0,0.0,0.0,228.6,11.01,590.0,910.0,,,28.0,33.15
+OC002070,S9_const_ratio_noage,V42-ZENODO_23397622_core-407,DL1027::ZENODO_23397622_core,strict_exact,correct,exact copy,330.0,0.0,165.0,55.0,0.0,0.0,0.0,176.0,9.11,898.0,699.0,0.0,,28.0,67.2
+OC002070,S9_const_ratio_noage,V42-ZENODO_22132837-336,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2010.04.015,strict_exact,correct,exact copy,330.0,0.0,165.0,55.0,0.0,0.0,0.0,176.0,9.11,898.0,699.0,,,28.0,67.2
+OC002070,S9_const_ratio_noage,V4-V3-047599,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",330.0,0.0,165.0,55.0,0.0,0.0,0.0,176.0,9.11,898.0,699.0,,,,57.12
+OC002070,S9_const_ratio_noage,V4-V3-048478,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",330.0,0.0,165.0,55.0,0.0,0.0,0.0,176.0,9.11,898.0,699.0,,,,57.12
+OC002070,S9_const_ratio_noage,V4-BCC-002137,BCC::10.1016/j.conbuildmat.2010.04.015,rep,,representative,330.0,0.0,165.0,55.0,0.0,0.0,0.0,176.0,9.11,898.0,699.0,,,28.0,67.2
+OC000937,S9_const_ratio_noage,V4-V3-048043,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",390.3,0.0,74.1,29.6,0.0,0.0,0.0,158.0,4.94,1151.0,647.0,,,,57.29
+OC000937,S9_const_ratio_noage,V4-BCC-000964,BCC::10.1016/j.conbuildmat.2022.126694,rep,,representative,390.3,0.0,74.1,29.6,0.0,0.0,0.0,158.0,4.94,1151.0,647.0,,,28.0,67.4
+OC000945,S9_const_ratio_noage,V4-V3-048045,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",360.6,0.0,74.1,59.3,0.0,0.0,0.0,158.0,4.94,1151.0,647.0,,,,64.43
+OC000945,S9_const_ratio_noage,V4-BCC-000972,BCC::10.1016/j.conbuildmat.2022.126694,rep,,representative,360.6,0.0,74.1,59.3,0.0,0.0,0.0,158.0,4.94,1151.0,647.0,,,28.0,75.8
+OC002311,S9_const_ratio_noage,V42-ZENODO_22132837-615,BCC_benchmark::ZENODO_22132837::10.1016/j.conbuildmat.2009.12.012,strict_exact,correct,exact copy,333.0,0.0,162.0,0.0,0.0,0.0,0.0,173.0,3.71,924.0,743.0,,,28.0,58.5
+OC002311,S9_const_ratio_noage,V4-V3-047829,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",333.0,0.0,162.0,0.0,0.0,0.0,0.0,173.0,3.71,924.0,743.0,,,,49.72
+OC002311,S9_const_ratio_noage,V4-BCC-002378,BCC::10.1016/j.conbuildmat.2009.12.012,rep,,representative,333.0,0.0,162.0,0.0,0.0,0.0,0.0,173.0,3.71,924.0,743.0,,,28.0,58.5
+OC004005,S9_const_ratio_noage,V42-ZENODO_22132837-2992,BCC_benchmark::ZENODO_22132837::10.1080/24705314.2020.1765269,strict_exact,correct,exact copy,329.0,0.0,0.0,21.0,0.0,0.0,0.0,140.0,7.7,1062.0,876.0,,,28.0,68.98
+OC004005,S9_const_ratio_noage,V4-V3-047734,V3::MENDELEY_npwgdyy4np_v2,const_ratio_noage,correct,"converted copy, age-less side x0.8500",329.0,0.0,0.0,21.0,0.0,0.0,0.0,140.0,7.699999999999999,1062.0,876.0,,,,58.63
+OC004005,S9_const_ratio_noage,V4-BCC-004151,BCC::10.1080/24705314.2020.1765269,rep,,representative,329.0,0.0,0.0,21.0,0.0,0.0,0.0,140.0,7.7,1062.0,876.0,,,28.0,68.98

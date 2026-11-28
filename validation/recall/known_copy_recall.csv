@@ -1,0 +1,20 @@
+check,rows_A,K_expected,captured,captured_of_K_expected,capture_rate_vs_K,missed_K_rows_reasons,note,applicability,recall
+85r7 in 98583 (UHPC full copy),810,810.0,810,810.0,1.0,,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",1.0
+FA-AAC 15313953 in 7805018,1254,1254.0,1242,1242.0,0.99,blocked=12,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",0.99
+FA-AAC 15313953 in 7ns5,1254,1198.0,1195,1195.0,0.997,blocked=3,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",0.997
+BCC_benchmark in BCC (same DOI),2995,2830.0,2826,2826.0,0.999,,benchmark rows whose DOI is in BCC: 2995; any-BCC capture: 2906,"cross-source known lineage, recall = captured_of_K_expected / K_expected",0.999
+Tran 2021 in BCC cemconcomp.2007.01.001,200,168.0,168,168.0,1.0,,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",1.0
+BCC conbuildmat.2010.04.015 in Unal SCC core,130,130.0,130,130.0,1.0,,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",1.0
+Unal SCC core in any BCC paper,777,284.0,268,268.0,0.944,conflict=6; K_only_uncorroborated=4; blocked=3; relaxed_blocked_scm_conflict=3,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",0.944
+15473351 in 98583 (UHPC),918,643.0,631,631.0,0.981,blocked=12,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",0.981
+21051633 in 15473351 (UHPC),550,165.0,164,158.0,0.958,blocked=7,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",0.958
+dd62 v2 in earlier-library UHPC sets (98583/15473351/czb7/transcription),626,40.0,68,35.0,0.875,K_only_uncorroborated=3; blocked=2,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",0.875
+dd62 v3 -> v2 (pointer),122,0.0,116,0.0,0.0,,"no mix in v3: K not defined, pointer only","pointer check: no mix in v3, K undefined; recall = captured / rows_A",0.9508196721311476
+7805018 in 7ns5 (AAC),3153,2872.0,3009,2856.0,0.994,blocked=16,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",0.994
+36m9 GPC in 7ns5,274,262.0,262,262.0,1.0,,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",1.0
+36m9 in 7805018,274,164.0,155,155.0,0.945,blocked=9,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",0.945
+UCI_165 in 7ns5,1030,1030.0,1030,1030.0,1.0,,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",1.0
+BCC cscm.2024.e03868 in UCI_165,156,156.0,156,156.0,1.0,,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",1.0
+FIGSHARE_31792477 in wc898 (RAC),506,168.0,153,144.0,0.857,blocked=24,,"cross-source known lineage, recall = captured_of_K_expected / K_expected",0.857
+gp2nvxn6zg within-source (sheet copies),3364,,2156,,,,"distinct obs clusters 1208 (profile: ~1,207 distinct mix+age+fc keys)",within-source / parse-dup count (no K denominator),
+earlier-library tier A residual cross-source dups,372,372.0,360,,0.968,,rows whose cluster holds >=2 tierA_one rows,residual cross-source duplicates of the earlier library's tier A,0.968

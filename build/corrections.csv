@@ -1,0 +1,1007 @@
+correction_id,deposit_id,record_id,locator,column,old,new
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023291,source row 51,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023291,source row 51,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023291,source row 51,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023291,source row 51,wb,0.05530694205393001,0.4
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023291,source row 51,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023292,source row 52,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023292,source row 52,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023292,source row 52,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023292,source row 52,wb,0.05530694205393001,0.4
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023292,source row 52,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023293,source row 53,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023293,source row 53,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023293,source row 53,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023293,source row 53,wb,0.05530694205393001,0.4
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023293,source row 53,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023294,source row 54,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023294,source row 54,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023294,source row 54,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023294,source row 54,wb,0.05530694205393001,0.4
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023294,source row 54,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023295,source row 55,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023295,source row 55,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023295,source row 55,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023295,source row 55,wb,0.05530694205393001,0.4
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023295,source row 55,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023296,source row 56,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023296,source row 56,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023296,source row 56,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023296,source row 56,wb,0.05530694205393001,0.4
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023296,source row 56,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023297,source row 57,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023297,source row 57,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023297,source row 57,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023297,source row 57,wb,0.05530694205393001,0.4
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023297,source row 57,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023298,source row 58,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023298,source row 58,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023298,source row 58,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023298,source row 58,wb,0.05530694205393001,0.4
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023298,source row 58,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023299,source row 59,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023299,source row 59,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023299,source row 59,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023299,source row 59,wb,0.05530694205393001,0.4
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023299,source row 59,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023300,source row 60,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023300,source row 60,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023300,source row 60,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023300,source row 60,wb,0.05530694205393001,0.4
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023300,source row 60,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023301,source row 61,slag,1510.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023301,source row 61,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023301,source row 61,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023301,source row 61,wb,0.054285714285714284,0.3958333333333333
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023301,source row 61,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1510 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023302,source row 62,slag,1510.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023302,source row 62,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023302,source row 62,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023302,source row 62,wb,0.054285714285714284,0.3958333333333333
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023302,source row 62,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1510 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023303,source row 63,slag,1510.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023303,source row 63,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023303,source row 63,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023303,source row 63,wb,0.054285714285714284,0.3958333333333333
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023303,source row 63,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1510 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023306,source row 66,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023306,source row 66,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023306,source row 66,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023306,source row 66,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023306,source row 66,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023307,source row 67,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023307,source row 67,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023307,source row 67,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023307,source row 67,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023307,source row 67,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023308,source row 68,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023308,source row 68,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023308,source row 68,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023308,source row 68,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023308,source row 68,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023309,source row 69,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023309,source row 69,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023309,source row 69,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023309,source row 69,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023309,source row 69,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023310,source row 70,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023310,source row 70,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023310,source row 70,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023310,source row 70,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023310,source row 70,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023311,source row 71,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023311,source row 71,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023311,source row 71,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023311,source row 71,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023311,source row 71,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023312,source row 72,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023312,source row 72,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023312,source row 72,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023312,source row 72,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023312,source row 72,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023313,source row 73,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023313,source row 73,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023313,source row 73,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023313,source row 73,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023313,source row 73,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023314,source row 74,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023314,source row 74,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023314,source row 74,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023314,source row 74,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023314,source row 74,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023315,source row 75,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023315,source row 75,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023315,source row 75,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023315,source row 75,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023315,source row 75,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023316,source row 76,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023316,source row 76,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023316,source row 76,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023316,source row 76,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023316,source row 76,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023317,source row 77,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023317,source row 77,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023317,source row 77,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023317,source row 77,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023317,source row 77,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023318,source row 78,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023318,source row 78,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023318,source row 78,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023318,source row 78,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023318,source row 78,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023319,source row 79,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023319,source row 79,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023319,source row 79,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023319,source row 79,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023319,source row 79,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023320,source row 80,slag,1502.0,0.0
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023320,source row 80,coarse_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023320,source row 80,fine_agg,0.0,
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023320,source row 80,wb,0.055077452667814115,0.3983402489626556
+A1,MENDELEY_2myr3k8n4g_v1,V4-V3-023320,source row 80,notes_append,,"Corrected in 1.0.0: the source's 'blast furnace slag' column (1502 kg/m3) is an aggregate of unstated size fraction; removed from slag, coarse_agg and fine_agg left empty, wb recomputed"
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-103,UHPC-00196,wb,2.1785714285714284,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-103,UHPC-00196,wb_reported,,0.2
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-446,UHPC-00696,wb,0.21641791044776118,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-446,UHPC-00696,wb_reported,,0.2164
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-447,UHPC-00698,wb,0.21641791044776118,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-447,UHPC-00698,wb_reported,,0.2164
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-448,UHPC-00701,wb,0.21641791044776118,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-448,UHPC-00701,wb_reported,,0.2164
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-449,UHPC-00704,wb,0.21641791044776118,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-449,UHPC-00704,wb_reported,,0.2164
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-545,UHPC-00843,wb,0.3199692780337941,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-545,UHPC-00843,wb_reported,,0.16
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-546,UHPC-00844,wb,0.2914197937239412,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-546,UHPC-00844,wb_reported,,0.17
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-547,UHPC-00845,wb,0.2914197937239412,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-547,UHPC-00845,wb_reported,,0.17
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-683,UHPC-01046,wb,0.6976744186046512,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-683,UHPC-01046,wb_reported,,0.6977
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1019,UHPC-01504,wb,0.16999999999999998,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1019,UHPC-01504,wb_reported,,0.17
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1020,UHPC-01505,wb,0.16999999999999998,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1020,UHPC-01505,wb_reported,,0.17
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1021,UHPC-01506,wb,0.17,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1021,UHPC-01506,wb_reported,,0.17
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1022,UHPC-01507,wb,0.17,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1022,UHPC-01507,wb_reported,,0.17
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1403,UHPC-00696,wb,0.21641791044776118,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1403,UHPC-00696,wb_reported,,0.2164
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1404,UHPC-00698,wb,0.21641791044776118,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1404,UHPC-00698,wb_reported,,0.2164
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1405,UHPC-00701,wb,0.21641791044776118,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1405,UHPC-00701,wb_reported,,0.2164
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1406,UHPC-00701,wb,0.21641791044776118,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1406,UHPC-00701,wb_reported,,0.2164
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1407,UHPC-00701,wb,0.21641791044776118,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1407,UHPC-00701,wb_reported,,0.2164
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1592,UHPC-01043,wb,0.6976744186046512,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1592,UHPC-01043,wb_reported,,0.6977
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1593,UHPC-01043,wb,0.6976744186046512,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1593,UHPC-01043,wb_reported,,0.6977
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1594,UHPC-01046,wb,0.6976744186046512,
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1594,UHPC-01046,wb_reported,,0.6977
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-103,UHPC-00196,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-446,UHPC-00696,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-447,UHPC-00698,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-448,UHPC-00701,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-449,UHPC-00704,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-545,UHPC-00843,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-546,UHPC-00844,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-547,UHPC-00845,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-683,UHPC-01046,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1019,UHPC-01504,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1020,UHPC-01505,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1021,UHPC-01506,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1022,UHPC-01507,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1403,UHPC-00696,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1404,UHPC-00698,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1405,UHPC-00701,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1406,UHPC-00701,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1407,UHPC-00701,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1592,UHPC-01043,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1593,UHPC-01043,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+A2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1594,UHPC-01046,notes_append,,Corrected in 1.0.0: wb left empty because cement is not reported (binder incomplete); the source's own water_to_binder is given in wb_reported
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041359,"Mix-ID CS 10, source row 520",slag,85.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041359,"Mix-ID CS 10, source row 520",fine_agg,765.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041359,"Mix-ID CS 10, source row 520",wb,0.14225941422594143,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041359,"Mix-ID CS 10, source row 520",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (85 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041360,"Mix-ID CS 20, source row 521",slag,170.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041360,"Mix-ID CS 20, source row 521",fine_agg,680.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041360,"Mix-ID CS 20, source row 521",wb,0.1328125,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041360,"Mix-ID CS 20, source row 521",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (170 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041361,"Mix-ID CS 30, source row 522",slag,255.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041361,"Mix-ID CS 30, source row 522",fine_agg,595.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041361,"Mix-ID CS 30, source row 522",wb,0.12454212454212454,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041361,"Mix-ID CS 30, source row 522",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (255 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041362,"Mix-ID CS 40, source row 523",slag,340.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041362,"Mix-ID CS 40, source row 523",fine_agg,510.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041362,"Mix-ID CS 40, source row 523",wb,0.11724137931034483,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041362,"Mix-ID CS 40, source row 523",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (340 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041363,"Mix-ID CS 50, source row 524",slag,425.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041363,"Mix-ID CS 50, source row 524",fine_agg,425.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041363,"Mix-ID CS 50, source row 524",wb,0.11074918566775244,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041363,"Mix-ID CS 50, source row 524",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (425 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041364,"Mix-ID CS 60, source row 525",slag,510.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041364,"Mix-ID CS 60, source row 525",fine_agg,340.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041364,"Mix-ID CS 60, source row 525",wb,0.10493827160493827,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041364,"Mix-ID CS 60, source row 525",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (510 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041365,"Mix-ID CS 70, source row 526",slag,595.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041365,"Mix-ID CS 70, source row 526",fine_agg,255.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041365,"Mix-ID CS 70, source row 526",wb,0.09970674486803519,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041365,"Mix-ID CS 70, source row 526",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (595 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041366,"Mix-ID CS 80, source row 527",slag,680.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041366,"Mix-ID CS 80, source row 527",fine_agg,170.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041366,"Mix-ID CS 80, source row 527",wb,0.09497206703910614,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041366,"Mix-ID CS 80, source row 527",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (680 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041367,"Mix-ID CS 90, source row 528",slag,765.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041367,"Mix-ID CS 90, source row 528",fine_agg,85.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041367,"Mix-ID CS 90, source row 528",wb,0.09066666666666667,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041367,"Mix-ID CS 90, source row 528",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (765 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041368,"Mix-ID CS 100, source row 529",slag,850.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041368,"Mix-ID CS 100, source row 529",fine_agg,0.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041368,"Mix-ID CS 100, source row 529",wb,0.08673469387755102,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041368,"Mix-ID CS 100, source row 529",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (850 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041369,"Mix-ID CS 10, source row 530",slag,85.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041369,"Mix-ID CS 10, source row 530",fine_agg,765.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041369,"Mix-ID CS 10, source row 530",wb,0.14225941422594143,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041369,"Mix-ID CS 10, source row 530",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (85 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041370,"Mix-ID CS 20, source row 531",slag,170.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041370,"Mix-ID CS 20, source row 531",fine_agg,680.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041370,"Mix-ID CS 20, source row 531",wb,0.1328125,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041370,"Mix-ID CS 20, source row 531",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (170 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041371,"Mix-ID CS 30, source row 532",slag,255.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041371,"Mix-ID CS 30, source row 532",fine_agg,595.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041371,"Mix-ID CS 30, source row 532",wb,0.12454212454212454,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041371,"Mix-ID CS 30, source row 532",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (255 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041372,"Mix-ID CS 40, source row 533",slag,340.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041372,"Mix-ID CS 40, source row 533",fine_agg,510.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041372,"Mix-ID CS 40, source row 533",wb,0.11724137931034483,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041372,"Mix-ID CS 40, source row 533",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (340 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041373,"Mix-ID CS 50, source row 534",slag,425.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041373,"Mix-ID CS 50, source row 534",fine_agg,425.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041373,"Mix-ID CS 50, source row 534",wb,0.11074918566775244,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041373,"Mix-ID CS 50, source row 534",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (425 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041374,"Mix-ID CS 60, source row 535",slag,510.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041374,"Mix-ID CS 60, source row 535",fine_agg,340.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041374,"Mix-ID CS 60, source row 535",wb,0.10493827160493827,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041374,"Mix-ID CS 60, source row 535",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (510 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041375,"Mix-ID CS 70, source row 536",slag,595.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041375,"Mix-ID CS 70, source row 536",fine_agg,255.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041375,"Mix-ID CS 70, source row 536",wb,0.09970674486803519,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041375,"Mix-ID CS 70, source row 536",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (595 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041376,"Mix-ID CS 80, source row 537",slag,680.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041376,"Mix-ID CS 80, source row 537",fine_agg,170.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041376,"Mix-ID CS 80, source row 537",wb,0.09497206703910614,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041376,"Mix-ID CS 80, source row 537",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (680 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041377,"Mix-ID CS 90, source row 538",slag,765.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041377,"Mix-ID CS 90, source row 538",fine_agg,85.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041377,"Mix-ID CS 90, source row 538",wb,0.09066666666666667,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041377,"Mix-ID CS 90, source row 538",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (765 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041378,"Mix-ID CS 100, source row 539",slag,850.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041378,"Mix-ID CS 100, source row 539",fine_agg,0.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041378,"Mix-ID CS 100, source row 539",wb,0.08673469387755102,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041378,"Mix-ID CS 100, source row 539",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (850 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041379,"Mix-ID CS 10, source row 540",slag,85.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041379,"Mix-ID CS 10, source row 540",fine_agg,765.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041379,"Mix-ID CS 10, source row 540",wb,0.14225941422594143,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041379,"Mix-ID CS 10, source row 540",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (85 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041380,"Mix-ID CS 20, source row 541",slag,170.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041380,"Mix-ID CS 20, source row 541",fine_agg,680.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041380,"Mix-ID CS 20, source row 541",wb,0.1328125,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041380,"Mix-ID CS 20, source row 541",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (170 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041381,"Mix-ID CS 30, source row 542",slag,255.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041381,"Mix-ID CS 30, source row 542",fine_agg,595.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041381,"Mix-ID CS 30, source row 542",wb,0.12454212454212454,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041381,"Mix-ID CS 30, source row 542",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (255 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041382,"Mix-ID CS 40, source row 543",slag,340.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041382,"Mix-ID CS 40, source row 543",fine_agg,510.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041382,"Mix-ID CS 40, source row 543",wb,0.11724137931034483,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041382,"Mix-ID CS 40, source row 543",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (340 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041383,"Mix-ID CS 50, source row 544",slag,425.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041383,"Mix-ID CS 50, source row 544",fine_agg,425.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041383,"Mix-ID CS 50, source row 544",wb,0.11074918566775244,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041383,"Mix-ID CS 50, source row 544",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (425 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041384,"Mix-ID CS 60, source row 545",slag,510.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041384,"Mix-ID CS 60, source row 545",fine_agg,340.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041384,"Mix-ID CS 60, source row 545",wb,0.10493827160493827,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041384,"Mix-ID CS 60, source row 545",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (510 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041385,"Mix-ID CS 70, source row 546",slag,595.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041385,"Mix-ID CS 70, source row 546",fine_agg,255.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041385,"Mix-ID CS 70, source row 546",wb,0.09970674486803519,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041385,"Mix-ID CS 70, source row 546",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (595 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041386,"Mix-ID CS 80, source row 547",slag,680.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041386,"Mix-ID CS 80, source row 547",fine_agg,170.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041386,"Mix-ID CS 80, source row 547",wb,0.09497206703910614,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041386,"Mix-ID CS 80, source row 547",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (680 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041387,"Mix-ID CS 90, source row 548",slag,765.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041387,"Mix-ID CS 90, source row 548",fine_agg,85.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041387,"Mix-ID CS 90, source row 548",wb,0.09066666666666667,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041387,"Mix-ID CS 90, source row 548",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (765 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041388,"Mix-ID CS 100, source row 549",slag,850.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041388,"Mix-ID CS 100, source row 549",fine_agg,0.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041388,"Mix-ID CS 100, source row 549",wb,0.08673469387755102,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041388,"Mix-ID CS 100, source row 549",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (850 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041389,"Mix-ID CS 10, source row 550",slag,85.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041389,"Mix-ID CS 10, source row 550",fine_agg,765.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041389,"Mix-ID CS 10, source row 550",wb,0.14225941422594143,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041389,"Mix-ID CS 10, source row 550",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (85 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041390,"Mix-ID CS 20, source row 551",slag,170.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041390,"Mix-ID CS 20, source row 551",fine_agg,680.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041390,"Mix-ID CS 20, source row 551",wb,0.1328125,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041390,"Mix-ID CS 20, source row 551",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (170 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041391,"Mix-ID CS 30, source row 552",slag,255.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041391,"Mix-ID CS 30, source row 552",fine_agg,595.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041391,"Mix-ID CS 30, source row 552",wb,0.12454212454212454,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041391,"Mix-ID CS 30, source row 552",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (255 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041392,"Mix-ID CS 40, source row 553",slag,340.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041392,"Mix-ID CS 40, source row 553",fine_agg,510.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041392,"Mix-ID CS 40, source row 553",wb,0.11724137931034483,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041392,"Mix-ID CS 40, source row 553",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (340 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041393,"Mix-ID CS 50, source row 554",slag,425.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041393,"Mix-ID CS 50, source row 554",fine_agg,425.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041393,"Mix-ID CS 50, source row 554",wb,0.11074918566775244,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041393,"Mix-ID CS 50, source row 554",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (425 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041394,"Mix-ID CS 60, source row 555",slag,510.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041394,"Mix-ID CS 60, source row 555",fine_agg,340.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041394,"Mix-ID CS 60, source row 555",wb,0.10493827160493827,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041394,"Mix-ID CS 60, source row 555",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (510 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041395,"Mix-ID CS 70, source row 556",slag,595.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041395,"Mix-ID CS 70, source row 556",fine_agg,255.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041395,"Mix-ID CS 70, source row 556",wb,0.09970674486803519,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041395,"Mix-ID CS 70, source row 556",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (595 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041396,"Mix-ID CS 80, source row 557",slag,680.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041396,"Mix-ID CS 80, source row 557",fine_agg,170.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041396,"Mix-ID CS 80, source row 557",wb,0.09497206703910614,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041396,"Mix-ID CS 80, source row 557",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (680 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041397,"Mix-ID CS 90, source row 558",slag,765.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041397,"Mix-ID CS 90, source row 558",fine_agg,85.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041397,"Mix-ID CS 90, source row 558",wb,0.09066666666666667,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041397,"Mix-ID CS 90, source row 558",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (765 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041398,"Mix-ID CS 100, source row 559",slag,850.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041398,"Mix-ID CS 100, source row 559",fine_agg,0.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041398,"Mix-ID CS 100, source row 559",wb,0.08673469387755102,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041398,"Mix-ID CS 100, source row 559",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (850 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041399,"Mix-ID CS 10, source row 560",slag,85.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041399,"Mix-ID CS 10, source row 560",fine_agg,765.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041399,"Mix-ID CS 10, source row 560",wb,0.14225941422594143,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041399,"Mix-ID CS 10, source row 560",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (85 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041400,"Mix-ID CS 20, source row 561",slag,170.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041400,"Mix-ID CS 20, source row 561",fine_agg,680.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041400,"Mix-ID CS 20, source row 561",wb,0.1328125,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041400,"Mix-ID CS 20, source row 561",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (170 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041401,"Mix-ID CS 30, source row 562",slag,255.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041401,"Mix-ID CS 30, source row 562",fine_agg,595.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041401,"Mix-ID CS 30, source row 562",wb,0.12454212454212454,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041401,"Mix-ID CS 30, source row 562",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (255 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041402,"Mix-ID CS 40, source row 563",slag,340.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041402,"Mix-ID CS 40, source row 563",fine_agg,510.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041402,"Mix-ID CS 40, source row 563",wb,0.11724137931034483,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041402,"Mix-ID CS 40, source row 563",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (340 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041403,"Mix-ID CS 50, source row 564",slag,425.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041403,"Mix-ID CS 50, source row 564",fine_agg,425.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041403,"Mix-ID CS 50, source row 564",wb,0.11074918566775244,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041403,"Mix-ID CS 50, source row 564",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (425 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041404,"Mix-ID CS 60, source row 565",slag,510.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041404,"Mix-ID CS 60, source row 565",fine_agg,340.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041404,"Mix-ID CS 60, source row 565",wb,0.10493827160493827,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041404,"Mix-ID CS 60, source row 565",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (510 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041405,"Mix-ID CS 70, source row 566",slag,595.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041405,"Mix-ID CS 70, source row 566",fine_agg,255.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041405,"Mix-ID CS 70, source row 566",wb,0.09970674486803519,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041405,"Mix-ID CS 70, source row 566",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (595 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041406,"Mix-ID CS 80, source row 567",slag,680.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041406,"Mix-ID CS 80, source row 567",fine_agg,170.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041406,"Mix-ID CS 80, source row 567",wb,0.09497206703910614,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041406,"Mix-ID CS 80, source row 567",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (680 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041407,"Mix-ID CS 90, source row 568",slag,765.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041407,"Mix-ID CS 90, source row 568",fine_agg,85.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041407,"Mix-ID CS 90, source row 568",wb,0.09066666666666667,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041407,"Mix-ID CS 90, source row 568",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (765 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041408,"Mix-ID CS 100, source row 569",slag,850.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041408,"Mix-ID CS 100, source row 569",fine_agg,0.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041408,"Mix-ID CS 100, source row 569",wb,0.08673469387755102,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041408,"Mix-ID CS 100, source row 569",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (850 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041409,"Mix-ID CS 10, source row 570",slag,85.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041409,"Mix-ID CS 10, source row 570",fine_agg,765.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041409,"Mix-ID CS 10, source row 570",wb,0.14225941422594143,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041409,"Mix-ID CS 10, source row 570",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (85 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041410,"Mix-ID CS 20, source row 571",slag,170.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041410,"Mix-ID CS 20, source row 571",fine_agg,680.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041410,"Mix-ID CS 20, source row 571",wb,0.1328125,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041410,"Mix-ID CS 20, source row 571",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (170 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041411,"Mix-ID CS 30, source row 572",slag,255.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041411,"Mix-ID CS 30, source row 572",fine_agg,595.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041411,"Mix-ID CS 30, source row 572",wb,0.12454212454212454,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041411,"Mix-ID CS 30, source row 572",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (255 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041412,"Mix-ID CS 40, source row 573",slag,340.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041412,"Mix-ID CS 40, source row 573",fine_agg,510.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041412,"Mix-ID CS 40, source row 573",wb,0.11724137931034483,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041412,"Mix-ID CS 40, source row 573",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (340 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041413,"Mix-ID CS 50, source row 574",slag,425.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041413,"Mix-ID CS 50, source row 574",fine_agg,425.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041413,"Mix-ID CS 50, source row 574",wb,0.11074918566775244,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041413,"Mix-ID CS 50, source row 574",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (425 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041414,"Mix-ID CS 60, source row 575",slag,510.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041414,"Mix-ID CS 60, source row 575",fine_agg,340.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041414,"Mix-ID CS 60, source row 575",wb,0.10493827160493827,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041414,"Mix-ID CS 60, source row 575",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (510 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041415,"Mix-ID CS 70, source row 576",slag,595.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041415,"Mix-ID CS 70, source row 576",fine_agg,255.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041415,"Mix-ID CS 70, source row 576",wb,0.09970674486803519,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041415,"Mix-ID CS 70, source row 576",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (595 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041416,"Mix-ID CS 80, source row 577",slag,680.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041416,"Mix-ID CS 80, source row 577",fine_agg,170.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041416,"Mix-ID CS 80, source row 577",wb,0.09497206703910614,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041416,"Mix-ID CS 80, source row 577",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (680 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041417,"Mix-ID CS 90, source row 578",slag,765.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041417,"Mix-ID CS 90, source row 578",fine_agg,85.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041417,"Mix-ID CS 90, source row 578",wb,0.09066666666666667,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041417,"Mix-ID CS 90, source row 578",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (765 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041418,"Mix-ID CS 100, source row 579",slag,850.0,0.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041418,"Mix-ID CS 100, source row 579",fine_agg,0.0,850.0
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041418,"Mix-ID CS 100, source row 579",wb,0.08673469387755102,0.15315315315315314
+S1,MENDELEY_czb7ww5pkz_v2,V4-V3-041418,"Mix-ID CS 100, source row 579",notes_append,,"Corrected in 1.0.0: copper slag used as a sand replacement (850 kg/m3, source column 'Slag Amount', type 'Copper Slag') moved from slag to fine_agg; wb recomputed"
+S2,MENDELEY_czb7ww5pkz_v2,V4-V3-040933,"Mix-ID S-0, source row 290",slag,1100.0,0.0
+S2,MENDELEY_czb7ww5pkz_v2,V4-V3-040933,"Mix-ID S-0, source row 290",fine_agg,0.0,1100.0
+S2,MENDELEY_czb7ww5pkz_v2,V4-V3-040933,"Mix-ID S-0, source row 290",wb,0.08,0.16
+S2,MENDELEY_czb7ww5pkz_v2,V4-V3-040933,"Mix-ID S-0, source row 290",notes_append,,"Corrected in 1.0.0: steel slag used as a sand replacement (1100 kg/m3, source column 'Slag Amount', type 'Steel slag') moved from slag to fine_agg; wb recomputed"
+S2,MENDELEY_czb7ww5pkz_v2,V4-V3-040934,"Mix-ID S-SP, source row 291",slag,1100.0,0.0
+S2,MENDELEY_czb7ww5pkz_v2,V4-V3-040934,"Mix-ID S-SP, source row 291",fine_agg,0.0,1100.0
+S2,MENDELEY_czb7ww5pkz_v2,V4-V3-040934,"Mix-ID S-SP, source row 291",wb,0.08,0.16
+S2,MENDELEY_czb7ww5pkz_v2,V4-V3-040934,"Mix-ID S-SP, source row 291",notes_append,,"Corrected in 1.0.0: steel slag used as a sand replacement (1100 kg/m3, source column 'Slag Amount', type 'Steel slag') moved from slag to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041921,"Mix-ID W-25, source row 844",other_scm,212.76595744680847,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041921,"Mix-ID W-25, source row 844",fine_agg,1123.404255319149,1336.1702127659573
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041921,"Mix-ID W-25, source row 844",wb,0.14666666666666664,0.17599999999999996
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041921,"Mix-ID W-25, source row 844",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (212.766 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041922,"Mix-ID W-15, source row 845",other_scm,127.6595744680851,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041922,"Mix-ID W-15, source row 845",fine_agg,1217.0212765957444,1344.6808510638296
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041922,"Mix-ID W-15, source row 845",wb,0.1571428571428571,0.17599999999999996
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041922,"Mix-ID W-15, source row 845",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (127.66 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041924,"Mix-ID V-25, source row 847",other_scm,212.76595744680847,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041924,"Mix-ID V-25, source row 847",fine_agg,1114.8936170212764,1327.6595744680849
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041924,"Mix-ID V-25, source row 847",wb,0.14666666666666664,0.17599999999999996
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041924,"Mix-ID V-25, source row 847",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (212.766 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041925,"Mix-ID V-15, source row 848",other_scm,127.6595744680851,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041925,"Mix-ID V-15, source row 848",fine_agg,1208.5106382978722,1336.1702127659573
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041925,"Mix-ID V-15, source row 848",wb,0.1571428571428571,0.17599999999999996
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041925,"Mix-ID V-15, source row 848",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (127.66 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041927,"Mix-ID IG-25, source row 850",other_scm,212.76595744680847,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041927,"Mix-ID IG-25, source row 850",fine_agg,1123.404255319149,1336.1702127659573
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041927,"Mix-ID IG-25, source row 850",wb,0.14666666666666664,0.17599999999999996
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041927,"Mix-ID IG-25, source row 850",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (212.766 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041928,"Mix-ID IG-15, source row 851",other_scm,127.6595744680851,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041928,"Mix-ID IG-15, source row 851",fine_agg,1208.5106382978722,1336.1702127659573
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041928,"Mix-ID IG-15, source row 851",wb,0.1571428571428571,0.17599999999999996
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-041928,"Mix-ID IG-15, source row 851",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (127.66 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042501,"Mix-ID CRT25, source row 1162",other_scm,267.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042501,"Mix-ID CRT25, source row 1162",fine_agg,800.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042501,"Mix-ID CRT25, source row 1162",wb,0.12574212893553224,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042501,"Mix-ID CRT25, source row 1162",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (267 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042502,"Mix-ID CRT25, source row 1162",other_scm,267.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042502,"Mix-ID CRT25, source row 1162",fine_agg,800.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042502,"Mix-ID CRT25, source row 1162",wb,0.12574212893553224,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042502,"Mix-ID CRT25, source row 1162",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (267 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042503,"Mix-ID CRT25, source row 1162",other_scm,267.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042503,"Mix-ID CRT25, source row 1162",fine_agg,800.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042503,"Mix-ID CRT25, source row 1162",wb,0.12574212893553224,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042503,"Mix-ID CRT25, source row 1162",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (267 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042504,"Mix-ID CRT25, source row 1162",other_scm,267.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042504,"Mix-ID CRT25, source row 1162",fine_agg,800.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042504,"Mix-ID CRT25, source row 1162",wb,0.12574212893553224,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042504,"Mix-ID CRT25, source row 1162",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (267 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042505,"Mix-ID CRT50, source row 1163",other_scm,533.5,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042505,"Mix-ID CRT50, source row 1163",fine_agg,533.5,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042505,"Mix-ID CRT50, source row 1163",wb,0.10480474851608873,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042505,"Mix-ID CRT50, source row 1163",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (533.5 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042506,"Mix-ID CRT50, source row 1163",other_scm,533.5,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042506,"Mix-ID CRT50, source row 1163",fine_agg,533.5,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042506,"Mix-ID CRT50, source row 1163",wb,0.10480474851608873,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042506,"Mix-ID CRT50, source row 1163",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (533.5 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042507,"Mix-ID CRT50, source row 1163",other_scm,533.5,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042507,"Mix-ID CRT50, source row 1163",fine_agg,533.5,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042507,"Mix-ID CRT50, source row 1163",wb,0.10480474851608873,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042507,"Mix-ID CRT50, source row 1163",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (533.5 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042508,"Mix-ID CRT50, source row 1163",other_scm,533.5,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042508,"Mix-ID CRT50, source row 1163",fine_agg,533.5,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042508,"Mix-ID CRT50, source row 1163",wb,0.10480474851608873,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042508,"Mix-ID CRT50, source row 1163",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (533.5 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042509,"Mix-ID CRT75, source row 1164",other_scm,800.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042509,"Mix-ID CRT75, source row 1164",fine_agg,267.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042509,"Mix-ID CRT75, source row 1164",wb,0.0898446705945367,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042509,"Mix-ID CRT75, source row 1164",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (800 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042510,"Mix-ID CRT75, source row 1164",other_scm,800.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042510,"Mix-ID CRT75, source row 1164",fine_agg,267.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042510,"Mix-ID CRT75, source row 1164",wb,0.0898446705945367,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042510,"Mix-ID CRT75, source row 1164",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (800 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042511,"Mix-ID CRT75, source row 1164",other_scm,800.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042511,"Mix-ID CRT75, source row 1164",fine_agg,267.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042511,"Mix-ID CRT75, source row 1164",wb,0.0898446705945367,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042511,"Mix-ID CRT75, source row 1164",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (800 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042512,"Mix-ID CRT75, source row 1164",other_scm,800.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042512,"Mix-ID CRT75, source row 1164",fine_agg,267.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042512,"Mix-ID CRT75, source row 1164",wb,0.0898446705945367,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042512,"Mix-ID CRT75, source row 1164",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (800 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042513,"Mix-ID CRT100, source row 1165",other_scm,1067.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042513,"Mix-ID CRT100, source row 1165",fine_agg,0.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042513,"Mix-ID CRT100, source row 1165",wb,0.07860356138706655,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042513,"Mix-ID CRT100, source row 1165",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (1067 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042514,"Mix-ID CRT100, source row 1165",other_scm,1067.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042514,"Mix-ID CRT100, source row 1165",fine_agg,0.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042514,"Mix-ID CRT100, source row 1165",wb,0.07860356138706655,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042514,"Mix-ID CRT100, source row 1165",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (1067 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042515,"Mix-ID CRT100, source row 1165",other_scm,1067.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042515,"Mix-ID CRT100, source row 1165",fine_agg,0.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042515,"Mix-ID CRT100, source row 1165",wb,0.07860356138706655,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042515,"Mix-ID CRT100, source row 1165",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (1067 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042516,"Mix-ID CRT100, source row 1165",other_scm,1067.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042516,"Mix-ID CRT100, source row 1165",fine_agg,0.0,1067.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042516,"Mix-ID CRT100, source row 1165",wb,0.07860356138706655,0.1572071227741331
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042516,"Mix-ID CRT100, source row 1165",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (1067 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042738,"Mix-ID S–25WGF, source row 1299",other_scm,125.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042738,"Mix-ID S–25WGF, source row 1299",fine_agg,375.0,500.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042738,"Mix-ID S–25WGF, source row 1299",wb,0.1643835616438356,0.17647058823529413
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042738,"Mix-ID S–25WGF, source row 1299",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (125 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042739,"Mix-ID S–50WGF, source row 1300",other_scm,250.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042739,"Mix-ID S–50WGF, source row 1300",fine_agg,250.0,500.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042739,"Mix-ID S–50WGF, source row 1300",wb,0.15384615384615385,0.17647058823529413
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042739,"Mix-ID S–50WGF, source row 1300",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (250 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042740,"Mix-ID S–75WGF, source row 1301",other_scm,375.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042740,"Mix-ID S–75WGF, source row 1301",fine_agg,125.0,500.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042740,"Mix-ID S–75WGF, source row 1301",wb,0.14457831325301204,0.17647058823529413
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042740,"Mix-ID S–75WGF, source row 1301",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (375 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042741,"Mix-ID S–100WGF, source row 1302",other_scm,500.0,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042741,"Mix-ID S–100WGF, source row 1302",fine_agg,0.0,500.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042741,"Mix-ID S–100WGF, source row 1302",wb,0.13636363636363635,0.17647058823529413
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-042741,"Mix-ID S–100WGF, source row 1302",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (500 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043085,"Mix-ID UHPGC0, source row 1515",other_scm,448.5,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043085,"Mix-ID UHPGC0, source row 1515",fine_agg,448.5,897.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043085,"Mix-ID UHPGC0, source row 1515",wb,0.1594873620505518,0.23430962343096234
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043085,"Mix-ID UHPGC0, source row 1515",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (448.5 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043086,"Mix-ID UHPGC0, source row 1515",other_scm,448.5,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043086,"Mix-ID UHPGC0, source row 1515",fine_agg,448.5,897.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043086,"Mix-ID UHPGC0, source row 1515",wb,0.1594873620505518,0.23430962343096234
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043086,"Mix-ID UHPGC0, source row 1515",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (448.5 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043087,"Mix-ID UHPGC0, source row 1515",other_scm,448.5,0.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043087,"Mix-ID UHPGC0, source row 1515",fine_agg,448.5,897.0
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043087,"Mix-ID UHPGC0, source row 1515",wb,0.1594873620505518,0.23430962343096234
+S3,MENDELEY_czb7ww5pkz_v2,V4-V3-043087,"Mix-ID UHPGC0, source row 1515",notes_append,,"Corrected in 1.0.0: glass used as a sand replacement (448.5 kg/m3, source column 'Glass powder'; glass + sand constant in the series) moved from other_scm to fine_agg; wb recomputed"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041095,"Mix-ID RGC, source row 412",inert_filler,1050.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041095,"Mix-ID RGC, source row 412",fine_agg,0.0,1050.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041095,"Mix-ID RGC, source row 412",notes_append,,"Corrected in 1.0.0: 'Recycled glass cullet' (1050 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041096,"Mix-ID RGC, source row 412",inert_filler,1050.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041096,"Mix-ID RGC, source row 412",fine_agg,0.0,1050.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041096,"Mix-ID RGC, source row 412",notes_append,,"Corrected in 1.0.0: 'Recycled glass cullet' (1050 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041097,"Mix-ID RGC, source row 412",inert_filler,1050.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041097,"Mix-ID RGC, source row 412",fine_agg,0.0,1050.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041097,"Mix-ID RGC, source row 412",notes_append,,"Corrected in 1.0.0: 'Recycled glass cullet' (1050 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041098,"Mix-ID RGC, source row 412",inert_filler,1050.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041098,"Mix-ID RGC, source row 412",fine_agg,0.0,1050.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041098,"Mix-ID RGC, source row 412",notes_append,,"Corrected in 1.0.0: 'Recycled glass cullet' (1050 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041111,"Mix-ID RGC, source row 416",inert_filler,1050.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041111,"Mix-ID RGC, source row 416",fine_agg,0.0,1050.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041111,"Mix-ID RGC, source row 416",notes_append,,"Corrected in 1.0.0: 'Recycled glass cullet' (1050 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041112,"Mix-ID RGC, source row 416",inert_filler,1050.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041112,"Mix-ID RGC, source row 416",fine_agg,0.0,1050.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041112,"Mix-ID RGC, source row 416",notes_append,,"Corrected in 1.0.0: 'Recycled glass cullet' (1050 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041113,"Mix-ID RGC, source row 416",inert_filler,1050.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041113,"Mix-ID RGC, source row 416",fine_agg,0.0,1050.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041113,"Mix-ID RGC, source row 416",notes_append,,"Corrected in 1.0.0: 'Recycled glass cullet' (1050 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041114,"Mix-ID RGC, source row 416",inert_filler,1050.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041114,"Mix-ID RGC, source row 416",fine_agg,0.0,1050.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041114,"Mix-ID RGC, source row 416",notes_append,,"Corrected in 1.0.0: 'Recycled glass cullet' (1050 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041314,"Mix-ID AS1, source row 489",inert_filler,150.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041314,"Mix-ID AS1, source row 489",fine_agg,1050.0,1200.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041314,"Mix-ID AS1, source row 489",notes_append,,"Corrected in 1.0.0: 'Steel Slag Aggregate' (150 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041315,"Mix-ID AS2, source row 490",inert_filler,300.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041315,"Mix-ID AS2, source row 490",fine_agg,900.0,1200.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041315,"Mix-ID AS2, source row 490",notes_append,,"Corrected in 1.0.0: 'Steel Slag Aggregate' (300 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041937,"Mix-ID 0QS/100GS-350, source row 856",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041937,"Mix-ID 0QS/100GS-350, source row 856",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041937,"Mix-ID 0QS/100GS-350, source row 856",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041938,"Mix-ID 0QS/100GS-350, source row 856",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041938,"Mix-ID 0QS/100GS-350, source row 856",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041938,"Mix-ID 0QS/100GS-350, source row 856",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041939,"Mix-ID 0QS/100GS-275, source row 857",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041939,"Mix-ID 0QS/100GS-275, source row 857",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041939,"Mix-ID 0QS/100GS-275, source row 857",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041940,"Mix-ID 0QS/100GS-275, source row 857",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041940,"Mix-ID 0QS/100GS-275, source row 857",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041940,"Mix-ID 0QS/100GS-275, source row 857",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041941,"Mix-ID 0QS/100GS-225, source row 858",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041941,"Mix-ID 0QS/100GS-225, source row 858",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041941,"Mix-ID 0QS/100GS-225, source row 858",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041942,"Mix-ID 0QS/100GS-225, source row 858",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041942,"Mix-ID 0QS/100GS-225, source row 858",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041942,"Mix-ID 0QS/100GS-225, source row 858",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041943,"Mix-ID 50QS/50GS, source row 859",inert_filler,722.0,241.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041943,"Mix-ID 50QS/50GS, source row 859",fine_agg,481.0,962.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041943,"Mix-ID 50QS/50GS, source row 859",notes_append,,"Corrected in 1.0.0: 'glass Sand' (481 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041944,"Mix-ID 50QS/50GS, source row 859",inert_filler,722.0,241.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041944,"Mix-ID 50QS/50GS, source row 859",fine_agg,481.0,962.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041944,"Mix-ID 50QS/50GS, source row 859",notes_append,,"Corrected in 1.0.0: 'glass Sand' (481 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041945,"Mix-ID 50QS/50GS, source row 859",inert_filler,722.0,241.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041945,"Mix-ID 50QS/50GS, source row 859",fine_agg,481.0,962.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041945,"Mix-ID 50QS/50GS, source row 859",notes_append,,"Corrected in 1.0.0: 'glass Sand' (481 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041946,"Mix-ID 50QS/50GS, source row 859",inert_filler,722.0,241.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041946,"Mix-ID 50QS/50GS, source row 859",fine_agg,481.0,962.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041946,"Mix-ID 50QS/50GS, source row 859",notes_append,,"Corrected in 1.0.0: 'glass Sand' (481 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041947,"Mix-ID 0QS/100GS, source row 860",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041947,"Mix-ID 0QS/100GS, source row 860",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041947,"Mix-ID 0QS/100GS, source row 860",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041948,"Mix-ID 0QS/100GS, source row 860",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041948,"Mix-ID 0QS/100GS, source row 860",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041948,"Mix-ID 0QS/100GS, source row 860",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041949,"Mix-ID 0QS/100GS, source row 860",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041949,"Mix-ID 0QS/100GS, source row 860",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041949,"Mix-ID 0QS/100GS, source row 860",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041950,"Mix-ID 0QS/100GS, source row 860",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041950,"Mix-ID 0QS/100GS, source row 860",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041950,"Mix-ID 0QS/100GS, source row 860",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041952,"Mix-ID 0QS/100GS-350, source row 862",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041952,"Mix-ID 0QS/100GS-350, source row 862",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041952,"Mix-ID 0QS/100GS-350, source row 862",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041953,"Mix-ID 0QS/100GS-275, source row 863",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041953,"Mix-ID 0QS/100GS-275, source row 863",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041953,"Mix-ID 0QS/100GS-275, source row 863",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041954,"Mix-ID 0QS/100GS-225, source row 864",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041954,"Mix-ID 0QS/100GS-225, source row 864",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041954,"Mix-ID 0QS/100GS-225, source row 864",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041955,"Mix-ID 50QS/50GS, source row 865",inert_filler,722.0,241.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041955,"Mix-ID 50QS/50GS, source row 865",fine_agg,481.0,962.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041955,"Mix-ID 50QS/50GS, source row 865",notes_append,,"Corrected in 1.0.0: 'glass Sand' (481 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041956,"Mix-ID 0QS/100GS, source row 866",inert_filler,1191.0,238.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041956,"Mix-ID 0QS/100GS, source row 866",fine_agg,0.0,953.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-041956,"Mix-ID 0QS/100GS, source row 866",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (953 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042473,"Mix-ID UHPGC 100GS, source row 1153",inert_filler,1266.5,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042473,"Mix-ID UHPGC 100GS, source row 1153",fine_agg,0.0,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042473,"Mix-ID UHPGC 100GS, source row 1153",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (935 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042474,"Mix-ID UHPGC 100GS, source row 1153",inert_filler,1266.5,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042474,"Mix-ID UHPGC 100GS, source row 1153",fine_agg,0.0,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042474,"Mix-ID UHPGC 100GS, source row 1153",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (935 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042475,"Mix-ID UHPGC 100GS, source row 1153",inert_filler,1266.5,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042475,"Mix-ID UHPGC 100GS, source row 1153",fine_agg,0.0,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042475,"Mix-ID UHPGC 100GS, source row 1153",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (935 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042476,"Mix-ID 75QS/25GS, source row 1154",inert_filler,565.25,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042476,"Mix-ID 75QS/25GS, source row 1154",fine_agg,701.25,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042476,"Mix-ID 75QS/25GS, source row 1154",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (233.75 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042477,"Mix-ID 75QS/25GS, source row 1154",inert_filler,565.25,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042477,"Mix-ID 75QS/25GS, source row 1154",fine_agg,701.25,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042477,"Mix-ID 75QS/25GS, source row 1154",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (233.75 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042478,"Mix-ID 75QS/25GS, source row 1154",inert_filler,565.25,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042478,"Mix-ID 75QS/25GS, source row 1154",fine_agg,701.25,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042478,"Mix-ID 75QS/25GS, source row 1154",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (233.75 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042479,"Mix-ID 50QS/50GS, source row 1155",inert_filler,799.0,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042479,"Mix-ID 50QS/50GS, source row 1155",fine_agg,467.5,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042479,"Mix-ID 50QS/50GS, source row 1155",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (467.5 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042480,"Mix-ID 50QS/50GS, source row 1155",inert_filler,799.0,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042480,"Mix-ID 50QS/50GS, source row 1155",fine_agg,467.5,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042480,"Mix-ID 50QS/50GS, source row 1155",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (467.5 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042481,"Mix-ID 50QS/50GS, source row 1155",inert_filler,799.0,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042481,"Mix-ID 50QS/50GS, source row 1155",fine_agg,467.5,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042481,"Mix-ID 50QS/50GS, source row 1155",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (467.5 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042482,"Mix-ID 25QS/75GS, source row 1156",inert_filler,1032.75,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042482,"Mix-ID 25QS/75GS, source row 1156",fine_agg,233.75,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042482,"Mix-ID 25QS/75GS, source row 1156",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (701.25 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042483,"Mix-ID 25QS/75GS, source row 1156",inert_filler,1032.75,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042483,"Mix-ID 25QS/75GS, source row 1156",fine_agg,233.75,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042483,"Mix-ID 25QS/75GS, source row 1156",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (701.25 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042484,"Mix-ID 25QS/75GS, source row 1156",inert_filler,1032.75,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042484,"Mix-ID 25QS/75GS, source row 1156",fine_agg,233.75,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042484,"Mix-ID 25QS/75GS, source row 1156",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (701.25 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042485,"Mix-ID 0QS/100GS, source row 1157",inert_filler,1266.5,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042485,"Mix-ID 0QS/100GS, source row 1157",fine_agg,0.0,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042485,"Mix-ID 0QS/100GS, source row 1157",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (935 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042486,"Mix-ID 0QS/100GS, source row 1157",inert_filler,1266.5,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042486,"Mix-ID 0QS/100GS, source row 1157",fine_agg,0.0,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042486,"Mix-ID 0QS/100GS, source row 1157",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (935 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042487,"Mix-ID 0QS/100GS, source row 1157",inert_filler,1266.5,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042487,"Mix-ID 0QS/100GS, source row 1157",fine_agg,0.0,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042487,"Mix-ID 0QS/100GS, source row 1157",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (935 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042488,"Mix-ID 75RS/25GS, source row 1158",inert_filler,565.25,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042488,"Mix-ID 75RS/25GS, source row 1158",fine_agg,701.25,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042488,"Mix-ID 75RS/25GS, source row 1158",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (233.75 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042489,"Mix-ID 75RS/25GS, source row 1158",inert_filler,565.25,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042489,"Mix-ID 75RS/25GS, source row 1158",fine_agg,701.25,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042489,"Mix-ID 75RS/25GS, source row 1158",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (233.75 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042490,"Mix-ID 75RS/25GS, source row 1158",inert_filler,565.25,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042490,"Mix-ID 75RS/25GS, source row 1158",fine_agg,701.25,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042490,"Mix-ID 75RS/25GS, source row 1158",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (233.75 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042491,"Mix-ID 50RS/50GS, source row 1159",inert_filler,799.0,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042491,"Mix-ID 50RS/50GS, source row 1159",fine_agg,467.5,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042491,"Mix-ID 50RS/50GS, source row 1159",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (467.5 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042492,"Mix-ID 50RS/50GS, source row 1159",inert_filler,799.0,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042492,"Mix-ID 50RS/50GS, source row 1159",fine_agg,467.5,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042492,"Mix-ID 50RS/50GS, source row 1159",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (467.5 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042493,"Mix-ID 50RS/50GS, source row 1159",inert_filler,799.0,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042493,"Mix-ID 50RS/50GS, source row 1159",fine_agg,467.5,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042493,"Mix-ID 50RS/50GS, source row 1159",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (467.5 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042494,"Mix-ID 25RS/75GS, source row 1160",inert_filler,1032.75,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042494,"Mix-ID 25RS/75GS, source row 1160",fine_agg,233.75,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042494,"Mix-ID 25RS/75GS, source row 1160",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (701.25 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042495,"Mix-ID 25RS/75GS, source row 1160",inert_filler,1032.75,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042495,"Mix-ID 25RS/75GS, source row 1160",fine_agg,233.75,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042495,"Mix-ID 25RS/75GS, source row 1160",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (701.25 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042496,"Mix-ID 25RS/75GS, source row 1160",inert_filler,1032.75,331.5
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042496,"Mix-ID 25RS/75GS, source row 1160",fine_agg,233.75,935.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042496,"Mix-ID 25RS/75GS, source row 1160",notes_append,,"Corrected in 1.0.0: 'Glass Sand' (701.25 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042557,"Mix-ID R25, source row 1200",inert_filler,488.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042557,"Mix-ID R25, source row 1200",fine_agg,666.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042557,"Mix-ID R25, source row 1200",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (222 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042558,"Mix-ID R25, source row 1200",inert_filler,488.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042558,"Mix-ID R25, source row 1200",fine_agg,666.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042558,"Mix-ID R25, source row 1200",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (222 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042559,"Mix-ID R25, source row 1200",inert_filler,488.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042559,"Mix-ID R25, source row 1200",fine_agg,666.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042559,"Mix-ID R25, source row 1200",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (222 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042560,"Mix-ID R50, source row 1201",inert_filler,710.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042560,"Mix-ID R50, source row 1201",fine_agg,444.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042560,"Mix-ID R50, source row 1201",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (444 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042561,"Mix-ID R50, source row 1201",inert_filler,710.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042561,"Mix-ID R50, source row 1201",fine_agg,444.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042561,"Mix-ID R50, source row 1201",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (444 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042562,"Mix-ID R50, source row 1201",inert_filler,710.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042562,"Mix-ID R50, source row 1201",fine_agg,444.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042562,"Mix-ID R50, source row 1201",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (444 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042563,"Mix-ID R75, source row 1202",inert_filler,932.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042563,"Mix-ID R75, source row 1202",fine_agg,222.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042563,"Mix-ID R75, source row 1202",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (666 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042564,"Mix-ID R75, source row 1202",inert_filler,932.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042564,"Mix-ID R75, source row 1202",fine_agg,222.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042564,"Mix-ID R75, source row 1202",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (666 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042565,"Mix-ID R75, source row 1202",inert_filler,932.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042565,"Mix-ID R75, source row 1202",fine_agg,222.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042565,"Mix-ID R75, source row 1202",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (666 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042566,"Mix-ID R100, source row 1203",inert_filler,1154.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042566,"Mix-ID R100, source row 1203",fine_agg,0.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042566,"Mix-ID R100, source row 1203",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (888 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042567,"Mix-ID R100, source row 1203",inert_filler,1154.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042567,"Mix-ID R100, source row 1203",fine_agg,0.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042567,"Mix-ID R100, source row 1203",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (888 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042568,"Mix-ID R100, source row 1203",inert_filler,1154.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042568,"Mix-ID R100, source row 1203",fine_agg,0.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042568,"Mix-ID R100, source row 1203",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (888 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042572,"Mix-ID R25, source row 1205",inert_filler,488.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042572,"Mix-ID R25, source row 1205",fine_agg,666.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042572,"Mix-ID R25, source row 1205",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (222 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042573,"Mix-ID R25, source row 1205",inert_filler,488.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042573,"Mix-ID R25, source row 1205",fine_agg,666.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042573,"Mix-ID R25, source row 1205",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (222 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042574,"Mix-ID R25, source row 1205",inert_filler,488.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042574,"Mix-ID R25, source row 1205",fine_agg,666.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042574,"Mix-ID R25, source row 1205",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (222 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042575,"Mix-ID R50, source row 1206",inert_filler,710.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042575,"Mix-ID R50, source row 1206",fine_agg,444.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042575,"Mix-ID R50, source row 1206",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (444 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042576,"Mix-ID R50, source row 1206",inert_filler,710.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042576,"Mix-ID R50, source row 1206",fine_agg,444.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042576,"Mix-ID R50, source row 1206",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (444 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042577,"Mix-ID R50, source row 1206",inert_filler,710.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042577,"Mix-ID R50, source row 1206",fine_agg,444.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042577,"Mix-ID R50, source row 1206",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (444 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042578,"Mix-ID R75, source row 1207",inert_filler,932.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042578,"Mix-ID R75, source row 1207",fine_agg,222.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042578,"Mix-ID R75, source row 1207",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (666 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042579,"Mix-ID R75, source row 1207",inert_filler,932.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042579,"Mix-ID R75, source row 1207",fine_agg,222.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042579,"Mix-ID R75, source row 1207",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (666 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042580,"Mix-ID R75, source row 1207",inert_filler,932.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042580,"Mix-ID R75, source row 1207",fine_agg,222.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042580,"Mix-ID R75, source row 1207",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (666 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042581,"Mix-ID R100, source row 1208",inert_filler,1154.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042581,"Mix-ID R100, source row 1208",fine_agg,0.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042581,"Mix-ID R100, source row 1208",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (888 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042582,"Mix-ID R100, source row 1208",inert_filler,1154.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042582,"Mix-ID R100, source row 1208",fine_agg,0.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042582,"Mix-ID R100, source row 1208",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (888 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042583,"Mix-ID R100, source row 1208",inert_filler,1154.0,266.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042583,"Mix-ID R100, source row 1208",fine_agg,0.0,888.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-042583,"Mix-ID R100, source row 1208",notes_append,,"Corrected in 1.0.0: 'Recycled Fine Aggregate' (888 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044081,"Mix-ID RS10-1, source row 2177",inert_filler,77.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044081,"Mix-ID RS10-1, source row 2177",fine_agg,913.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044081,"Mix-ID RS10-1, source row 2177",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (77 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044082,"Mix-ID RS10-1, source row 2177",inert_filler,77.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044082,"Mix-ID RS10-1, source row 2177",fine_agg,913.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044082,"Mix-ID RS10-1, source row 2177",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (77 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044083,"Mix-ID RS10-1, source row 2177",inert_filler,77.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044083,"Mix-ID RS10-1, source row 2177",fine_agg,913.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044083,"Mix-ID RS10-1, source row 2177",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (77 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044084,"Mix-ID RS10-2, source row 2178",inert_filler,22.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044084,"Mix-ID RS10-2, source row 2178",fine_agg,968.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044084,"Mix-ID RS10-2, source row 2178",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (22 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044085,"Mix-ID RS10-2, source row 2178",inert_filler,22.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044085,"Mix-ID RS10-2, source row 2178",fine_agg,968.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044085,"Mix-ID RS10-2, source row 2178",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (22 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044086,"Mix-ID RS10-2, source row 2178",inert_filler,22.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044086,"Mix-ID RS10-2, source row 2178",fine_agg,968.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044086,"Mix-ID RS10-2, source row 2178",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (22 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044087,"Mix-ID RS10-3, source row 2179",inert_filler,99.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044087,"Mix-ID RS10-3, source row 2179",fine_agg,891.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044087,"Mix-ID RS10-3, source row 2179",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (99 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044088,"Mix-ID RS10-3, source row 2179",inert_filler,99.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044088,"Mix-ID RS10-3, source row 2179",fine_agg,891.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044088,"Mix-ID RS10-3, source row 2179",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (99 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044089,"Mix-ID RS10-3, source row 2179",inert_filler,99.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044089,"Mix-ID RS10-3, source row 2179",fine_agg,891.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044089,"Mix-ID RS10-3, source row 2179",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (99 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044090,"Mix-ID RS20-1, source row 2180",inert_filler,176.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044090,"Mix-ID RS20-1, source row 2180",fine_agg,836.0,1012.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044090,"Mix-ID RS20-1, source row 2180",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (176 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044091,"Mix-ID RS20-1, source row 2180",inert_filler,176.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044091,"Mix-ID RS20-1, source row 2180",fine_agg,836.0,1012.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044091,"Mix-ID RS20-1, source row 2180",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (176 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044092,"Mix-ID RS20-1, source row 2180",inert_filler,176.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044092,"Mix-ID RS20-1, source row 2180",fine_agg,836.0,1012.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044092,"Mix-ID RS20-1, source row 2180",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (176 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044093,"Mix-ID RS20-2, source row 2181",inert_filler,44.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044093,"Mix-ID RS20-2, source row 2181",fine_agg,946.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044093,"Mix-ID RS20-2, source row 2181",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (44 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044094,"Mix-ID RS20-2, source row 2181",inert_filler,44.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044094,"Mix-ID RS20-2, source row 2181",fine_agg,946.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044094,"Mix-ID RS20-2, source row 2181",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (44 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044095,"Mix-ID RS20-2, source row 2181",inert_filler,44.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044095,"Mix-ID RS20-2, source row 2181",fine_agg,946.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044095,"Mix-ID RS20-2, source row 2181",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (44 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044096,"Mix-ID RS20-3, source row 2182",inert_filler,220.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044096,"Mix-ID RS20-3, source row 2182",fine_agg,792.0,1012.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044096,"Mix-ID RS20-3, source row 2182",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (220 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044097,"Mix-ID RS20-3, source row 2182",inert_filler,220.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044097,"Mix-ID RS20-3, source row 2182",fine_agg,792.0,1012.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044097,"Mix-ID RS20-3, source row 2182",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (220 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044098,"Mix-ID RS20-3, source row 2182",inert_filler,220.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044098,"Mix-ID RS20-3, source row 2182",fine_agg,792.0,1012.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044098,"Mix-ID RS20-3, source row 2182",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (220 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044099,"Mix-ID RS30-1, source row 2183",inert_filler,231.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044099,"Mix-ID RS30-1, source row 2183",fine_agg,759.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044099,"Mix-ID RS30-1, source row 2183",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (231 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044100,"Mix-ID RS30-1, source row 2183",inert_filler,231.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044100,"Mix-ID RS30-1, source row 2183",fine_agg,759.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044100,"Mix-ID RS30-1, source row 2183",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (231 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044101,"Mix-ID RS30-1, source row 2183",inert_filler,231.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044101,"Mix-ID RS30-1, source row 2183",fine_agg,759.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044101,"Mix-ID RS30-1, source row 2183",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (231 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044102,"Mix-ID RS30-2, source row 2184",inert_filler,66.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044102,"Mix-ID RS30-2, source row 2184",fine_agg,924.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044102,"Mix-ID RS30-2, source row 2184",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (66 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044103,"Mix-ID RS30-2, source row 2184",inert_filler,66.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044103,"Mix-ID RS30-2, source row 2184",fine_agg,924.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044103,"Mix-ID RS30-2, source row 2184",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (66 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044104,"Mix-ID RS30-2, source row 2184",inert_filler,66.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044104,"Mix-ID RS30-2, source row 2184",fine_agg,924.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044104,"Mix-ID RS30-2, source row 2184",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (66 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044105,"Mix-ID RS30-3, source row 2185",inert_filler,297.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044105,"Mix-ID RS30-3, source row 2185",fine_agg,693.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044105,"Mix-ID RS30-3, source row 2185",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (297 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044106,"Mix-ID RS30-3, source row 2185",inert_filler,297.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044106,"Mix-ID RS30-3, source row 2185",fine_agg,693.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044106,"Mix-ID RS30-3, source row 2185",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (297 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044107,"Mix-ID RS30-3, source row 2185",inert_filler,297.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044107,"Mix-ID RS30-3, source row 2185",fine_agg,693.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044107,"Mix-ID RS30-3, source row 2185",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (297 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044108,"Mix-ID RS40-1, source row 2186",inert_filler,308.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044108,"Mix-ID RS40-1, source row 2186",fine_agg,682.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044108,"Mix-ID RS40-1, source row 2186",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (308 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044109,"Mix-ID RS40-1, source row 2186",inert_filler,308.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044109,"Mix-ID RS40-1, source row 2186",fine_agg,682.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044109,"Mix-ID RS40-1, source row 2186",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (308 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044110,"Mix-ID RS40-1, source row 2186",inert_filler,308.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044110,"Mix-ID RS40-1, source row 2186",fine_agg,682.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044110,"Mix-ID RS40-1, source row 2186",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (308 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044111,"Mix-ID RS40-2, source row 2187",inert_filler,66.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044111,"Mix-ID RS40-2, source row 2187",fine_agg,902.0,968.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044111,"Mix-ID RS40-2, source row 2187",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (66 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044112,"Mix-ID RS40-2, source row 2187",inert_filler,66.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044112,"Mix-ID RS40-2, source row 2187",fine_agg,902.0,968.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044112,"Mix-ID RS40-2, source row 2187",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (66 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044113,"Mix-ID RS40-2, source row 2187",inert_filler,66.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044113,"Mix-ID RS40-2, source row 2187",fine_agg,902.0,968.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044113,"Mix-ID RS40-2, source row 2187",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (66 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044114,"Mix-ID RS40-3, source row 2188",inert_filler,396.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044114,"Mix-ID RS40-3, source row 2188",fine_agg,594.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044114,"Mix-ID RS40-3, source row 2188",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (396 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044115,"Mix-ID RS40-3, source row 2188",inert_filler,396.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044115,"Mix-ID RS40-3, source row 2188",fine_agg,594.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044115,"Mix-ID RS40-3, source row 2188",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (396 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044116,"Mix-ID RS40-3, source row 2188",inert_filler,396.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044116,"Mix-ID RS40-3, source row 2188",fine_agg,594.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044116,"Mix-ID RS40-3, source row 2188",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (396 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044117,"Mix-ID RS50-1, source row 2189",inert_filler,385.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044117,"Mix-ID RS50-1, source row 2189",fine_agg,605.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044117,"Mix-ID RS50-1, source row 2189",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (385 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044118,"Mix-ID RS50-1, source row 2189",inert_filler,385.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044118,"Mix-ID RS50-1, source row 2189",fine_agg,605.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044118,"Mix-ID RS50-1, source row 2189",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (385 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044119,"Mix-ID RS50-1, source row 2189",inert_filler,385.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044119,"Mix-ID RS50-1, source row 2189",fine_agg,605.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044119,"Mix-ID RS50-1, source row 2189",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (385 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044120,"Mix-ID RS50-2, source row 2190",inert_filler,110.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044120,"Mix-ID RS50-2, source row 2190",fine_agg,880.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044120,"Mix-ID RS50-2, source row 2190",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (110 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044121,"Mix-ID RS50-2, source row 2190",inert_filler,110.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044121,"Mix-ID RS50-2, source row 2190",fine_agg,880.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044121,"Mix-ID RS50-2, source row 2190",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (110 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044122,"Mix-ID RS50-2, source row 2190",inert_filler,110.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044122,"Mix-ID RS50-2, source row 2190",fine_agg,880.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044122,"Mix-ID RS50-2, source row 2190",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (110 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044123,"Mix-ID RS50-3, source row 2191",inert_filler,495.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044123,"Mix-ID RS50-3, source row 2191",fine_agg,495.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044123,"Mix-ID RS50-3, source row 2191",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (495 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044124,"Mix-ID RS50-3, source row 2191",inert_filler,495.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044124,"Mix-ID RS50-3, source row 2191",fine_agg,495.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044124,"Mix-ID RS50-3, source row 2191",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (495 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044125,"Mix-ID RS50-3, source row 2191",inert_filler,495.0,0.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044125,"Mix-ID RS50-3, source row 2191",fine_agg,495.0,990.0
+S4,MENDELEY_czb7ww5pkz_v2,V4-V3-044125,"Mix-ID RS50-3, source row 2191",notes_append,,"Corrected in 1.0.0: 'Manufactured Sand' (495 kg/m3, source column 'Filler') is an aggregate; moved from inert_filler to fine_agg"
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-354,UHPC-00581,fly_ash,990.0,
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-354,UHPC-00581,fine_agg,,990.0
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-354,UHPC-00581,wb,0.07962085308056872,0.15
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-354,UHPC-00581,wb_reported,,0.15
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-354,UHPC-00581,notes_append,,Corrected in 1.0.0: the source's fly_ash_kg_m3 value is fine aggregate according to the source's own note (990 kg/m3); moved from fly_ash to fine_agg; wb recomputed
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1377,UHPC-00581,fly_ash,990.0,
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1377,UHPC-00581,fine_agg,,990.0
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1377,UHPC-00581,wb,0.07962085308056872,0.15
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1377,UHPC-00581,wb_reported,,0.15
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1377,UHPC-00581,notes_append,,Corrected in 1.0.0: the source's fly_ash_kg_m3 value is fine aggregate according to the source's own note (990 kg/m3); moved from fly_ash to fine_agg; wb recomputed
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1378,UHPC-00581,fly_ash,990.0,
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1378,UHPC-00581,fine_agg,,990.0
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1378,UHPC-00581,wb,0.07962085308056872,0.15
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1378,UHPC-00581,wb_reported,,0.15
+W1,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-1378,UHPC-00581,notes_append,,Corrected in 1.0.0: the source's fly_ash_kg_m3 value is fine aggregate according to the source's own note (990 kg/m3); moved from fly_ash to fine_agg; wb recomputed
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-345,UHPC-00565,other_scm,75.0,
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-345,UHPC-00565,fine_agg,1175.0,1250.0
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-345,UHPC-00565,wb,0.17458563535911603,0.19036144578313252
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-345,UHPC-00565,wb_reported,,0.137
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-345,UHPC-00565,notes_append,,Corrected in 1.0.0: 'WTSP' (75 kg/m3) replaces sand according to the source; moved from other_scm to fine_agg; wb recomputed
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-346,UHPC-00566,other_scm,150.0,
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-346,UHPC-00566,fine_agg,1100.0,1250.0
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-346,UHPC-00566,wb,0.16122448979591836,0.19036144578313252
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-346,UHPC-00566,wb_reported,,0.137
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-346,UHPC-00566,notes_append,,Corrected in 1.0.0: 'WTSP' (150 kg/m3) replaces sand according to the source; moved from other_scm to fine_agg; wb recomputed
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-347,UHPC-00567,other_scm,225.0,
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-347,UHPC-00567,fine_agg,1025.0,1250.0
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-347,UHPC-00567,wb,0.14976303317535544,0.19036144578313252
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-347,UHPC-00567,wb_reported,,0.137
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-347,UHPC-00567,notes_append,,Corrected in 1.0.0: 'WTSP' (225 kg/m3) replaces sand according to the source; moved from other_scm to fine_agg; wb recomputed
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-867,UHPC-01309,other_scm,46.4,
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-867,UHPC-01309,fine_agg,417.6,464.0
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-867,UHPC-01309,wb,0.17013232514177695,0.18
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-867,UHPC-01309,wb_reported,,0.18
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-867,UHPC-01309,notes_append,,Corrected in 1.0.0: 'MSWIBA' (46.4 kg/m3) replaces sand according to the source; moved from other_scm to fine_agg; wb recomputed
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-868,UHPC-01310,other_scm,92.8,
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-868,UHPC-01310,fine_agg,371.2,464.0
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-868,UHPC-01310,wb,0.16129032258064516,0.18
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-868,UHPC-01310,wb_reported,,0.18
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-868,UHPC-01310,notes_append,,Corrected in 1.0.0: 'MSWIBA' (92.8 kg/m3) replaces sand according to the source; moved from other_scm to fine_agg; wb recomputed
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-869,UHPC-01311,other_scm,139.2,
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-869,UHPC-01311,fine_agg,324.8,464.0
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-869,UHPC-01311,wb,0.1533219761499148,0.18
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-869,UHPC-01311,wb_reported,,0.18
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-869,UHPC-01311,notes_append,,Corrected in 1.0.0: 'MSWIBA' (139.2 kg/m3) replaces sand according to the source; moved from other_scm to fine_agg; wb recomputed
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-870,UHPC-01312,other_scm,23.2,
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-870,UHPC-01312,fine_agg,439.8,463.0
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-870,UHPC-01312,wb,0.1749271137026239,0.18
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-870,UHPC-01312,wb_reported,,0.18
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-870,UHPC-01312,notes_append,,Corrected in 1.0.0: 'MSWIBA' (23.2 kg/m3) replaces sand according to the source; moved from other_scm to fine_agg; wb recomputed
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-954,UHPC-01421,other_scm,966.0,
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-954,UHPC-01421,fine_agg,,966.0
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-954,UHPC-01421,wb,0.09801136363636363,0.1806282722513089
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-954,UHPC-01421,wb_reported,,0.181
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-954,UHPC-01421,notes_append,,Corrected in 1.0.0: 'gold tailings sand' (966 kg/m3) replaces sand according to the source; moved from other_scm to fine_agg; wb recomputed
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-956,UHPC-01423,other_scm,483.0,
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-956,UHPC-01423,fine_agg,483.0,966.0
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-956,UHPC-01423,wb,0.1270718232044199,0.1806282722513089
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-956,UHPC-01423,wb_reported,,0.181
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-956,UHPC-01423,notes_append,,Corrected in 1.0.0: 'gold tailings sand' (483 kg/m3) replaces sand according to the source; moved from other_scm to fine_agg; wb recomputed
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-957,UHPC-01424,other_scm,724.0,
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-957,UHPC-01424,fine_agg,242.0,966.0
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-957,UHPC-01424,wb,0.11069518716577541,0.1806282722513089
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-957,UHPC-01424,wb_reported,,0.181
+W2,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-957,UHPC-01424,notes_append,,Corrected in 1.0.0: 'gold tailings sand' (724 kg/m3) replaces sand according to the source; moved from other_scm to fine_agg; wb recomputed
+W3,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-976,UHPC-01450,other_scm,667.0,
+W3,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-976,UHPC-01450,wb,0.10926620246384575,0.17
+W3,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-976,UHPC-01450,wb_reported,,0.17
+W3,MENDELEY_7wk5nd9jz8_v1,V42-MENDELEY_7wk5nd9jz8_v1-976,UHPC-01450,notes_append,,"Corrected in 1.0.0: clay lightweight aggregate (667 kg/m3, size fraction not stated) removed from other_scm; wb recomputed"
+B1,MENDELEY_b5s8ywwgwr_v1,V4-V3-040003,group label AVE,row,,drop
+B1,MENDELEY_b5s8ywwgwr_v1,V4-V3-040004,group label STD,row,,drop
+B1,MENDELEY_b5s8ywwgwr_v1,V4-V3-040005,group label MIN,row,,drop
+B1,MENDELEY_b5s8ywwgwr_v1,V4-V3-040006,group label MAX,row,,drop

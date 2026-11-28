@@ -1,0 +1,31 @@
+{
+  "title": "ConcreteBench: Public Concrete Compressive-Strength Records, De-duplicated and Traced to Their Sources",
+  "upload_type": "dataset",
+  "description": "<p>87,918 concrete compressive-strength records from 81 public data deposits, with harmonised mix proportions, age and strength, provenance to the original file and row, linked copies (69,255 independent tests), the licence tier of each source deposit, and plausibility marks validated against the original files.</p><p>The compilation is released under CC BY-NC 4.0; the underlying records keep the licences of their source deposits (see LICENSE.md and data/deposits.csv). Source repository: https://github.com/Elwyn921/ConcreteBench</p>",
+  "creators": [
+    {
+      "name": "Zhang, Yuyue",
+      "affiliation": "Department of Statistics, Purdue University"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "keywords": [
+    "concrete",
+    "compressive strength",
+    "mix design",
+    "data compilation",
+    "de-duplication",
+    "data lineage",
+    "data provenance",
+    "UHPC",
+    "geopolymer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Elwyn921/ConcreteBench",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

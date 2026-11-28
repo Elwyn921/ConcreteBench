@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concretebench"
+dynamic = ["version"]
+description = "Public concrete compressive-strength records, de-duplicated and traced to their sources: data loader"
+readme = "README.md"
+license = "CC-BY-NC-4.0"
+license-files = ["LICENSE.md", "LICENSES/*"]
+authors = [{ name = "Yuyue Zhang", email = "zhan6013@purdue.edu" }]
+requires-python = ">=3.11"
+dependencies = ["pandas>=1.5", "pyarrow>=10"]
+keywords = ["concrete", "compressive strength", "mix design", "dataset", "data provenance", "de-duplication"]
+
+[project.urls]
+Homepage = "https://github.com/Elwyn921/ConcreteBench"
+Documentation = "https://github.com/Elwyn921/ConcreteBench/tree/main/docs"
+Issues = "https://github.com/Elwyn921/ConcreteBench/issues"
+Changelog = "https://github.com/Elwyn921/ConcreteBench/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["concretebench", "concretebench._rules"]
+
+[tool.setuptools.package-dir]
+# the fill rules of the release (data/scripts) are installed as concretebench._rules: one copy of the code, no download
+"concretebench._rules" = "data/scripts"
+
+[tool.setuptools.dynamic]
+version = { attr = "concretebench._release.VERSION" }

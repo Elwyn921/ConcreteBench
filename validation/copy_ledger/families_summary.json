@@ -1,0 +1,24 @@
+{
+ "single_link": {
+  "families": 260,
+  "largest_rows": 17918,
+  "largest_share": 0.2038,
+  "largest_nodes": 36,
+  "uci_family_rows": 17918,
+  "uci_family_share": 0.2038,
+  "uci_family_nodes": 36,
+  "uci_family_obs": 9403,
+  "multi_node_families": 47
+ },
+ "hub_non_transitive": {
+  "families": 292,
+  "largest_rows": 16119,
+  "largest_share": 0.1833,
+  "largest_nodes": 17,
+  "uci_family_rows": 16119,
+  "uci_family_share": 0.1833,
+  "uci_family_nodes": 17,
+  "uci_family_obs": 8107,
+  "multi_node_families": 60
+ }
+}

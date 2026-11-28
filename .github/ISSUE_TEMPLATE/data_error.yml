@@ -1,0 +1,50 @@
+name: Data error
+description: A value in this dataset does not match its source.
+title: "[data error] "
+labels: ["data error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking the data. Every row can be traced to its source: `deposit_id` → `data/deposits.csv` (URL, file MD5), and `raw_file` / `raw_sheet` / `raw_row` locate the value in the original file.
+  - type: input
+    id: record
+    attributes:
+      label: record_id or deposit_id
+      description: The `record_id` of the row (e.g. V4-V3-063500), or the `deposit_id` if the problem affects a whole deposit.
+      placeholder: V4-V3-063500
+    validations:
+      required: true
+  - type: input
+    id: column
+    attributes:
+      label: Column
+      description: Which column is wrong (e.g. fc_MPa, age_d, water, link_type, license_class).
+      placeholder: fc_MPa
+    validations:
+      required: true
+  - type: input
+    id: value_here
+    attributes:
+      label: Value in this dataset
+    validations:
+      required: true
+  - type: input
+    id: value_should_be
+    attributes:
+      label: Value it should be
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A link to the original deposit file or article, and where in it (sheet, row, table, page).
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+    validations:
+      required: false
