@@ -25,7 +25,7 @@ Every row points back to its deposit, original file and row, and records the lic
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/overview_dark.png">
-  <img alt="Overview: 87,918 reported rows form 69,255 independent tests, 30.0% of which are traced to a paper; independent tests by material family, led by normal concrete (39,361), UHPC (8,045) and geopolymer (6,473); rows by licence tier of the source deposit: 74,092 core (CC BY or MIT sources), 12,535 extension (CC BY-NC sources), 1,291 lineage only" src="docs/figures/overview_light.png">
+  <img alt="Overview of ConcreteBench 1.0.0: 87,918 records, 69,255 independent tests, 81 public deposits, at least 1,141 paper-level sources. A scatter of compressive strength against water/binder for 36,503 independent tests, coloured by material: UHPC (6,648 tests) at low w/b and high strength up to 250 MPa, normal concrete (23,913), recycled aggregate (3,445), mortar (1,198), fibre-reinforced (519) and HPC (420). 87,918 rows become 69,255 independent tests, with 18,663 copies linked rather than deleted; 20,745 tests (30.0%) are traced to a paper. Bars show the tests by material and the rows by source licence: 74,092 CC BY or MIT, 12,535 CC BY-NC, 1,291 lineage only." src="docs/figures/overview_light.png">
 </picture>
 
 ## Quickstart
