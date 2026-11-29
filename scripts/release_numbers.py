@@ -91,6 +91,7 @@ def numbers():
     n["tests_with_country_share"] = round(float(reps.country.notna().mean()), 6)
     n["countries"] = int(reps.country.dropna().nunique())
     n["tests_with_curing_regime_share"] = round(float(reps.curing_regime.notna().mean()), 4)
+    n["tests_with_mix_kg_share"] = round(float(1 - V[V.is_representative].flag_no_mix_kg.mean()), 6)
     # flags
     F = [c for c in R.columns if c.startswith("flag_")]
     n["flag_rows"] = {c: int(R[c].sum()) for c in F if R[c].any()}
@@ -188,7 +189,7 @@ def main():
     print("By material family (rows with values / independent tests)")
     for k, v in n["by_material_family"].items(): line(f"  {k}", f"{v['rows']:,} / {v['independent_tests']:,}")
     print("Field coverage (independent tests with values)")
-    for k in ["tests_with_age_share", "tests_with_specimen_shape_share", "rows_with_specimen_shape_share",
+    for k in ["tests_with_age_share", "tests_with_mix_kg_share", "tests_with_specimen_shape_share", "rows_with_specimen_shape_share",
               "tests_with_country_share", "tests_with_curing_regime_share"]: line(k, f"{n[k]:.1%}")
     line("countries", n["countries"])
     print("Duplicate rows by link_type")

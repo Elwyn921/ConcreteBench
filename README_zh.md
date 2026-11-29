@@ -24,7 +24,7 @@ ConcreteBench 把 81 个公开数据 deposit 中的 87,918 条抗压强度记录
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/overview_dark.png">
-  <img alt="总览：87,918 行报告构成 69,255 个独立试验，其中 30.0% 能追到论文；按材料类型的独立试验数，普通混凝土 39,361、UHPC 8,045、地聚物 6,473 居前；按来源许可档的行数：core（CC BY 或 MIT 来源）74,092，扩展（CC BY-NC 来源）12,535，只发谱系 1,291" src="docs/figures/overview_light.png">
+  <img alt="ConcreteBench 1.0.0 总览：87,918 条记录、69,255 个独立试验、81 个公开 deposit、至少 1,141 个论文级来源。矩形树图把 81 个 deposit 画成方块，面积按行数，颜色按数据仓库：Mendeley Data（34 个 deposit）、Zenodo（22）、Figshare（6）、GitHub（2）、UCI（2）、Kassel DaKS（2）、期刊数据表（13）；最大的是 Zenodo 18080351，8,979 行。87,918 行构成 69,255 个独立试验，18,663 个副本被关联而不是删除；20,745 个试验（30.0%）能追到论文。横条为 67,967 个有数值的试验按材料的构成、按来源许可的行数（CC BY 或 MIT 74,092，CC BY-NC 12,535，只发谱系 1,291），以及各字段的填写比例：抗压强度 100%、龄期 81.1%、kg/m³ 配比 75.7%、试件形状 28.9%、国家 15.2%（61 个国家）、养护制度 13.7%。" src="docs/figures/overview_light.png">
 </picture>
 
 ## 快速上手

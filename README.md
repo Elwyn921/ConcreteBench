@@ -25,7 +25,7 @@ Every row points back to its deposit, original file and row, and records the lic
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/overview_dark.png">
-  <img alt="Overview: 87,918 reported rows form 69,255 independent tests, 30.0% of which are traced to a paper; independent tests by material family, led by normal concrete (39,361), UHPC (8,045) and geopolymer (6,473); rows by licence tier of the source deposit: 74,092 core (CC BY or MIT sources), 12,535 extension (CC BY-NC sources), 1,291 lineage only" src="docs/figures/overview_light.png">
+  <img alt="Overview of ConcreteBench 1.0.0: 87,918 records, 69,255 independent tests, 81 public deposits, at least 1,141 paper-level sources. A treemap shows the 81 deposits as boxes sized by their rows and coloured by repository: Mendeley Data (34 deposits), Zenodo (22), Figshare (6), GitHub (2), UCI (2), Kassel DaKS (2) and article tables (13); the largest is Zenodo 18080351 with 8,979 rows. 87,918 rows become 69,255 independent tests, with 18,663 copies linked rather than deleted; 20,745 tests (30.0%) are traced to a paper. Bars show the 67,967 tests with values by material, the rows by source licence (74,092 CC BY or MIT, 12,535 CC BY-NC, 1,291 lineage only), and how often the tests report compressive strength (100%), age (81.1%), mix proportions in kg/m³ (75.7%), specimen shape (28.9%), country (15.2%, 61 countries) and curing regime (13.7%)." src="docs/figures/overview_light.png">
 </picture>
 
 ## Quickstart
