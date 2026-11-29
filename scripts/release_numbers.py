@@ -117,11 +117,6 @@ def numbers():
     n["default_tests"] = dict(tests=len(T), source_groups=int(T.paper_level_source.nunique()), deposits=len(cb.cite(T)))
     n["default_drop_plausibility"] = dict(tests=len(gone), deposits=int(gone.deposit_id.nunique()),
                                           by_deposit=gone.deposit_id.value_counts().to_dict())
-    pts = T[T.wb.notna() & T.fc_MPa.notna()]                     # the point cloud of the overview figure
-    inside = pts.wb.between(0.1, 1.0)
-    n["overview_points"] = dict(tests=int(inside.sum()), outside_wb_0p1_1p0=int((~inside).sum()),
-                                by_family=pts[inside].material_family.value_counts().to_dict(),
-                                geopolymer_tests_without_wb=int(T.material_family.eq("geopolymer").sum()))
     C = pd.read_csv(os.path.join(ROOT, "build", "corrections.csv"), dtype=str, keep_default_na=False)
     n["corrections"] = dict(corrections=int(C.correction_id.nunique()), rows_changed=int(C.record_id[C.column.eq("notes_append")].nunique()),
                             rows_removed=int(C.record_id[C.column.eq("row")].nunique()),
@@ -207,8 +202,6 @@ def main():
     line("agg_density_implied: rows / median / share 2.1-3.0", f"{a['rows']:,} / {a['median']} / {a['share_2p1_3p0']:.1%}")
     line("rows unmarked since rules version 3 (no aggregate columns)", n["unmarked_since_rules_version_3"])
     line("rows with an incomplete mix", f"{n['share_rows_incomplete_mix']:.1%}")
-    o = n["overview_points"]
-    line("overview figure: tests with w/b 0.1-1.0 and strength", f"{o['tests']:,} ({o['outside_wb_0p1_1p0']} outside) {o['by_family']}")
     c = n["corrections"]
     line("1.0.0 corrections: corrections / rows changed / removed", f"{c['corrections']} / {c['rows_changed']} / {c['rows_removed']}")
     print("Copies and known gaps")
