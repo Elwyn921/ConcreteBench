@@ -41,7 +41,7 @@ column mapping or the source's conventions differ. `wb_consistency.csv` has one 
 
 Before the corrections of 1.0.0 two more causes appeared: an aggregate column of Mendeley 2myr3k8n4g counted as
 binder (now agrees on all 198 rows) and sand replacements of Mendeley 7wk5nd9jz8 recorded as binder (corrections W1–W3;
-`KNOWN_ISSUES.md`, section 10).
+[KNOWN_ISSUES.md](../../docs/KNOWN_ISSUES.md#10-column-meaning-that-differs-by-source), section 10).
 
 ## What this check cannot reach
 

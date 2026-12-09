@@ -1,6 +1,6 @@
 # Column reference
 
-Reference for every column of the files in `data/` (release 1.0.0). This English version is authoritative; a Chinese
+Reference for every column of the files in `data/` (release 1.0.1). This English version is authoritative; a Chinese
 version is in [SCHEMA_zh.md](SCHEMA_zh.md). Every column of `records_*` is listed here (a test checks it).
 
 **One row = one reported strength value**: one mix × one age × one reported compressive strength. For specimen- or
@@ -16,16 +16,15 @@ rows removed; every corrected row says so in `notes`). Nothing is cleaned or imp
 the `flag_rule_*` columns show where the optional fill rules would treat NA as 0.
 
 **Scope.** The rows are the public deposits as published, plus 12 article-level sources that have no data deposit and whose
-values were transcribed from the article tables (`dataset_origin = paper`). Two kinds of rows made by earlier internal
-versions of the library are not included: their transcriptions of public deposits and 28-day median tables (they are not
+values were transcribed from the article tables (`dataset_origin = paper`). Two kinds of rows from an earlier version of
+this collection are not included: its own transcriptions of public deposits and 28-day median tables (they are not
 public records, and the originals they copy are included), and parse duplicates (group means copied onto specimen rows,
 files parsed twice). The flags `flag_derived_aggregate`, `flag_age_label_unverified` and `flag_parse_dup` are therefore
 False on every row; they are kept for compatibility.
 
-**Identifiers.** The values of `record_id`, `dataset_origin` and the ids built from them (`source_node`,
-`paper_level_source` of the form `node:…`, the dataset ids in `dataset_copy_lookup.csv`) are opaque identifiers. Some
-contain the names of earlier internal build layers (e.g. `V4-V3-017126`, `V3::UCI_165`); they are kept unchanged so that
-ids stay stable, and carry no meaning beyond the definitions below.
+**Identifiers.** `record_id` is an opaque serial number. `source_node` is built from `dataset_origin` and `source_id`,
+and `paper_level_source` (form `node:…`) and the dataset ids of `dataset_copy_lookup.csv` are built from it; none of them
+carries meaning beyond the definitions below.
 
 ## Files
 
@@ -39,33 +38,30 @@ ids stay stable, and carry no meaning beyond the definitions below.
 | `papers.csv` | One row per row-level paper id: row and cluster counts, source nodes, how the paper was resolved. |
 | `bcc_paper_licenses.csv` | Crossref licence of each of the 260 source articles of the BCC rows (extension tier). |
 | `dataset_copy_lookup.csv` | One row per dataset: rows, representative rows, rows that copy another dataset, rows copied by others, main upstream datasets, link types, flag counts, copy-family id. No row-level values. |
-| `legacy_columns.parquet` | Working columns of an earlier internal library version (tier, lineage role, completeness, earlier flags; strings `'0.0'`/`'1.0'` as they were), joined on `record_id`. NA for rows added later and for `map_only` rows. Kept for traceability only: everything in it is superseded by the lineage and flag columns of `records_*`, and it is not maintained. |
 | `scripts/` | `apply_clean_rules.py` (+ `clean_rules.py`, `water_from_wb.py`): apply the optional fill rules to the released values (command line, or its `apply()` function, which `concretebench` uses for `fill_unreported=True`). |
 
 ## records: provenance
 
 | Column | Meaning |
 |---|---|
-| `record_id` | Row id (opaque). `V4-*` rows came in with the earlier library, `V42-*` with the 2026-10-27 additions, `V43-*` with the 2026-10-29 deposits. |
+| `record_id` | Row id: `R` and six digits (`R000001` … `R087918`), an opaque serial number. |
 | `deposit_id` | Deposit (repository record) the row was taken from; joins `deposits.csv`. |
-| `dataset_origin` | Build layer the row was parsed through (opaque code): `BCC`, `BCC_benchmark`, `paper` (12 article tables without a data deposit), `V3` / `V3_unparsed` (earlier library: tables parsed then / tables parsed later), `DL1027`, `DL1029` (deposits obtained 2026-10-27 / 2026-10-29). |
-| `source_id` | Source id within the layer: DOI for BCC; article DOI for `dataset_origin = paper`; otherwise the deposit name. |
-| `legacy_source_id` | Only for the 12 `paper` sources: their name in an earlier internal library version (opaque; the same name is part of their `record_id`). |
+| `dataset_origin` | Kind of source the row was taken from: `deposit` (a public data deposit), `BCC` (the BCC database), `BCC_benchmark` (its benchmark), `paper` (12 article tables without a data deposit). |
+| `source_id` | Source id within `dataset_origin`: DOI for BCC; article DOI for `dataset_origin = paper`; otherwise the deposit name. |
 | `sub_source` | Sub-source inside a compilation, as given by the source (reference label, paper, mix code, …). For the 12 `paper` sources: the mix label of the article table. |
-| `raw_file`, `raw_sheet`, `raw_row` | Original file as `<deposit or source>/<path inside the deposit>` (the last component is the original file name; `<archive>::<path>` for files inside a zip), sheet, and 0-based data row in that file. Empty for the 12 `paper` sources (values transcribed from the article) and for `map_only` rows. For BCC, `raw_row` is the row of the BCC csv (checked for all 8,979 rows). For `V3` rows the position is in `library_table_file` / `library_row`. |
+| `raw_file`, `raw_sheet`, `raw_row` | Original file as `<deposit or source>/<path inside the deposit>` (the last component is the original file name; `<archive>::<path>` for files inside a zip), sheet, and 0-based data row in that file. Empty for the 12 `paper` sources (values transcribed from the article). `raw_sheet` and `raw_row` are also empty on the rows with `build_part = earlier_library` that come from deposits (`map_only` rows included): their sheet and row in the original file are not recorded, only `raw_file`. For BCC, `raw_row` is the row of the BCC csv (checked for all 8,979 rows). |
 | `raw_row_key` | For rows without a row number: the source's own row id (for the `paper` sources, the mix label). |
-| `library_table_file`, `library_table_id`, `library_row` | `V3` rows: file, table id and row of the table the earlier library extracted from the deposit file. |
 | `row_source_id`, `row_source_kind` | Row-level source given by the deposit, and its kind (`doi`, `ref`, `station`, `lab`, `none`). |
-| `build_part` | Acquisition batch: `earlier_library` (earlier library collection), `earlier_library_parsed_later` (its files parsed on 2026-10-27), `download_2026-10-27`, `download_2026-10-29`. |
+| `build_part` | Acquisition batch: `earlier_library` (files obtained for an earlier version of this collection), `earlier_library_parsed_later` (files of that collection parsed on 2026-10-27), `download_2026-10-27`, `download_2026-10-29`. |
 
 ## records: values (components kg/m³, strength MPa, age days)
 
 | Column | Meaning |
 |---|---|
 | `cement`, `slag`, `fly_ash`, `silica_fume`, `limestone`, `calcined_clay`, `other_scm`, `water`, `sp`, `coarse_agg`, `fine_agg`, `inert_filler`, `activator` | Mix components in kg/m³. `activator` = NaOH + Na₂SiO₃ solution; `inert_filler` = quartz powder and other fillers not counted as binder; `sp` = superplasticiser. |
-| `wb` | water / (cement + slag + fly_ash + silica_fume + limestone + calcined_clay + other_scm), computed from the released kg/m³ columns. This is the database's own definition: `water` as released, limestone powder and every `other_scm` counted as binder, `inert_filler` not. Sources define their ratios differently (see below), so `wb` can differ from the ratio a source reports. Filled on rows of the earlier library and of the 2026-10-27 additions that report water and a binder, except geopolymers; empty for geopolymers, for the 2026-10-29 deposits (compute it with the same formula if needed) and for 21 rows of Mendeley 7wk5nd9jz8 where cement is not reported (binder incomplete). |
+| `wb` | water / (cement + slag + fly_ash + silica_fume + limestone + calcined_clay + other_scm), computed from the released kg/m³ columns. This is the database's own definition: `water` as released, limestone powder and every `other_scm` counted as binder, `inert_filler` not. Sources define their ratios differently (see below), so `wb` can differ from the ratio a source reports. Filled on rows that report water and a binder; empty for geopolymers, for the deposits obtained on 2026-10-29 (`build_part = download_2026-10-29`; compute it with the same formula if needed) and for 21 rows of Mendeley 7wk5nd9jz8 where cement is not reported (binder incomplete). |
 | `wb_reported` | The water ratio as the source reports it (string, as reported). Its definition follows the source: some report w/c, some water / powder (fillers included), some exclude limestone or quartz powder from the binder, some use effective (free) water while `water` is total water. Filled for sources that give a ratio column and for the rows corrected in 1.0.0 where the source gives one. |
-| `scm_reported_zero` | Earlier-library column: all SCM columns are 0 and the source states it (NA = unknown). |
+| `scm_reported_zero` | Carried over from an earlier version of this collection: all SCM columns are 0 and the source states it (NA = unknown). |
 | `age_d`, `fc_MPa`, `fc_unit_src` | Age (days), compressive strength (MPa), unit in the source (psi values converted). |
 | `specimen_shape`, `specimen_size_mm`, `aspect_ratio`, `specimen_note` | Specimen as reported. No shape or size conversion is applied. |
 | `curing_T`, `curing_RH`, `curing_regime` | Curing temperature, relative humidity, regime (free text as reported). |
@@ -77,8 +73,8 @@ ids stay stable, and carry no meaning beyond the definitions below.
 water; in recycled-aggregate compilations it can include the water absorbed by the aggregate while the reported w/b uses
 effective water (Mendeley wc898ff5pj); in plant records it can be effective (SSD) water (Zenodo 23438204, noted in
 `notes`). For geopolymers, some sources give the total water including the water of the activator solution, others only
-the extra water added; `flag_geo_water_is_extra` marks the rows of Mendeley 7ns5bvy6ry where `water` is probably extra
-water only (or 0), and the plausibility marks below read every geopolymer row leniently (up to 0.7 × `activator` may be
+the extra water added; `flag_geo_water_is_extra` marks geopolymer rows where `water` is probably extra water only (or
+0), and the plausibility marks below read every geopolymer row leniently (up to 0.7 × `activator` may be
 counted twice). `wb` was compared with the ratio reported by the source on 13,758 rows of 22 tables in 17 deposits
 (`validation/wb_consistency/`): 82.7 % agree to the rounding of the source's ratio. The rest come from a different
 definition in the source (w/c, water / powder, a different binder: 5 tables, 4,577 rows; the source's own definition
@@ -131,7 +127,7 @@ an entry error look the same. Strength has no plausibility mark: `fc_MPa ≤ 0` 
 
 | Column | Meaning |
 |---|---|
-| `source_node` | Source node = `dataset_origin::source_id`; the BCC benchmark is split by DOI. |
+| `source_node` | Source node = `dataset_origin::source_id` (`deposit::<deposit name>`, `BCC::<doi>`, `paper::<doi>`); the BCC benchmark is split by the row's DOI (`BCC_benchmark::<source_id>::<row_source_id>`). |
 | `obs_cluster` | Observation cluster: all rows that report the same physical test (one test transcribed into several datasets) share one id. Ids are specific to this release. |
 | `representative_rank` | Priority inside the cluster; 1 = the row the de-duplication rules chose (primary source > literature extraction > compilation > redistribution). |
 | `is_representative` | The first row of the cluster among rows that carry values (`map_only` rows are never representatives). Clusters made only of `map_only` rows have no representative. |
@@ -148,22 +144,23 @@ an entry error look the same. Strength has no plausibility mark: `fc_MPa ≤ 0` 
 
 ## records: flags
 
-All flags are strict booleans, row level, computed on the released values; no value is changed.
+All flags are strict booleans, row level, computed on the released values; no value is changed. Deposit-specific notes
+on the flags (which deposits they concern, and what was seen there) are in [SOURCE_NOTES.md](SOURCE_NOTES.md).
 
 | Column | Meaning |
 |---|---|
 | `flag_no_age` | No age. |
 | `flag_no_mix_kg` | No component in kg/m³ (strength-only rows, ratio-only sources). |
 | `flag_scm_unknown` | SCMs were used but their amount or type is unknown (Mendeley 7chtgrwkv3, n6g74dcgvm, 545xsxk8h7). |
-| `flag_parse_dup` | Parse duplicate of an earlier library version. 0 rows in this release (removed); kept for compatibility. |
-| `flag_error` | Known error row from the earlier library version. |
+| `flag_parse_dup` | Parse duplicate in an earlier version of this collection. 0 rows in this release (removed); kept for compatibility. |
+| `flag_error` | Row marked as erroneous in an earlier version of this collection. |
 | `flag_age_conflict` | Rejected during de-duplication because it conflicts with another age in its cluster. |
-| `flag_derived_aggregate` | Median aggregate row of an earlier library version. 0 rows in this release; kept for compatibility. |
-| `flag_augmented` | Zenodo 4620872: rows 51–100 of each grade = rows 1–50 × 0.95–1.05. |
-| `flag_replicate_stats_inconsistent` | Replicate statistics unlike laboratory replicates: ConcreteXAI (Zenodo 10553470, median within-group CV 1.6 %); blocks of Mendeley gz6xh68z3x where the five specimen values S1–S5 form an exact arithmetic progression. |
+| `flag_derived_aggregate` | Median aggregate row of an earlier version of this collection. 0 rows in this release; kept for compatibility. |
+| `flag_augmented` | Row equal to another row of the same deposit multiplied by a factor between 0.95 and 1.05. |
+| `flag_replicate_stats_inconsistent` | Replicate statistics unlike laboratory replicates: a very small spread among the replicates of one mix at one age, or specimen values of one mix and age that form an exact arithmetic progression. |
 | `flag_unsplit_compilation` | Multi-paper compilation without row-level papers: Mendeley 85r7bh4zsz, 98583gp5hp, Zenodo 15473351, 21051633 (Marani lineage) and Zenodo 19387776. |
 | `flag_age_label_unverified` | Age 28 taken from a dataset label rather than the source. 0 rows in this release; kept for compatibility. |
-| `flag_geo_water_is_extra` | Mendeley 7ns5bvy6ry geopolymer rows whose `water` is probably extra water only, or recorded as 0 (modelling caution; values untouched). |
+| `flag_geo_water_is_extra` | Geopolymer rows whose `water` is probably extra water only, or recorded as 0 (modelling caution; values untouched). |
 | `flag_naoh_molarity_implausible` | NaOH molarity above saturation (> 19.1 M at 20 °C): concentration or mass mis-recorded. |
 | `flag_water_reducer_not_in_sp` | Zenodo 8150177: a water reducer > 0 exists but is not included in `sp`. |
 | `flag_scm_percent_only` | Mendeley n7fmt6kz2v: replacement given only as %; SCM columns cannot be read as 0. |
@@ -181,8 +178,9 @@ The plausibility flags (`flag_volume_impossible`, `flag_agg_density_atypical`, `
 `flag_wb_atypical`) are described in their own section above.
 
 The build's reference subset of independent tests (used for the counts in `build/counts.py`) is the set of representative
-rows on which `flag_replicate_stats_inconsistent` (ConcreteXAI rows only), `flag_augmented`, `flag_derived_aggregate`,
-`flag_parse_dup`, `flag_error`, `flag_age_conflict`, `flag_no_age`, `flag_no_mix_kg` and `flag_scm_unknown` are all False.
+rows on which `flag_replicate_stats_inconsistent` (its 4,420 rows in one deposit, not the 930 in the other),
+`flag_augmented`, `flag_derived_aggregate`, `flag_parse_dup`, `flag_error`, `flag_age_conflict`, `flag_no_age`,
+`flag_no_mix_kg` and `flag_scm_unknown` are all False.
 
 ## members.csv
 
@@ -194,23 +192,22 @@ rows on which `flag_replicate_stats_inconsistent` (ConcreteXAI rows only), `flag
 
 `source_node`, `dataset_origin`, `source_id`, `deposit_id`, `license_class`, `rows_raw`, `rows_representative`,
 `source_cluster` (mode), `material_family` (mode), `rows_with_paper_id`, `n_papers`, `flag_unsplit_compilation`,
-`legacy_source_id`, `origin_type` (study / compilation, as recorded by the earlier library), `source_rank` (1 primary,
+`origin_type` (study / compilation, as recorded in an earlier version of this collection), `source_rank` (1 primary,
 2 literature extraction, 3 compilation, 4 redistribution, 5 derived), `rank_reason`, `upstream` (known upstream, e.g.
 Marani 2020, Torres 2023, Safhi, UCI), `attribution_text`, `license_as_stated`.
 
 ## deposits.csv
 
-`deposit_id`, `candidate_id`, `repository`, `url`, `doi_or_url`, `title`, `creators`, `pub_year`, `license_as_stated`,
+`deposit_id`, `repository`, `url`, `doi_or_url`, `title`, `creators`, `pub_year`, `license_as_stated`,
 `license_class`, `release_tier` (`core_ccby`, `ext_ccbync`, `map_only`, `registered_only`), `tier_reason`,
 `ingest_status` (`ingested`, `not_ingested`, `removed_from_scope`), `ingest_reason`, `attribution_text`,
-`upstream_caveat`, `checked_date`, `local_copy` (where the original files were obtained: the earlier library collection,
-a download on 2026-10-27 or 2026-10-29, the BCC csv, or no data file for an article table), `n_files`, `bytes`,
+`upstream_caveat`, `checked_date`, `local_copy` (where the original files were obtained: the collection of an earlier
+version, a download on 2026-10-27 or 2026-10-29, the BCC csv, no data file for an article table, or not obtained), `n_files`, `bytes`,
 `files_md5` (`file:md5;…`, zip archives as downloaded, images excluded), `licence_snapshot` (which repository-metadata
 snapshot or licence-registry entry documents the licence; the snapshots are not distributed), `acquired_date`,
 `rows_raw`, `rows_representative`, `source_nodes`.
-`candidate_id` is the number of a deposit in the screening list of 2026-10-29 (empty for deposits registered earlier).
 `ingest_status` codes: `ingested` = rows in this release, `not_ingested` = screened and registered without rows (reason in
-`ingest_reason`), `removed_from_scope` = present only as an internal transcription, original never obtained, no rows in
-this release. `tier_reason` explains the licence tier and `upstream_caveat` what the deposit's licence does and does not
+`ingest_reason`), `removed_from_scope` = known only from a transcription in an earlier version of this collection, original never
+obtained, no rows in this release. `tier_reason` explains the licence tier and `upstream_caveat` what the deposit's licence does and does not
 cover (written for the 72 deposits registered before 2026-10-29). Free text in English; author names and original file
 names are kept as published.

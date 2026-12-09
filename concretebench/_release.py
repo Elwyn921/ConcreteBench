@@ -1,22 +1,23 @@
-"""The release whose data files the loader fetches on first use, with the SHA-256 of every file (the entries of SHA256SUMS).
+"""The release whose data files the loader fetches on first use, with the SHA-256 of every file (the entries of
+SHA256SUMS).
 
 Kept in step with SHA256SUMS by tests/test_concretebench.py.
 """
-VERSION = "1.0.0"
+
+VERSION = "1.0.1"
 REPOSITORY = "Elwyn921/ConcreteBench"
 SHA256 = {
     "bcc_paper_licenses.csv": "4328938f35a497661d21bf8da54b6b9c2578da55b05ec21dc0e16317297c61ee",
-    "dataset_copy_lookup.csv": "1f07e50f8eae248a0184dbb6681a3c109125e8b76cbfd9418853154e35701e9d",
-    "deposits.csv": "67e0826dce9fb3c7cbf79fb1afe0bea227e319703f2480645a84d272ff1fd217",
-    "legacy_columns.parquet": "351b9fa566b0e30bb707b2afe6485986de5aecd8c6e6ea4c13802cd977552448",
-    "members.csv": "8edc44d1a83b75173798db100ae4ca5a599bd4c21f0a4021d2ab72bdab85dc32",
-    "papers.csv": "6a63b97d21931c3e512dfe118530b4806d995172df414352fff21ef1dec84e74",
-    "records_core.csv": "b1086aeadc443c4117274aa6d9bf32ed05b4d5f35ba453669bd719134f984d55",
-    "records_core.parquet": "768245da7f05f5e7bcb66603b4ceeecac0bd6f80376a49c41a2cd7c7b2483933",
-    "records_ext.csv": "b07849b726940787cbe8bbb3b8a02d138baac418760bd25dd540bdc774090924",
-    "records_ext.parquet": "f2188e1598b9fb20d506f22d126fbc7042a295bb56ac36db44f870c22d349fe1",
+    "dataset_copy_lookup.csv": "7309b786b65cca6eb9bb3a5509f4de4adcfc8895738ddc9028db0e9a7c053ace",
+    "deposits.csv": "d78ada63b073bba55d7d40bd8173d1c3243b7f9e1b01d2fa4000a9f3082cb9b7",
+    "members.csv": "869e85e1a6ad6329fe5cf7167193acfebf22568fc074b22818ab3bf615c3fb2a",
+    "papers.csv": "2db884d86f69e763e5e6ada2a8818915b3ec0434602f6c0dd7347191260f420f",
+    "records_core.csv": "ff31b82803f99cda62da4ca04acb32df2f71e62a619e56779c378aeed1f6f14e",
+    "records_core.parquet": "facba0739382c46f617d72707c3f4129aa271ddd02edb9ca93a866aabf477e42",
+    "records_ext.csv": "561b1cfa1662e718b5759abf035d513f262131f014c0f1ee0375dd0d189400d8",
+    "records_ext.parquet": "9cdb75255af434a0909fb543ef60480e8ab669b07e0e2da790f2cee849906cdb",
     "scripts/apply_clean_rules.py": "2483f8533e2acac3252e161c263f375b84535839c16bca452e45234908220aae",
-    "scripts/clean_rules.py": "4ad98bd23661061f4d2271106fdc86bef1d14c77ea4bbac1a49ff3f9141cdaad",
+    "scripts/clean_rules.py": "314336b8c6db22bbe304aceffd00d68c42cf6d157c88c8f76d24fab00dfe2c19",
     "scripts/water_from_wb.py": "f21936145326f18d3c82de833d14da219d419cf309418213bcb36862aff76c9d",
-    "sources.csv": "ff196c23ab86a31cb6f309647a27c9bcc8e6daa2e21308643ba7e950553b5e83",
+    "sources.csv": "18f2d6f9d97ceda511cb032839162240282f6c82dc32ffc16ff821fb2c812627",
 }

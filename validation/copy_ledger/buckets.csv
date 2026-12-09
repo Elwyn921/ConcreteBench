@@ -1,5 +1,5 @@
 bucket,rows_by_link_type,rows_by_fc_ratio,share_by_fc_ratio,label
-cross_copy,14197,14074,0.7541,跨库转抄
-within_reissue,4049,4049,0.217,源内重发
-converted_copy,294,419,0.0225,换算转抄（const_ratio）
-pointer,123,121,0.0065,指针
+cross_copy,14197,14074,0.7541,copy of a row of another dataset
+within_reissue,4049,4049,0.217,re-issue within the same dataset
+converted_copy,294,419,0.0225,copy with fc converted by a constant factor (const_ratio)
+pointer,123,121,0.0065,"pointer to the same observation, documented in the earlier library"

@@ -2,3 +2,6 @@
 data/** -text
 SHA256SUMS -text
 LICENSES/** -text
+# The build's copies of the fill rules must stay byte-identical to data/scripts (tests/test_release.py).
+build/clean_rules.py -text
+build/water_from_wb.py -text

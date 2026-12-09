@@ -1,9 +1,9 @@
 # Plausibility marks: design and validation
 
-The plausibility marks of release 1.0.0 (`agg_density_implied`, `flag_volume_impossible`, `flag_agg_density_atypical`,
-`flag_aggregate_packing`, `flag_wb_atypical`; definitions in `docs/SCHEMA.md`) went through three versions of the rules
-and three validation rounds. In each round a stratified sample of tests was checked by hand against the original files,
-under a decision rule written down before the sample was drawn. All three samples are here, every row with its evidence.
+The plausibility marks (`agg_density_implied`, `flag_volume_impossible`, `flag_agg_density_atypical`,
+`flag_aggregate_packing`, `flag_wb_atypical`; definitions in `docs/SCHEMA.md`; unchanged since release 1.0.0) went
+through three versions of the rules and three validation rounds. In each round a stratified sample of tests was checked
+by hand against the original files, under a decision rule written down before the sample was drawn. All three samples are here, every row with its evidence.
 
 **Final choice.** Version 3 of the rules. `load_tests` drops `flag_volume_impossible` and `flag_aggregate_packing` by
 default (round 3: 0 of 73 judged tests plausible); `flag_agg_density_atypical` and `flag_wb_atypical` are hints.
@@ -58,8 +58,8 @@ the 5 % fixed beforehand. They came from four mechanisms, each a material that t
 
 The sample also showed parse errors (copper slag used as sand mapped to `slag`; a fly-ash column holding fine aggregate;
 summary-statistics rows released as tests). They and the problems found by two follow-up checks (the source's own w/b
-against `wb`, in `../wb_consistency/`; replacement series and type labels) are corrected in 1.0.0 (`KNOWN_ISSUES.md`,
-section 10).
+against `wb`, in `../wb_consistency/`; replacement series and type labels) are corrected in 1.0.0
+([KNOWN_ISSUES.md](../../docs/KNOWN_ISSUES.md#10-column-meaning-that-differs-by-source), section 10).
 
 ## Version 2: why and what changed
 

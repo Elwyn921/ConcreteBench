@@ -1,6 +1,6 @@
 # 列说明（中文）
 
-`data/` 中各文件每一列的说明（版本 1.0.0）。以英文版 [SCHEMA.md](SCHEMA.md) 为准，本文与之对应。`records_*` 的每一列都在这里列出（有测试检查）。
+`data/` 中各文件每一列的说明（版本 1.0.1）。以英文版 [SCHEMA.md](SCHEMA.md) 为准，本文与之对应。`records_*` 的每一列都在这里列出（有测试检查）。
 
 **一行 = 一个报告的强度值**：一个配比 × 一个龄期 × 一次报告的抗压强度。对试件级或批次级的来源，一行是一个试件或一个批次。
 
@@ -8,9 +8,9 @@
 
 **缺失值。** NA = 来源没有报告（或 `map_only` 行不发值）。0 = 来源写的就是 0。NA 不等于 0；`flag_rule_*` 列标出可选补值规则会把哪些 NA 当作 0。
 
-**收录范围。** 收录的是公开 deposit 的原样数据，另加 12 个没有数据 deposit、数值从文章表格转录的论文级来源（`dataset_origin = paper`）。本库早期内部版本自己生成的两类行不收：对公开 deposit 的转录和 28 d 中位数表（它们不是公开记录，被转录的原件已收录），以及解析重复（组均值抄到每个试件行、同一文件被解析两次）。因此 `flag_derived_aggregate`、`flag_age_label_unverified`、`flag_parse_dup` 在所有行上都是 False，保留这几列只为兼容。
+**收录范围。** 收录的是公开 deposit 的原样数据，另加 12 个没有数据 deposit、数值从文章表格转录的论文级来源（`dataset_origin = paper`）。本数据集早期版本生成的两类行不收：它对公开 deposit 的转录和 28 d 中位数表（它们不是公开记录，被转录的原件已收录），以及解析重复（组均值抄到每个试件行、同一文件被解析两次）。因此 `flag_derived_aggregate`、`flag_age_label_unverified`、`flag_parse_dup` 在所有行上都是 False，保留这几列只为兼容。
 
-**标识符。** `record_id`、`dataset_origin` 的取值以及由它们拼出的 id（`source_node`、形如 `node:…` 的 `paper_level_source`、`dataset_copy_lookup.csv` 里的数据集 id）都是不透明的标识符。其中一些含有早期内部构建层的名字（如 `V4-V3-017126`、`V3::UCI_165`），为保持 id 稳定原样保留，除下文定义外不带其他含义。
+**标识符。** `record_id` 是不透明的序号。`source_node` 由 `dataset_origin` 和 `source_id` 拼成，形如 `node:…` 的 `paper_level_source` 和 `dataset_copy_lookup.csv` 里的数据集 id 又由它拼成；除下文定义外都不带其他含义。
 
 ## 文件
 
@@ -24,33 +24,30 @@
 | `papers.csv` | 每个行级论文 id 一行：行数与簇数、所在来源节点、解析到论文的依据。 |
 | `bcc_paper_licenses.csv` | BCC 各行所出自的 260 篇文章在 Crossref 登记的许可（扩展档）。 |
 | `dataset_copy_lookup.csv` | 每个数据集一行：行数、代表行数、抄自其他数据集的行数、被其他数据集抄走的行数、主要上游数据集、链接类型、flag 计数、副本家族 id。不含行级数值。 |
-| `legacy_columns.parquet` | 本库早期内部版本的工作列（分档、谱系角色、完整度、旧 flag；字符串 `'0.0'` / `'1.0'` 原样保留），按 `record_id` 连接。后来加入的行和 `map_only` 行为 NA。只为可追溯而保留：其中内容都已被 `records_*` 的谱系列和 flag 取代，不再维护。 |
 | `scripts/` | `apply_clean_rules.py`（及 `clean_rules.py`、`water_from_wb.py`）：把可选补值规则用到发布的值上（命令行，或其 `apply()` 函数；`concretebench` 的 `fill_unreported=True` 用的就是它）。 |
 
 ## records：溯源列
 
 | 列 | 含义 |
 |---|---|
-| `record_id` | 行 id（不透明）。`V4-*` 随早期库进入，`V42-*` 随 2026-10-27 的补充进入，`V43-*` 随 2026-10-29 的 deposit 进入。 |
+| `record_id` | 行 id：`R` 加六位数字（`R000001` … `R087918`），不透明的序号。 |
 | `deposit_id` | 该行取自的 deposit（仓库记录）；连接 `deposits.csv`。 |
-| `dataset_origin` | 该行经过的构建层（不透明代码）：`BCC`、`BCC_benchmark`、`paper`（12 个没有数据 deposit 的文章表格）、`V3` / `V3_unparsed`（早期库：当时解析的表 / 后来解析的表）、`DL1027`、`DL1029`（2026-10-27 / 2026-10-29 取得的 deposit）。 |
-| `source_id` | 层内来源 id：BCC 为 DOI；`dataset_origin = paper` 为文章 DOI；其余为 deposit 名。 |
-| `legacy_source_id` | 只用于 12 个 `paper` 来源：它们在本库早期内部版本中的名字（不透明；同一名字也是其 `record_id` 的一部分）。 |
+| `dataset_origin` | 该行取自哪类来源：`deposit`（公开数据 deposit）、`BCC`（BCC 数据库）、`BCC_benchmark`（其 benchmark）、`paper`（12 个没有数据 deposit 的文章表格）。 |
+| `source_id` | `dataset_origin` 内的来源 id：BCC 为 DOI；`dataset_origin = paper` 为文章 DOI；其余为 deposit 名。 |
 | `sub_source` | 汇编内的子来源，按来源给出（参考文献标签、论文、配比编号等）。12 个 `paper` 来源为文章表格中的配比编号。 |
-| `raw_file`、`raw_sheet`、`raw_row` | 原始文件，写作 `<deposit 或来源>/<deposit 内的路径>`（最后一段是原始文件名；zip 内的文件写作 `<压缩包>::<路径>`）、工作表、该文件中从 0 起的数据行号。12 个 `paper` 来源（数值从文章转录）和 `map_only` 行为空。BCC 的 `raw_row` 是 BCC csv 的行号（8,979 行全部核对过）。`V3` 行的位置在 `library_table_file` / `library_row`。 |
+| `raw_file`、`raw_sheet`、`raw_row` | 原始文件，写作 `<deposit 或来源>/<deposit 内的路径>`（最后一段是原始文件名；zip 内的文件写作 `<压缩包>::<路径>`）、工作表、该文件中从 0 起的数据行号。12 个 `paper` 来源（数值从文章转录）为空。`build_part = earlier_library` 中来自 deposit 的行（包括 `map_only` 行），`raw_sheet` 和 `raw_row` 也为空：没有记录它们在原始文件中的工作表和行号，只有 `raw_file`。BCC 的 `raw_row` 是 BCC csv 的行号（8,979 行全部核对过）。 |
 | `raw_row_key` | 没有行号的行：来源自己的行 id（`paper` 来源为配比编号）。 |
-| `library_table_file`、`library_table_id`、`library_row` | `V3` 行：早期库从 deposit 文件中抽出的表的文件、表 id 和行。 |
 | `row_source_id`、`row_source_kind` | deposit 给出的行级来源及其类型（`doi`、`ref`、`station`、`lab`、`none`）。 |
-| `build_part` | 取得批次：`earlier_library`（早期库收集）、`earlier_library_parsed_later`（其文件于 2026-10-27 解析）、`download_2026-10-27`、`download_2026-10-29`。 |
+| `build_part` | 取得批次：`earlier_library`（为本数据集早期版本收集的文件）、`earlier_library_parsed_later`（这批文件中 2026-10-27 才解析的）、`download_2026-10-27`、`download_2026-10-29`。 |
 
 ## records：数值列（组分 kg/m³，强度 MPa，龄期 d）
 
 | 列 | 含义 |
 |---|---|
 | `cement`、`slag`、`fly_ash`、`silica_fume`、`limestone`、`calcined_clay`、`other_scm`、`water`、`sp`、`coarse_agg`、`fine_agg`、`inert_filler`、`activator` | 配比组分，kg/m³。`activator` = NaOH + Na₂SiO₃ 溶液；`inert_filler` = 石英粉等不计入胶材的填料；`sp` = 减水剂。 |
-| `wb` | water / (cement + slag + fly_ash + silica_fume + limestone + calcined_clay + other_scm)，由发布的 kg/m³ 列算出。这是本库自己的口径：`water` 取发布值，石灰石粉和所有 `other_scm` 计入胶材，`inert_filler` 不计。各来源的口径不同（见下），所以 `wb` 可能与来源报告的比值不同。填在早期库和 2026-10-27 补充中报告了水和胶材的行上（地聚物除外）；地聚物、2026-10-29 的 deposit（需要时用同一公式自行计算）以及 Mendeley 7wk5nd9jz8 中水泥未报告的 21 行（胶材不全）为空。 |
+| `wb` | water / (cement + slag + fly_ash + silica_fume + limestone + calcined_clay + other_scm)，由发布的 kg/m³ 列算出。这是本库自己的口径：`water` 取发布值，石灰石粉和所有 `other_scm` 计入胶材，`inert_filler` 不计。各来源的口径不同（见下），所以 `wb` 可能与来源报告的比值不同。填在报告了水和胶材的行上；地聚物、2026-10-29 取得的 deposit（`build_part = download_2026-10-29`，需要时用同一公式自行计算）以及 Mendeley 7wk5nd9jz8 中水泥未报告的 21 行（胶材不全）为空。 |
 | `wb_reported` | 来源原样报告的水胶比（字符串，按原样）。口径随来源：有的报 w/c，有的报水/粉体（含填料），有的不把石灰石粉或石英粉算作胶材，有的用有效水而 `water` 是总用水。填在给出比值列的来源上，以及 1.0.0 更正过、且来源给出比值的行上。 |
-| `scm_reported_zero` | 早期库的列：所有掺合料列为 0 且来源明确如此（NA = 不知道）。 |
+| `scm_reported_zero` | 沿用自本数据集早期版本的列：所有掺合料列为 0 且来源明确如此（NA = 不知道）。 |
 | `age_d`、`fc_MPa`、`fc_unit_src` | 龄期（d）、抗压强度（MPa）、来源中的单位（psi 已换算）。 |
 | `specimen_shape`、`specimen_size_mm`、`aspect_ratio`、`specimen_note` | 试件，按报告。不做形状或尺寸换算。 |
 | `curing_T`、`curing_RH`、`curing_regime` | 养护温度、相对湿度、养护制度（自由文本，按报告）。 |
@@ -58,7 +55,7 @@
 | `country`、`design_grade`、`cement_type`、`cement_brand`、`cement_fc3d`、`cement_fc28d`、`slump_mm`、`cast_date`、`batch_id` | 背景信息，来源给出时才有。 |
 | `notes`、`lineage_note` | 构建备注：单位换算、未映射字段的原值、已知副本的说明；被更正的行另有一句以 "Corrected in 1.0.0" 开头的说明，写明移动了什么。 |
 
-**各来源中的水与比值。** `water` 是来源的水列。多数来源是总拌合水；再生骨料汇编里可能包括骨料吸水，而报告的 w/b 用的是有效水（Mendeley wc898ff5pj）；工厂记录可能是有效（饱和面干）水（Zenodo 23438204，见 `notes`）。地聚物中，有的来源给的是含激发剂溶液中水的总水量，有的只给额外加水；`flag_geo_water_is_extra` 标出 Mendeley 7ns5bvy6ry 中 `water` 很可能只是额外加水（或为 0）的行，下文的合理性标记对每个地聚物行都按宽松读法处理（最多 0.7 × `activator` 可能被重复计入）。`wb` 与来源报告的比值在 17 个 deposit、22 张表的 13,758 行上做过对照（`validation/wb_consistency/`）：82.7 % 在来源比值的舍入范围内一致。其余来自来源的口径不同（w/c、水粉比、胶材范围不同：5 张表 4,577 行，按来源自己的口径能复现其中 95.7 %）、有效水与总水之别（2 张表 1,092 行），以及来源自己的质量算不出自己的比值的行（7 张表 3,962 行，其中 90 % 一致）。
+**各来源中的水与比值。** `water` 是来源的水列。多数来源是总拌合水；再生骨料汇编里可能包括骨料吸水，而报告的 w/b 用的是有效水（Mendeley wc898ff5pj）；工厂记录可能是有效（饱和面干）水（Zenodo 23438204，见 `notes`）。地聚物中，有的来源给的是含激发剂溶液中水的总水量，有的只给额外加水；`flag_geo_water_is_extra` 标出 `water` 很可能只是额外加水（或为 0）的地聚物行，下文的合理性标记对每个地聚物行都按宽松读法处理（最多 0.7 × `activator` 可能被重复计入）。`wb` 与来源报告的比值在 17 个 deposit、22 张表的 13,758 行上做过对照（`validation/wb_consistency/`）：82.7 % 在来源比值的舍入范围内一致。其余来自来源的口径不同（w/c、水粉比、胶材范围不同：5 张表 4,577 行，按来源自己的口径能复现其中 95.7 %）、有效水与总水之别（2 张表 1,092 行），以及来源自己的质量算不出自己的比值的行（7 张表 3,962 行，其中 90 % 一致）。
 
 ## records：合理性标记
 
@@ -96,7 +93,7 @@
 
 | 列 | 含义 |
 |---|---|
-| `source_node` | 来源节点 = `dataset_origin::source_id`；BCC benchmark 按 DOI 再拆分。 |
+| `source_node` | 来源节点 = `dataset_origin::source_id`（`deposit::<deposit 名>`、`BCC::<doi>`、`paper::<doi>`）；BCC benchmark 按行的 DOI 再拆分（`BCC_benchmark::<source_id>::<row_source_id>`）。 |
 | `obs_cluster` | 观测簇：报告同一次物理试验的所有行（同一试验被转录进多个数据集）共用一个 id。id 只在本版本内有效。 |
 | `representative_rank` | 簇内优先级；1 = 去重规则选中的行（一手来源 > 文献提取 > 汇编 > 再分发）。 |
 | `is_representative` | 簇内带值的行中排在最前的一行（`map_only` 行永远不是代表）。只由 `map_only` 行组成的簇没有代表。 |
@@ -113,22 +110,22 @@
 
 ## records：flag
 
-所有 flag 都是严格的布尔值，行级，按发布值判定，不改任何值。
+所有 flag 都是严格的布尔值，行级，按发布值判定，不改任何值。各 flag 涉及哪些 deposit、在那里看到了什么，按 deposit 列在 [SOURCE_NOTES.md](SOURCE_NOTES.md)（英文）。
 
 | 列 | 含义 |
 |---|---|
 | `flag_no_age` | 没有龄期。 |
 | `flag_no_mix_kg` | 没有任何 kg/m³ 组分（只有强度的行、只给比值的来源）。 |
 | `flag_scm_unknown` | 用了掺合料但量或类型不知（Mendeley 7chtgrwkv3、n6g74dcgvm、545xsxk8h7）。 |
-| `flag_parse_dup` | 早期版本的解析重复。本版本 0 行（已移除）；为兼容保留。 |
-| `flag_error` | 早期库版本中已标为错误的行。 |
+| `flag_parse_dup` | 本数据集早期版本中的解析重复。本版本 0 行（已移除）；为兼容保留。 |
+| `flag_error` | 本数据集早期版本中已标为错误的行。 |
 | `flag_age_conflict` | 去重时因与簇内另一龄期冲突而被拒的行。 |
-| `flag_derived_aggregate` | 早期版本的中位数聚合行。本版本 0 行；为兼容保留。 |
-| `flag_augmented` | Zenodo 4620872：每个强度等级的第 51–100 行 = 第 1–50 行 × 0.95–1.05。 |
-| `flag_replicate_stats_inconsistent` | 重复试件的统计特征与实验室重复不符：ConcreteXAI（Zenodo 10553470，组内 CV 中位 1.6 %）；Mendeley gz6xh68z3x 中五个试件值 S1–S5 恰为等差数列的块。 |
+| `flag_derived_aggregate` | 本数据集早期版本的中位数聚合行。本版本 0 行；为兼容保留。 |
+| `flag_augmented` | 等于同一 deposit 中另一行乘以 0.95–1.05 之间某个系数的行。 |
+| `flag_replicate_stats_inconsistent` | 重复试件的统计特征与实验室重复不符：同一配比、同一龄期的重复值离散很小，或同一配比、同一龄期的各试件值恰为等差数列。 |
 | `flag_unsplit_compilation` | 没有行级论文的多论文汇编：Mendeley 85r7bh4zsz、98583gp5hp，Zenodo 15473351、21051633（Marani 谱系）和 Zenodo 19387776。 |
 | `flag_age_label_unverified` | 龄期 28 取自数据集标签而非来源。本版本 0 行；为兼容保留。 |
-| `flag_geo_water_is_extra` | Mendeley 7ns5bvy6ry 中 `water` 很可能只是额外加水、或记为 0 的地聚物行（建模注意事项；值未改）。 |
+| `flag_geo_water_is_extra` | `water` 很可能只是额外加水、或记为 0 的地聚物行（建模注意事项；值未改）。 |
 | `flag_naoh_molarity_implausible` | NaOH 摩尔浓度超过饱和（20 °C 下 > 19.1 M）：浓度或质量有一个记错。 |
 | `flag_water_reducer_not_in_sp` | Zenodo 8150177：有减水剂（> 0）但没有计入 `sp`。 |
 | `flag_scm_percent_only` | Mendeley n7fmt6kz2v：替代量只给 %，掺合料列不能当 0。 |
@@ -144,7 +141,7 @@
 
 合理性标记（`flag_volume_impossible`、`flag_agg_density_atypical`、`flag_aggregate_packing`、`flag_wb_atypical`）见上面单独一节。
 
-构建中的独立试验参考子集（`build/counts.py` 的计数用），是代表行上 `flag_replicate_stats_inconsistent`（只算 ConcreteXAI 的行）、`flag_augmented`、`flag_derived_aggregate`、`flag_parse_dup`、`flag_error`、`flag_age_conflict`、`flag_no_age`、`flag_no_mix_kg`、`flag_scm_unknown` 全为 False 的那部分。
+构建中的独立试验参考子集（`build/counts.py` 的计数用），是代表行上 `flag_replicate_stats_inconsistent`（只算其中一个 deposit 的 4,420 行，不算另一个的 930 行）、`flag_augmented`、`flag_derived_aggregate`、`flag_parse_dup`、`flag_error`、`flag_age_conflict`、`flag_no_age`、`flag_no_mix_kg`、`flag_scm_unknown` 全为 False 的那部分。
 
 ## members.csv
 
@@ -152,10 +149,10 @@
 
 ## sources.csv
 
-`source_node`、`dataset_origin`、`source_id`、`deposit_id`、`license_class`、`rows_raw`、`rows_representative`、`source_cluster`（众数）、`material_family`（众数）、`rows_with_paper_id`、`n_papers`、`flag_unsplit_compilation`、`legacy_source_id`、`origin_type`（早期库记录的 study / compilation）、`source_rank`（1 一手、2 文献提取、3 汇编、4 再分发、5 派生）、`rank_reason`、`upstream`（已知上游，如 Marani 2020、Torres 2023、Safhi、UCI）、`attribution_text`、`license_as_stated`。
+`source_node`、`dataset_origin`、`source_id`、`deposit_id`、`license_class`、`rows_raw`、`rows_representative`、`source_cluster`（众数）、`material_family`（众数）、`rows_with_paper_id`、`n_papers`、`flag_unsplit_compilation`、`origin_type`（本数据集早期版本记录的 study / compilation）、`source_rank`（1 一手、2 文献提取、3 汇编、4 再分发、5 派生）、`rank_reason`、`upstream`（已知上游，如 Marani 2020、Torres 2023、Safhi、UCI）、`attribution_text`、`license_as_stated`。
 
 ## deposits.csv
 
-`deposit_id`、`candidate_id`、`repository`、`url`、`doi_or_url`、`title`、`creators`、`pub_year`、`license_as_stated`、`license_class`、`release_tier`（`core_ccby`、`ext_ccbync`、`map_only`、`registered_only`）、`tier_reason`、`ingest_status`（`ingested`、`not_ingested`、`removed_from_scope`）、`ingest_reason`、`attribution_text`、`upstream_caveat`、`checked_date`、`local_copy`（原始文件的取得途径：早期库收集、2026-10-27 或 2026-10-29 下载、BCC csv，或文章表格没有数据文件）、`n_files`、`bytes`、`files_md5`（`文件名:md5;…`，zip 按下载原包计，图片不计）、`licence_snapshot`（记录许可的仓库元数据快照或许可登记条目；快照本身不分发）、`acquired_date`、`rows_raw`、`rows_representative`、`source_nodes`。
+`deposit_id`、`repository`、`url`、`doi_or_url`、`title`、`creators`、`pub_year`、`license_as_stated`、`license_class`、`release_tier`（`core_ccby`、`ext_ccbync`、`map_only`、`registered_only`）、`tier_reason`、`ingest_status`（`ingested`、`not_ingested`、`removed_from_scope`）、`ingest_reason`、`attribution_text`、`upstream_caveat`、`checked_date`、`local_copy`（原始文件的取得途径：早期版本的收集、2026-10-27 或 2026-10-29 下载、BCC csv、文章表格没有数据文件，或未取得）、`n_files`、`bytes`、`files_md5`（`文件名:md5;…`，zip 按下载原包计，图片不计）、`licence_snapshot`（记录许可的仓库元数据快照或许可登记条目；快照本身不分发）、`acquired_date`、`rows_raw`、`rows_representative`、`source_nodes`。
 
-`candidate_id` 是 deposit 在 2026-10-29 筛查清单中的编号（更早登记的 deposit 为空）。`ingest_status` 取值：`ingested` = 本版本有行；`not_ingested` = 筛查后只登记、没有行（原因见 `ingest_reason`）；`removed_from_scope` = 只以内部转录形式存在、从未取得原件，本版本没有行。`tier_reason` 说明许可分档的理由，`upstream_caveat` 说明该 deposit 的许可覆盖什么、不覆盖什么（针对 2026-10-29 之前登记的 72 个 deposit）。自由文本为英文；作者名和原始文件名按原样保留。
+`ingest_status` 取值：`ingested` = 本版本有行；`not_ingested` = 筛查后只登记、没有行（原因见 `ingest_reason`）；`removed_from_scope` = 只见于本数据集早期版本中的转录、从未取得原件，本版本没有行。`tier_reason` 说明许可分档的理由，`upstream_caveat` 说明该 deposit 的许可覆盖什么、不覆盖什么（针对 2026-10-29 之前登记的 72 个 deposit）。自由文本为英文；作者名和原始文件名按原样保留。

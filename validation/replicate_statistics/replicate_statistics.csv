@@ -1,0 +1,6 @@
+source,kind,rows,modal_decimals,rows_at_modal_precision,last_digit_counts,chi2_p,max_digit_share,groups_ge3,median_group_cv,heldout_r2,features
+ConcreteXAI (ZENODO_10553470),flagged,4420,4,3986,403;401;445;528;432;477;475;419;406,4.993666384143654e-05,0.132,48,0.0162,0.994,"age_d,sub"
+ULCC (MENDELEY_gz6xh68z3x_v2),flagged,1370,2,1194,153;161;105;142;78;130;148;125;152,8.033321325838041e-07,0.135,145,0.0358,0.986,"cement,slag,fly_ash,silica_fume,water,coarse_agg,fine_agg,age_d,sub"
+Field cubes (MENDELEY_9jds3s6bp6_v1),reference,6790,6,2634,193;192;683;185;183;191;649;178;180,1.1936380511302776e-259,0.259,10,0.2985,-0.002,sub
+RILEM 3DP interlaboratory (ZENODO_12200570),reference,2026,6,1528,145;174;170;179;191;158;160;162;189,0.2140056550090998,0.125,76,0.1836,0.808,"age_d,sub"
+Plant batches (ZENODO_23438204),reference,1142,1,864,110;105;97;88;95;99;81;92;97,0.6262380634774163,0.127,117,0.0592,0.916,"cement,other_scm,water,age_d,sub"

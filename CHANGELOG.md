@@ -3,6 +3,18 @@
 All notable changes to ConcreteBench are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and release numbers follow MAJOR.MINOR.PATCH.
 
+## [1.0.1] - 2026-12-09
+
+- Identifiers: `record_id` is an opaque serial number (`R000001` … `R087918`); `dataset_origin` takes the values
+  `deposit`, `BCC`, `BCC_benchmark` and `paper`, and `source_node` and the ids built from it follow
+  (`deposit::<deposit name>` for deposits); `raw_file` is written as `<deposit>/<path>`, and some free-text notes are
+  reworded. Rows, tests, clusters, flags and reported values are unchanged.
+- Removed: the columns `library_table_file`, `library_table_id`, `library_row` and `legacy_source_id` (records and
+  `sources.csv`), `candidate_id` (`deposits.csv`), and the file `legacy_columns.parquet`.
+- Documentation reorganised (a short README, `docs/` with a FAQ and notes by deposit); the loader has type annotations
+  and `py.typed`; the code is formatted and linted with ruff.
+- The validation scripts that regenerate tables from `data/` reproduce them byte for byte under pandas 2 and pandas 3.
+
 ## [1.0.0] - 2026-11-28
 
 First public release.
@@ -42,8 +54,8 @@ First public release.
 
 - README in English and Chinese; `docs/USAGE.md`, `docs/PROVENANCE.md`, `docs/LICENSING.md`; column reference in English
   and Chinese (`docs/SCHEMA.md`, `docs/SCHEMA_zh.md`); `DATASHEET.md`; `KNOWN_ISSUES.md`.
-- `validation/`: precision audit and recall of the de-duplication, copy ledger, coverage tables, forensic checks of
-  suspected generated data, the plausibility validation, and the comparison of `wb` with the ratio each source reports.
+- `validation/`: precision audit and recall of the de-duplication, copy ledger, coverage tables, checks of
+  replicate statistics, the plausibility validation, and the comparison of `wb` with the ratio each source reports.
 - `build/`: the code that produced `data/`, kept as a provenance record (its inputs are not distributed).
 - Tests of the release, the loader and the documentation; issue forms for data errors, new sources and licence or
   removal requests.
@@ -53,4 +65,5 @@ First public release.
 - The repository is released under CC BY-NC 4.0 (`LICENSES/CC-BY-NC-4.0.txt`); each row records the licence tier of its
   source deposit (`docs/LICENSING.md`).
 
+[1.0.1]: https://github.com/Elwyn921/ConcreteBench/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/Elwyn921/ConcreteBench/releases/tag/v1.0.0

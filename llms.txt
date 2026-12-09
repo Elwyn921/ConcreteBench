@@ -1,0 +1,39 @@
+# ConcreteBench
+
+> ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength, built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests, each record traced to its public source deposit and original file. Release 1.0.1, CC BY-NC 4.0, with the Python loader `concretebench` (`pip install git+https://github.com/Elwyn921/ConcreteBench`).
+
+Each record is one reported compressive strength: 13 mix components in kg/m³, age in days, strength in MPa, specimen and curing information, material family, provenance, lineage, quality flags and the licence tier of its source deposit. Material families: normal concrete, UHPC, geopolymer and alkali-activated concrete, recycled-aggregate concrete, mortar, fibre-reinforced concrete, high-performance concrete, foamed concrete; subfamilies include self-compacting and 3D-printed concrete. Copies of a test across deposits are linked, and grouping keys keep tests from one source on the same side of a train/test split.
+
+## Docs
+
+- [README](https://github.com/Elwyn921/ConcreteBench/blob/main/README.md): what the dataset is, quickstart, numbers at a glance, citation
+- [Usage](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/USAGE.md): installing, where the data come from, loader functions and defaults, splitting without leakage
+- [FAQ](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/FAQ.md): what ConcreteBench is, its size, uses, loading in Python, licence, offline use
+- [Column reference](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/SCHEMA.md): every column and flag of the data files, and the plausibility marks
+- [Known issues](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/KNOWN_ISSUES.md): what each quality flag marks, how many rows it concerns and how to filter on it
+- [Provenance](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/PROVENANCE.md): tracing a record to its source deposit and file, how copies of a test are linked
+- [Licensing](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/LICENSING.md): licence tiers, commercial use, attribution
+- [Datasheet](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/DATASHEET.md): motivation, composition, collection, uses, distribution, maintenance
+- [Validation](https://github.com/Elwyn921/ConcreteBench/blob/main/validation/README.md): evidence tables for the de-duplication and the quality marks
+- [Chinese README](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/README_zh.md): 中文说明, with the Chinese [column reference](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/SCHEMA_zh.md) and [FAQ](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/FAQ_zh.md)
+- [Changelog](https://github.com/Elwyn921/ConcreteBench/blob/main/CHANGELOG.md): changes by release
+- [Citation metadata](https://github.com/Elwyn921/ConcreteBench/blob/main/CITATION.cff): how to cite (DOI 10.5281/zenodo.24637120)
+
+## Data
+
+- [records_core.parquet](https://github.com/Elwyn921/ConcreteBench/blob/main/data/records_core.parquet): core tier, records whose source deposits are CC BY 4.0 or MIT (also as `records_core.csv`)
+- [records_ext.parquet](https://github.com/Elwyn921/ConcreteBench/blob/main/data/records_ext.parquet): extension tier, records whose source deposits are CC BY-NC (also as `records_ext.csv`)
+- [members.csv](https://github.com/Elwyn921/ConcreteBench/blob/main/data/members.csv): lineage of every record: observation cluster, representative, link type, source cluster, paper-level source
+- [sources.csv](https://github.com/Elwyn921/ConcreteBench/blob/main/data/sources.csv): one row per source node, with licence, counts and attribution
+- [deposits.csv](https://github.com/Elwyn921/ConcreteBench/blob/main/data/deposits.csv): one row per public deposit: URL, licence, acquisition date, MD5 of the original files, attribution
+- [papers.csv](https://github.com/Elwyn921/ConcreteBench/blob/main/data/papers.csv): row-level paper ids and how they were resolved
+- [dataset_copy_lookup.csv](https://github.com/Elwyn921/ConcreteBench/blob/main/data/dataset_copy_lookup.csv): per dataset, how many rows also appear in other datasets
+- [SHA256SUMS](https://github.com/Elwyn921/ConcreteBench/blob/main/SHA256SUMS): checksums of the data files
+
+## Code
+
+- [concretebench](https://github.com/Elwyn921/ConcreteBench/tree/main/concretebench): the Python loader (`load_tests`, `load_rows`, `load_table`, `cite`, `GROUP_KEYS`), pandas and pyarrow only
+- [quickstart.py](https://github.com/Elwyn921/ConcreteBench/blob/main/scripts/quickstart.py): the README example
+- [release_numbers.py](https://github.com/Elwyn921/ConcreteBench/blob/main/scripts/release_numbers.py): prints every number used in the documentation
+- [data/scripts](https://github.com/Elwyn921/ConcreteBench/tree/main/data/scripts): optional fill rules for unreported values
+- [tests](https://github.com/Elwyn921/ConcreteBench/tree/main/tests): tests of the release, the loader and the documentation

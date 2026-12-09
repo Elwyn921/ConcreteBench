@@ -1,25 +1,30 @@
-# build intermediates and non-public build inputs (never commit)
-work/
-build_inputs/
+# Build intermediates and the non-public build inputs (build/README.md); never committed
+/work/
+/build_inputs/
 
-# Python (packaging output of `pip install .` goes to build/lib and build/bdist.*)
+# Python bytecode and tool caches
 __pycache__/
-*.egg-info/
-build/lib/
-build/bdist.*/
-dist/
 *.py[cod]
 .pytest_cache/
+.ruff_cache/
 .ipynb_checkpoints/
+
+# Packaging output (`pip install .` builds in build/lib and build/bdist.*)
+*.egg-info/
+/build/lib/
+/build/bdist.*/
+/dist/
+
+# Virtual environments
 .venv/
 venv/
 
-# local environment and editor files
+# Local environment and editor files
 .env
 .env.*
 .DS_Store
 .idea/
 .vscode/
 
-# outputs of the example commands
+# Output of the example command in docs/USAGE.md
 cleaned.parquet

@@ -1,7 +1,7 @@
 {
   "title": "ConcreteBench: Public Concrete Compressive-Strength Records, De-duplicated and Traced to Their Sources",
   "upload_type": "dataset",
-  "description": "<p>87,918 concrete compressive-strength records from 81 public data deposits, with harmonised mix proportions, age and strength, provenance to the original file and row, linked copies (69,255 independent tests), the licence tier of each source deposit, and plausibility marks validated against the original files.</p><p>The compilation is released under CC BY-NC 4.0; the underlying records keep the licences of their source deposits (see LICENSE.md and data/deposits.csv). Source repository: https://github.com/Elwyn921/ConcreteBench</p>",
+  "description": "<p>ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength, built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests, covering normal, high-performance, ultra-high-performance (UHPC), self-compacting, recycled-aggregate, fibre-reinforced, geopolymer and alkali-activated concrete and mortar. Every record is traced to its public source deposit and original file and carries the licence tier of its source and quality flags, including plausibility marks validated against the original files.</p><p>The compilation is released under CC BY-NC 4.0; the underlying records keep the licences of their source deposits (see LICENSE.md and data/deposits.csv). Source repository: https://github.com/Elwyn921/ConcreteBench</p>",
   "creators": [
     {
       "name": "Zhang, Yuyue",
@@ -14,12 +14,19 @@
     "concrete",
     "compressive strength",
     "mix design",
-    "data compilation",
-    "de-duplication",
-    "data lineage",
-    "data provenance",
+    "dataset",
+    "benchmark",
+    "machine learning",
+    "materials informatics",
+    "cement",
     "UHPC",
-    "geopolymer"
+    "geopolymer",
+    "alkali-activated materials",
+    "recycled aggregate",
+    "self-compacting concrete",
+    "supplementary cementitious materials",
+    "data provenance",
+    "de-duplication"
   ],
   "related_identifiers": [
     {

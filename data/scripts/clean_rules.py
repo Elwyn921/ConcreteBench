@@ -3,7 +3,8 @@
     from clean_rules import clean
     D2, diag = clean(D)        # D = raw records (DataFrame, untouched); D2 = copy with rules applied + new columns
 
-Pure function: no file I/O, deterministic. Rules (rationale in the comments next to each source list below):
+Pure function: no file I/O, deterministic. Sources are named by their release source_node ("deposit::<source_id>").
+Rules (rationale in the comments next to each source list below):
   1  gp2 (Sudan mix-design reports): admixture text in notes 'additive=' -> sp kg/m3
   2  SCM NA -> 0 except the 3 class-C sources; 8150177 metakaolin other_scm -> calcined_clay
   3  coarse_agg NA -> 0 for mortar / UHPC / SIFCON rows; sp NA -> 0 by source-level rule (exceptions listed below)
@@ -19,18 +20,18 @@ MIX = ["cement", "slag", "fly_ash", "silica_fume", "limestone", "calcined_clay",
 SCM = ["slag", "fly_ash", "silica_fume", "limestone", "calcined_clay", "other_scm"]
 CORE = ["cement", "water", "fine_agg", "coarse_agg", "sp"]
 
-GP2 = "DL1027::MENDELEY_gp2nvxn6zg_v1"
+GP2 = "deposit::MENDELEY_gp2nvxn6zg_v1"
 # class C: SCM present but amount/type unknown -> keep NA, scm_known False, exclude tag scm_unknown
-SCM_C = {"V3::MENDELEY_7chtgrwkv3_v2", "V3::MENDELEY_n6g74dcgvm_v1", "V3::MENDELEY_545xsxk8h7_v1"}
-MK_TO_CC = "DL1027::ZENODO_8150177"          # other_scm is metakaolin (notes 'other_scm=metakaolin', 1482/1482 rows)
+SCM_C = {"deposit::MENDELEY_7chtgrwkv3_v2", "deposit::MENDELEY_n6g74dcgvm_v1", "deposit::MENDELEY_545xsxk8h7_v1"}
+MK_TO_CC = "deposit::ZENODO_8150177"         # other_scm is metakaolin (notes 'other_scm=metakaolin', 1482/1482 rows)
 # coarse NA -> 0: families without coarse aggregate + sources that explicitly have none (class D for coarse)
 COARSE0_FAMILIES = {"mortar", "UHPC"}
-COARSE0_SOURCES = {"V3::ZENODO_11211974"}    # SIFCON (slurry-infiltrated fibre concrete), family 'fiber'
+COARSE0_SOURCES = {"deposit::ZENODO_11211974"}    # SIFCON (slurry-infiltrated fibre concrete), family 'fiber'
 # sp: sources whose sp column is entirely NA but were judged "no SP used" (OPC / old mixes / geopolymer)
-SP0_ALLNA = {"V3::FIGSHARE_21431478", "V3::MENDELEY_hpnrd55h4c_v2", "V3::GITHUB_Moutamanro_ConcreteML_53c38ad28183",
-             "V3::MENDELEY_2myr3k8n4g_v1", "V3::MENDELEY_ksvb32cvw6_v1"}
+SP0_ALLNA = {"deposit::FIGSHARE_21431478", "deposit::MENDELEY_hpnrd55h4c_v2", "deposit::GITHUB_Moutamanro_ConcreteML_53c38ad28183",
+             "deposit::MENDELEY_2myr3k8n4g_v1", "deposit::MENDELEY_ksvb32cvw6_v1"}
 # sp NA kept NA although the source reports SP elsewhere: SCC with SP given as % without basis (Unal), and UHPC rows
-SP_KEEP_NA = {"DL1027::ZENODO_23397622_ext", "DL1027::ZENODO_23397622_core", "V3::MENDELEY_545xsxk8h7_v1"}
+SP_KEEP_NA = {"deposit::ZENODO_23397622_ext", "deposit::ZENODO_23397622_core", "deposit::MENDELEY_545xsxk8h7_v1"}
 SP_KEEP_NA_FAMILIES = {"UHPC"}
 
 # ---------------------------------------------------------------- rule 1: gp2 admixture text

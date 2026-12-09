@@ -1,7 +1,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: Documentation and known issues
-    url: https://github.com/Elwyn921/ConcreteBench/blob/main/KNOWN_ISSUES.md
+    url: https://github.com/Elwyn921/ConcreteBench/blob/main/docs/KNOWN_ISSUES.md
     about: Check whether the problem is already documented, with the column that filters it.
   - name: Loader usage
     url: https://github.com/Elwyn921/ConcreteBench/blob/main/docs/USAGE.md

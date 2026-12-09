@@ -5,14 +5,46 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "concretebench"
 dynamic = ["version"]
-description = "Public concrete compressive-strength records, de-duplicated and traced to their sources: data loader"
+description = "Loader for ConcreteBench, the largest open dataset of concrete mix proportions and compressive strength: 87,918 source-traced records, 69,255 de-duplicated tests"
 readme = "README.md"
 license = "CC-BY-NC-4.0"
 license-files = ["LICENSE.md", "LICENSES/*"]
 authors = [{ name = "Yuyue Zhang", email = "zhan6013@purdue.edu" }]
 requires-python = ">=3.11"
 dependencies = ["pandas>=1.5", "pyarrow>=10"]
-keywords = ["concrete", "compressive strength", "mix design", "dataset", "data provenance", "de-duplication"]
+keywords = [
+    "concrete",
+    "compressive strength",
+    "mix design",
+    "dataset",
+    "benchmark",
+    "machine learning",
+    "materials informatics",
+    "cement",
+    "UHPC",
+    "geopolymer",
+    "alkali-activated materials",
+    "recycled aggregate",
+    "self-compacting concrete",
+    "supplementary cementitious materials",
+    "data provenance",
+    "de-duplication",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff==0.17.6"]
 
 [project.urls]
 Homepage = "https://github.com/Elwyn921/ConcreteBench"
@@ -27,5 +59,47 @@ packages = ["concretebench", "concretebench._rules"]
 # the fill rules of the release (data/scripts) are installed as concretebench._rules: one copy of the code, no download
 "concretebench._rules" = "data/scripts"
 
+[tool.setuptools.package-data]
+concretebench = ["py.typed"]
+
 [tool.setuptools.dynamic]
 version = { attr = "concretebench._release.VERSION" }
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = ["--strict-markers"]
+markers = ["slow: full rebuilds (about 1-2 min)"]
+
+[tool.ruff]
+# 120 columns: the width the code and its docstrings were written to; long pandas expressions stay on one line.
+line-length = 120
+force-exclude = true  # the exclusions hold even when an editor or hook passes the file by name
+extend-exclude = [
+    # Byte-identical copies of the release's fill rules (data/scripts is covered by SHA256SUMS): never reformatted.
+    "data/scripts",
+    "build/clean_rules.py",
+    "build/water_from_wb.py",
+    # Code blocks in the Markdown documentation are left as written (the README quotes scripts/quickstart.py).
+    "*.md",
+]
+
+[tool.ruff.format]
+# Quoted character for character in README.md, aligned comments included (tests/test_docs.py).
+exclude = ["scripts/quickstart.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "SIM"]
+# build/ and the validation scripts that read build intermediates are the provenance record of data/. Their inputs are
+# not distributed, so they cannot be run from this repository. They are formatted but not linted; the renamings made in
+# them since they were run were checked by a rebuild that reproduces data/.
+exclude = [
+    "build/*.py",
+    "validation/copy_ledger/ledger.py",
+    "validation/new_sources/kcheck.py",
+    "validation/precision_audit/audit.py",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["concretebench"]

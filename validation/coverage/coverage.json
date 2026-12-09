@@ -13,8 +13,8 @@
  },
  "plant_or_field": {
   "sources": {
-   "V3::MENDELEY_9jds3s6bp6_v1": "field (Sudan site cubes)",
-   "DL1029::ZENODO_23438204": "ready-mix plant trial batches (Sardone)"
+   "deposit::MENDELEY_9jds3s6bp6_v1": "field (Sudan site cubes)",
+   "deposit::ZENODO_23438204": "ready-mix plant trial batches (Sardone)"
   },
   "rows": 7932,
   "share_rows": 0.0902,
@@ -23,7 +23,7 @@
  },
  "lab_reports_of_commercial_mixes": {
   "sources": {
-   "DL1027::MENDELEY_gp2nvxn6zg_v1": "commercial mix-design lab reports (Sudan UofK)"
+   "deposit::MENDELEY_gp2nvxn6zg_v1": "commercial mix-design lab reports (Sudan UofK)"
   },
   "rows": 3364,
   "share_rows": 0.0383,

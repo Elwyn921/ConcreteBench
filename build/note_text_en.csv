@@ -538,3 +538,11 @@ lineage_note,858bd656ee33a2d1520a16a762279cc567535871,"same (cement,water,age,fc
 lineage_note,4f4620e7701e014b8b47c496f155696a7ab4b2e5,no exact match in deposit version 2 (new or revised in version 3)
 lineage_note,5d63d0bbf77cc3d55c0b7a39bda42b63ed69d627,"same (cement,water,age,fc) as rows of MENDELEY_dps7v5dpw5_v1"
 specimen_note,b9f1ba51ed9b9cccafee0117ab38c5e8c0eaf1cd,"shape inferred from aspect ratio and specimen volume as for the BCC rows (AR = 1 cube, AR >= 1.5 cylinder)"
+lineage_note,7aa28d7f75dc263706053660d4cc5d4da3ff0379,"README calls the file Final_Artificial_Data.csv; 80-260 samples per mix x age with CV mostly <3%, 4-decimal values; not a UCI copy"
+lineage_note,9ba21911edcaee3e0f494a35a0b90cc917dc2af4,"order 51-100 within each grade = rows 1-50 of same grade x factors ~0.95-1.05 (R, UPV, fc), e.g. #51 R 53.184=55.4x0.96, fc 51.015=53.7x0.95"
+notes,976f0e5ec9a1ffef9acb6b5aa9a29e120566bc38,AAC compilation; cube vs cylinder by column; wide col 3-d Cubic compressive strength (MPa); fc out of the usual range (flag_error)
+notes,387450bf11536af5f5ee80f87526455666b8bc2b,"UHPC global DB; 'Amount' columns positional (sand, water, SP) per header order; wide col 28-Day; fc out of the usual range (flag_error)"
+notes,22b7553db71d0600769a4bcf9dc50411dd245387,calcium sulfoaluminate cement; fc out of the usual range (flag_error)
+notes,0827462b086dfd4c7446fa0257faacd0c8407d66,geopolymer compilation (wide ages; cylindrical_fc_80d kept as 80 d as labelled); wide col cubic_fc_3d; fc out of the usual range (flag_error)
+notes,1f429da0ba054af10506aa40c13c79d564a95cbd,manufactured-sand concrete; stone-powder content in raw (within sand); mineral powder -> slag; fc out of the usual range (flag_error)
+notes,05ddab487bb530601ccabce3d659e335b6dd66f8,fc 8.7 MPa at w/b 0.19 (flag_error); the same mixes appear in j.cemconcomp.2014.02.002

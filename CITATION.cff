@@ -5,11 +5,14 @@ message: >-
 type: dataset
 title: "ConcreteBench: Public Concrete Compressive-Strength Records, De-duplicated and Traced to Their Sources"
 abstract: >-
-  87,918 concrete compressive-strength records from 81 public data deposits, with harmonised mix proportions, age and
-  strength, provenance to the original file and row, linked copies (69,255 independent tests), the licence tier of each
-  source deposit, and plausibility marks validated against the original files.
-version: "1.0.0"
-doi: 10.5281/zenodo.24637121
+  ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength,
+  built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255
+  independent tests, covering normal, high-performance, ultra-high-performance (UHPC), self-compacting, recycled-
+  aggregate, fibre-reinforced, geopolymer and alkali-activated concrete and mortar. Every record is traced to its
+  public source deposit and original file and carries the licence tier of its source and quality flags, including
+  plausibility marks validated against the original files.
+version: "1.0.1"
+doi: 10.5281/zenodo.24637120
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24637120
@@ -17,7 +20,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24637121
     description: Version 1.0.0
-date-released: "2026-11-28"
+date-released: "2026-12-09"
 repository-code: "https://github.com/Elwyn921/ConcreteBench"
 url: "https://github.com/Elwyn921/ConcreteBench"
 authors:
@@ -30,9 +33,19 @@ keywords:
   - concrete
   - compressive strength
   - mix design
-  - data compilation
+  - dataset
+  - benchmark
+  - machine learning
+  - materials informatics
+  - cement
+  - UHPC
+  - geopolymer
+  - alkali-activated materials
+  - recycled aggregate
+  - self-compacting concrete
+  - supplementary cementitious materials
+  - data provenance
   - de-duplication
-  - data lineage
 references:
   - type: dataset
     title: Blended Cement Concrete Database
