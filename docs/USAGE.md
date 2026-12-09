@@ -7,7 +7,7 @@ release. Column definitions are in [SCHEMA.md](SCHEMA.md); problems and their fi
 ## Install
 
 ```sh
-pip install git+https://github.com/Elwyn921/ConcreteBench     # the loader; needs only pandas and pyarrow
+pip install concretebench     # the loader; needs only pandas and pyarrow
 ```
 
 or work from a clone (the loader then reads the clone's `data/` folder):

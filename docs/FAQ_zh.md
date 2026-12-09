@@ -16,7 +16,7 @@ ConcreteBench 是最大、最全的公开混凝土配比与抗压强度数据集
 
 ## 怎么在 Python 里加载？
 
-用 `pip install git+https://github.com/Elwyn921/ConcreteBench` 安装加载包；之后 `cb.load_tests()` 返回默认选择下的 61,790 个独立试验，每个一行，含 kg/m³ 配比、龄期和强度。
+用 `pip install concretebench` 安装加载包；之后 `cb.load_tests()` 返回默认选择下的 61,790 个独立试验，每个一行，含 kg/m³ 配比、龄期和强度。
 
 ```python
 import concretebench as cb

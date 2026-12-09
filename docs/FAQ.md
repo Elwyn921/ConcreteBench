@@ -23,7 +23,7 @@ from one source, together. Use is non-commercial (CC BY-NC 4.0); see [DATASHEET.
 
 ## How do I load it in Python?
 
-Install the loader with `pip install git+https://github.com/Elwyn921/ConcreteBench`; `cb.load_tests()` then returns the
+Install the loader with `pip install concretebench`; `cb.load_tests()` then returns the
 61,790 independent tests of the default selection, one row each, with mix proportions in kg/m³, age and strength.
 
 ```python

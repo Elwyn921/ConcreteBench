@@ -107,7 +107,7 @@ The YAML block above is the metadata a Hugging Face dataset card expects. Number
   licences of their source deposits, recorded per row in `license_class`; users credit the original deposits
   (`attribution_text` in `data/deposits.csv`). One deposit's MIT notice is in `LICENSES/`.
 - **Format.** Parquet and CSV; a small Python loader (`concretebench`, pandas and pyarrow only), installed with
-  `pip install git+https://github.com/Elwyn921/ConcreteBench`, which downloads and caches the data files of its release
+  `pip install concretebench`, which downloads and caches the data files of its release
   on first use ([USAGE.md](USAGE.md)).
 
 ## Maintenance

@@ -9,7 +9,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24637120.svg)](https://doi.org/10.5281/zenodo.24637120)
 [![Licence: CC BY-NC 4.0](https://img.shields.io/badge/licence-CC%20BY--NC%204.0-lightgrey)](../LICENSE.md)
-[![Version 1.0.1](https://img.shields.io/badge/version-1.0.1-blue)](../CHANGELOG.md)
+[![PyPI](https://img.shields.io/pypi/v/concretebench)](https://pypi.org/project/concretebench/)
+[![Hugging Face dataset](https://img.shields.io/badge/Hugging%20Face-dataset-ffcc4d)](https://huggingface.co/datasets/EWAN921/ConcreteBench)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](../pyproject.toml)
 [![Independent tests: 69,255](https://img.shields.io/badge/independent%20tests-69%2C255-informational)](#数据集一览)
 
@@ -26,7 +27,7 @@ ConcreteBench 是最大、最全的公开混凝土配比与抗压强度数据集
 ## 快速上手：用 Python 加载数据
 
 ```sh
-pip install git+https://github.com/Elwyn921/ConcreteBench
+pip install concretebench
 ```
 
 ```python

@@ -1,6 +1,6 @@
 # ConcreteBench
 
-> ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength, built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests, each record traced to its public source deposit and original file. Release 1.0.1, CC BY-NC 4.0, with the Python loader `concretebench` (`pip install git+https://github.com/Elwyn921/ConcreteBench`).
+> ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength, built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests, each record traced to its public source deposit and original file. Release 1.0.1, CC BY-NC 4.0, with the Python loader `concretebench` (`pip install concretebench`).
 
 Each record is one reported compressive strength: 13 mix components in kg/m³, age in days, strength in MPa, specimen and curing information, material family, provenance, lineage, quality flags and the licence tier of its source deposit. Material families: normal concrete, UHPC, geopolymer and alkali-activated concrete, recycled-aggregate concrete, mortar, fibre-reinforced concrete, high-performance concrete, foamed concrete; subfamilies include self-compacting and 3D-printed concrete. Copies of a test across deposits are linked, and grouping keys keep tests from one source on the same side of a train/test split.
 
@@ -29,10 +29,12 @@ Each record is one reported compressive strength: 13 mix components in kg/m³, a
 - [papers.csv](https://github.com/Elwyn921/ConcreteBench/blob/main/data/papers.csv): row-level paper ids and how they were resolved
 - [dataset_copy_lookup.csv](https://github.com/Elwyn921/ConcreteBench/blob/main/data/dataset_copy_lookup.csv): per dataset, how many rows also appear in other datasets
 - [SHA256SUMS](https://github.com/Elwyn921/ConcreteBench/blob/main/SHA256SUMS): checksums of the data files
+- [Hugging Face dataset](https://huggingface.co/datasets/EWAN921/ConcreteBench): the same record tables with a dataset viewer; `load_dataset("EWAN921/ConcreteBench")`
 
 ## Code
 
 - [concretebench](https://github.com/Elwyn921/ConcreteBench/tree/main/concretebench): the Python loader (`load_tests`, `load_rows`, `load_table`, `cite`, `GROUP_KEYS`), pandas and pyarrow only
+- [concretebench on PyPI](https://pypi.org/project/concretebench/): `pip install concretebench`
 - [quickstart.py](https://github.com/Elwyn921/ConcreteBench/blob/main/scripts/quickstart.py): the README example
 - [release_numbers.py](https://github.com/Elwyn921/ConcreteBench/blob/main/scripts/release_numbers.py): prints every number used in the documentation
 - [data/scripts](https://github.com/Elwyn921/ConcreteBench/tree/main/data/scripts): optional fill rules for unreported values
