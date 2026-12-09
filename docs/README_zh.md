@@ -101,7 +101,7 @@ print(f"{len(tests):,} tests, {groups.nunique():,} source groups, {len(cb.cite(t
 ```
 
 同时请署名所用行背后的原 deposit：`cb.cite(tests)` 返回它们的署名文本和许可。元数据见 [CITATION.cff](../CITATION.cff)。
-上面的 DOI 和顶部徽章始终指向最新版本；1.0.0 版的 DOI 是 [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121)。
+上面的 DOI 和顶部徽章始终指向最新版本；1.0.1 版的 DOI 是 [10.5281/zenodo.25025613](https://doi.org/10.5281/zenodo.25025613)，1.0.0 版的是 [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121)。
 
 ## 许可
 

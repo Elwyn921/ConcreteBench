@@ -110,7 +110,7 @@ recycled aggregate 6,015 · mortar 3,479 · fibre-reinforced 1,943 · HPC 1,020 
 ```
 
 Please also credit the deposits behind the rows you use: `cb.cite(tests)` returns their attribution texts and licences.
-Metadata: [CITATION.cff](CITATION.cff). The DOI above and the badge resolve to the latest release; release 1.0.0 is [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121).
+Metadata: [CITATION.cff](CITATION.cff). The DOI above and the badge resolve to the latest release; release 1.0.1 is [10.5281/zenodo.25025613](https://doi.org/10.5281/zenodo.25025613), release 1.0.0 is [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121).
 
 ## Licence
 
