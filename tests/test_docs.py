@@ -1,10 +1,13 @@
 """Documentation checks (release files only): every relative link, image and anchor in the Markdown files resolves,
-every image has alt text, and the README quickstart is the script it quotes, with the output it prints."""
+every image has alt text, the README quickstart is the script it quotes, with the output it prints, and the PyPI
+description is the README with absolute links."""
 
+import importlib.util
 import os
 import re
 import subprocess
 import sys
+import tomllib
 from pathlib import Path
 
 import pytest
@@ -129,3 +132,40 @@ def test_readme_quickstart_is_the_script(readme):
     ).stdout.strip()
     printed = blocks[[i for i, (_, b) in enumerate(blocks) if b is code][0] + 1][1].strip()
     assert printed == out, (printed, out)
+
+
+# ---------------------------------------------------------------- the PyPI description (docs/README_pypi.md)
+def make_pypi_readme():
+    path = os.path.join(ROOT, "scripts", "make_pypi_readme.py")
+    spec = importlib.util.spec_from_file_location("make_pypi_readme", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_pypi_readme_is_generated_from_readme():
+    """pyproject.toml's readme is docs/README_pypi.md, written from README.md: rerun scripts/make_pypi_readme.py after
+    editing README.md."""
+    module = make_pypi_readme()
+    with open(os.path.join(ROOT, "pyproject.toml"), "rb") as f:
+        assert tomllib.load(f)["project"]["readme"] == os.path.relpath(module.OUT, ROOT).replace(os.sep, "/")
+    expected = module.render(read(module.README), *module.release())
+    assert read(module.OUT) == expected, "docs/README_pypi.md is out of date: run python3 scripts/make_pypi_readme.py"
+
+
+def test_pypi_readme_links_are_absolute():
+    """PyPI resolves no relative link or image and drops <picture>: every target is absolute, and every target in this
+    repository at the release tag is a file (and anchor) that exists here."""
+    module = make_pypi_readme()
+    repository, version = module.release()
+    text = read(module.OUT)
+    assert "<picture" not in text and "<source" not in text and "srcset" not in text
+    here = rf"https://(?:github\.com/{repository}/(?:blob|tree)|raw\.githubusercontent\.com/{repository})/v{version}/"
+    links = targets(text)
+    assert links and all(re.match(r"^(https?:|mailto:)", link) for link in links), links
+    for link in links:
+        m = re.match(here + r"([^#]+)(?:#(.+))?$", link)
+        if m:
+            path = os.path.join(ROOT, m[1])
+            assert os.path.exists(path), link
+            assert not m[2] or m[2] in anchors(path), link

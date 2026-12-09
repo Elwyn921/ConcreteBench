@@ -1,0 +1,69 @@
+# Publishes concretebench to PyPI by trusted publishing (OpenID Connect; no API token is stored anywhere).
+# Run it by hand from the Actions tab (publish > Run workflow) with the release tag, e.g. v1.0.2.
+#
+# The trusted publisher registered on pypi.org: project concretebench, owner Elwyn921, repository ConcreteBench,
+# workflow publish.yml, environment pypi.
+#
+# Release 1.0.1: the tag v1.0.1 predates the packaging files (MANIFEST.in, docs/README_pypi.md), so it is published
+# from main; the version is still 1.0.1 (concretebench/_release.py).
+name: publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Release tag to build and publish, e.g. v1.0.2 (a branch or commit only when the packaging files changed after the tag)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Build the sdist and the wheel (the wheel is built from the sdist)
+        run: |
+          python -m pip install build twine "readme-renderer[md]"
+          python -m build
+      - name: Check the distributions
+        env:
+          REF: ${{ inputs.ref }}
+        run: |
+          python -m twine check --strict dist/*
+          version=$(python -c "import importlib.util as u; s = u.spec_from_file_location('r', 'concretebench/_release.py'); m = u.module_from_spec(s); s.loader.exec_module(m); print(m.VERSION)")
+          ls -l dist
+          test -f "dist/concretebench-${version}.tar.gz" && test -f "dist/concretebench-${version}-py3-none-any.whl"
+          case "$REF" in
+            v[0-9]*) test "$REF" = "v${version}" || { echo "tag $REF does not match the package version $version"; exit 1; } ;;
+          esac
+          # the wheel holds the loader and the fill rules; the data files are downloaded from the tag on first use
+          python -c "import glob, zipfile; n = zipfile.ZipFile(glob.glob('dist/*.whl')[0]).namelist(); bad = [f for f in n if f.endswith(('.parquet', '.csv'))]; assert not bad, bad"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/concretebench/
+    permissions:
+      id-token: write  # trusted publishing
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1

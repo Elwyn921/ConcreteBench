@@ -1,0 +1,6 @@
+# The source distribution holds what builds the wheel: the loader (concretebench/), the fill rules of the release
+# (data/scripts/, installed as concretebench._rules), pyproject.toml, the READMEs, the licence texts and the citation
+# metadata. It holds no data file: the loader downloads the data from the release tag and checks each file against the
+# SHA-256 in concretebench/_release.py. The tests read data/, so they are left out too.
+include docs/README_pypi.md CITATION.cff CHANGELOG.md
+prune tests

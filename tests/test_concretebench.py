@@ -244,7 +244,8 @@ def test_wheel_ships_rules_not_data(tmp_path):
         pytest.skip("building the wheel needs setuptools >= 77")
     src = tmp_path / "src"
     src.mkdir()
-    for f in ["pyproject.toml", "README.md", "LICENSE.md"]:
+    (src / "docs").mkdir()
+    for f in ["pyproject.toml", "LICENSE.md", "docs/README_pypi.md"]:  # the README PyPI shows is pyproject's readme
         shutil.copy(os.path.join(ROOT, f), src / f)
     no_cache = shutil.ignore_patterns("__pycache__")
     shutil.copytree(os.path.join(ROOT, "LICENSES"), src / "LICENSES")

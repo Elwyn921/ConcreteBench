@@ -6,7 +6,9 @@ build-backend = "setuptools.build_meta"
 name = "concretebench"
 dynamic = ["version"]
 description = "Loader for ConcreteBench, the largest open dataset of concrete mix proportions and compressive strength: 87,918 source-traced records, 69,255 de-duplicated tests"
-readme = "README.md"
+# PyPI does not resolve relative links or <picture>: its description is README.md with absolute links, written by
+# scripts/make_pypi_readme.py (kept up to date by tests/test_docs.py).
+readme = "docs/README_pypi.md"
 license = "CC-BY-NC-4.0"
 license-files = ["LICENSE.md", "LICENSES/*"]
 authors = [{ name = "Yuyue Zhang", email = "zhan6013@purdue.edu" }]
@@ -49,8 +51,10 @@ dev = ["pytest>=7", "ruff==0.17.6"]
 [project.urls]
 Homepage = "https://github.com/Elwyn921/ConcreteBench"
 Documentation = "https://github.com/Elwyn921/ConcreteBench/tree/main/docs"
+Repository = "https://github.com/Elwyn921/ConcreteBench"
 Issues = "https://github.com/Elwyn921/ConcreteBench/issues"
 Changelog = "https://github.com/Elwyn921/ConcreteBench/blob/main/CHANGELOG.md"
+DOI = "https://doi.org/10.5281/zenodo.24637120"
 
 [tool.setuptools]
 packages = ["concretebench", "concretebench._rules"]
