@@ -10,6 +10,7 @@
 [![Licence: CC BY-NC 4.0](https://img.shields.io/badge/licence-CC%20BY--NC%204.0-lightgrey)](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/LICENSE.md)
 [![PyPI](https://img.shields.io/pypi/v/concretebench)](https://pypi.org/project/concretebench/)
 [![Hugging Face dataset](https://img.shields.io/badge/Hugging%20Face-dataset-ffcc4d)](https://huggingface.co/datasets/EWAN921/ConcreteBench)
+[![Kaggle dataset](https://img.shields.io/badge/Kaggle-dataset-20beff)](https://www.kaggle.com/datasets/yuyuezhang1/concretebench)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/pyproject.toml)
 [![Independent tests: 69,255](https://img.shields.io/badge/independent%20tests-69%2C255-informational)](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/README.md#dataset-at-a-glance)
 

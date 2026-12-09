@@ -30,6 +30,7 @@ Each record is one reported compressive strength: 13 mix components in kg/m³, a
 - [dataset_copy_lookup.csv](https://github.com/Elwyn921/ConcreteBench/blob/main/data/dataset_copy_lookup.csv): per dataset, how many rows also appear in other datasets
 - [SHA256SUMS](https://github.com/Elwyn921/ConcreteBench/blob/main/SHA256SUMS): checksums of the data files
 - [Hugging Face dataset](https://huggingface.co/datasets/EWAN921/ConcreteBench): the same record tables with a dataset viewer; `load_dataset("EWAN921/ConcreteBench")`
+- [Kaggle dataset](https://www.kaggle.com/datasets/yuyuezhang1/concretebench): the same tables, with CSV copies of the records, for Kaggle notebooks
 
 ## Code
 
