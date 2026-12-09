@@ -204,7 +204,7 @@ Marani 2020, Torres 2023, Safhi, UCI), `attribution_text`, `license_as_stated`.
 `upstream_caveat`, `checked_date`, `local_copy` (where the original files were obtained: the collection of an earlier
 version, a download on 2026-10-27 or 2026-10-29, the BCC csv, no data file for an article table, or not obtained), `n_files`, `bytes`,
 `files_md5` (`file:md5;…`, zip archives as downloaded, images excluded), `licence_snapshot` (which repository-metadata
-snapshot or licence-registry entry documents the licence; the snapshots are not distributed), `acquired_date`,
+snapshot or licence check documents the licence; the snapshots are not distributed), `acquired_date`,
 `rows_raw`, `rows_representative`, `source_nodes`.
 `ingest_status` codes: `ingested` = rows in this release, `not_ingested` = screened and registered without rows (reason in
 `ingest_reason`), `removed_from_scope` = known only from a transcription in an earlier version of this collection, original never
