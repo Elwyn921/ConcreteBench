@@ -48,6 +48,7 @@ EMAIL = "zhan6013@purdue.edu"
 VERSION = cb._release.VERSION
 DATE = "2026-12-21"  # of the release
 GOOGLE_META = "CYCAGzStm0yna2jbgOBWIA3FAzJ3wno1UC9sC_t7RjQ"  # Search Console, the owner's account
+BING_META = "B8A96F8470E7852E433B8D72DD1FF759"  # Bing Webmaster Tools, the owner's account
 
 REPOSITORIES = [  # name in deposits.csv, name shown, CSS class
     ("Mendeley Data", "Mendeley Data", "c-mendeley"),
@@ -414,6 +415,7 @@ class Site:
             VERSION=VERSION,
             DATE=DATE,
             GOOGLE_META=GOOGLE_META,
+            BING_META=BING_META,
             cube=cube,
             pct=pct,
         )
