@@ -6,7 +6,7 @@
     <h1>{{ t.h1 }}</h1>
     <p class="lead">{{ t.lead }}</p>
     {{ m.code('<pre><code>pip install concretebench</code></pre>'|safe, 'pip install concretebench', ui) }}
-    <p class="actions"><a class="button" href="#get">{{ ui.get_data }}</a> <a href="{{ HF }}">Hugging Face</a> <a href="{{ KAGGLE }}">Kaggle</a> <a href="{{ REPO }}">GitHub</a></p>
+    <p class="actions"><a class="button" href="{{ root }}{{ 'zh/' if lang == 'zh' else '' }}search/">{{ ui.search_tests }}</a> <a class="button plain" href="#get">{{ ui.get_data }}</a> {% if lang == 'zh' %}<a href="{{ MODELSCOPE }}">魔搭</a> {% endif %}<a href="{{ HF }}">Hugging Face</a> <a href="{{ KAGGLE }}">Kaggle</a> <a href="{{ REPO }}">GitHub</a></p>
   </div>
   <dl class="tag">
     <div class="tag-head"><dt>{{ t.label_title }}</dt><dd><time datetime="{{ DATE }}">{{ DATE }}</time></dd></div>

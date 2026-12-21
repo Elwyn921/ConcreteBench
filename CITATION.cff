@@ -5,7 +5,7 @@ message: >-
 type: dataset
 title: "ConcreteBench: Public Concrete Compressive-Strength Records, De-duplicated and Traced to Their Sources"
 abstract: >-
-  ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength,
+  ConcreteBench is the largest open concrete dataset, and the largest and most complete one for compressive strength,
   built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255
   independent tests, covering normal, high-performance, ultra-high-performance (UHPC), self-compacting, recycled-
   aggregate, fibre-reinforced, geopolymer and alkali-activated concrete and mortar. Every record is traced to its

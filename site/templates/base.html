@@ -28,7 +28,7 @@
 <meta property="og:image" content="{{ SITE }}og.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="ConcreteBench: the largest open dataset of concrete mix designs and compressive strengths">
+<meta property="og:image:alt" content="ConcreteBench: the largest open concrete dataset, mix designs and compressive strengths">
 <meta name="twitter:card" content="summary_large_image">
 {% if page.jsonld %}
 <script type="application/ld+json">{{ page.jsonld }}</script>
@@ -44,10 +44,11 @@
     </a>
     <nav aria-label="{{ 'Main' if lang == 'en' else '主导航' }}">
       <a href="{{ root }}{{ 'zh/' if lang == 'zh' else '' }}#materials">{{ ui.materials }}</a>
+      <a href="{{ root }}{{ 'zh/' if lang == 'zh' else '' }}search/">{{ ui.search }}</a>
       <a href="{{ root }}sources/">{{ ui.sources }}</a>
       <a href="{{ root }}usage/">{{ ui.usage }}</a>
       <a href="{{ root }}{{ 'zh/' if lang == 'zh' else '' }}faq/">{{ ui.faq }}</a>
-      <a href="{{ REPO }}">GitHub</a>
+      <a class="repo" href="{{ REPO }}">GitHub</a>
       <a href="{{ root }}{{ page.other }}" hreflang="{{ 'en' if lang == 'zh' else 'zh' }}" lang="{{ 'en' if lang == 'zh' else 'zh-CN' }}">{{ ui.other_lang }}</a>
     </nav>
   </div>
@@ -57,11 +58,13 @@
 </main>
 <footer>
   <div class="wrap">
+    <p><a href="{{ root }}{{ 'zh/' if lang == 'zh' else '' }}">ConcreteBench</a>{{ '：' if lang == 'zh' else ', ' }}{{ ui.tagline }}</p>
     <p>{{ ui.contact }} · <a href="mailto:{{ EMAIL }}">{{ EMAIL }}</a></p>
     <p>{{ ui.licence }}</p>
-    <p class="links"><a href="{{ REPO }}">GitHub</a> <a href="{{ HF }}">Hugging Face</a> <a href="{{ KAGGLE }}">Kaggle</a> <a href="{{ PYPI }}">PyPI</a> <a href="https://doi.org/{{ DOI }}">Zenodo</a> <a href="{{ REPO }}/issues/new/choose">{{ ui.report }}</a></p>
+    <p class="links"><a href="{{ REPO }}">GitHub</a> <a href="{{ HF }}">Hugging Face</a> <a href="{{ KAGGLE }}">Kaggle</a> <a href="{{ MODELSCOPE }}">ModelScope</a> <a href="{{ PYPI }}">PyPI</a> <a href="https://doi.org/{{ DOI }}">Zenodo</a> <a href="{{ REPO }}/issues/new/choose">{{ ui.report }}</a></p>
   </div>
 </footer>
 <script src="{{ root }}site.js" defer></script>
+{% block scripts %}{% endblock %}
 </body>
 </html>

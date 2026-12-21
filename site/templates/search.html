@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% block main %}
+<section class="wrap page-head">
+  <p class="crumb"><a href="{{ root }}{{ 'zh/' if lang == 'zh' else '' }}">ConcreteBench</a></p>
+  <h1>{{ s.h1 }}</h1>
+  <p class="lead">{{ s.lead }}</p>
+</section>
+
+<section class="wrap search">
+  <noscript><p class="note">{{ s.noscript }} <a href="{{ HF }}">Hugging Face</a></p></noscript>
+  <form id="finder" class="finder" data-src="{{ root }}search/tests.json" autocomplete="off">
+    <p class="field wide"><label for="material">{{ s.material }}</label>
+      <select id="material" name="material">
+        <option value="">{{ s.any }} ({{ n.default }})</option>
+        {% for o in options %}<option value="{{ o.key }}">{{ o.name }} ({{ o.count }})</option>{% endfor %}
+      </select></p>
+    <fieldset class="field"><legend>{{ s.age }}</legend>
+      <span class="range"><input type="number" name="age_from" min="0" step="any" inputmode="decimal" aria-label="{{ s.age }}, {{ s['from'] }}" placeholder="{{ s['from'] }}"><i>–</i><input type="number" name="age_to" min="0" step="any" inputmode="decimal" aria-label="{{ s.age }}, {{ s.to }}" placeholder="{{ s.to }}"></span>
+      <span class="picks">{% for d in (1, 3, 7, 28, 56, 90) %}<button type="button" data-age="{{ d }}" aria-pressed="false">{{ d }}</button>{% endfor %}</span>
+    </fieldset>
+    <fieldset class="field"><legend>{{ s.strength }}</legend>
+      <span class="range"><input type="number" name="fc_from" min="0" step="any" inputmode="decimal" aria-label="{{ s.strength }}, {{ s['from'] }}" placeholder="{{ s['from'] }}"><i>–</i><input type="number" name="fc_to" min="0" step="any" inputmode="decimal" aria-label="{{ s.strength }}, {{ s.to }}" placeholder="{{ s.to }}"></span>
+    </fieldset>
+    <fieldset class="field wide checks"><legend>{{ s.contains }}</legend>
+      {% for c, name in s.parts.items() %}<label><input type="checkbox" name="with" value="{{ c }}"> {{ name }}</label>{% endfor %}
+    </fieldset>
+    <p class="field wide checks">
+      <label><input type="checkbox" name="mix" value="1"> {{ s.mix_only }}</label>
+      <label><input type="checkbox" name="all" value="1"> {{ s['all'] }}</label>
+      <a class="note" href="{{ root }}usage/#defaults-and-why">{{ s.why }}</a>
+    </p>
+  </form>
+
+  <div class="found">
+    <p id="count" class="big" role="status">{{ s.loading }}</p>
+    <p class="tools"><label>{{ s.sort }} <select id="sort" name="sort" form="finder">{% for k, name in s.orders.items() %}<option value="{{ k }}">{{ name }}</option>{% endfor %}</select></label>
+      <button type="button" id="clear" class="button plain">{{ s['clear'] }}</button>
+      <button type="button" id="csv" class="button" disabled>{{ s.csv }}</button></p>
+  </div>
+  <table class="tests" id="tests" hidden>
+    <thead><tr>{% for h in s['head'] %}<th scope="col"{% if loop.index in (2, 3) %} class="r"{% endif %}>{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody></tbody>
+  </table>
+  <p><button type="button" id="more" class="button plain" hidden></button></p>
+  <details id="credit" hidden>
+    <summary></summary>
+    <table class="deposits">
+      <thead><tr>{% for h in s.credit_head %}<th scope="col"{% if loop.last %} class="r"{% endif %}>{{ h }}</th>{% endfor %}</tr></thead>
+      <tbody></tbody>
+    </table>
+  </details>
+  <p class="note">{{ s.note }}</p>
+</section>
+
+<section class="wrap">
+  <h2>{{ s.code_title }}</h2>
+  <p>{{ s.code }}</p>
+  <div class="code"><span class="lang">Python</span><button type="button" class="copy" id="copy" data-copy="" data-done="{{ ui.copied }}">{{ ui.copy_label }}</button><pre id="python"></pre></div>
+</section>
+<script type="application/json" id="finder-text">{{ strings }}</script>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}search.js" defer></script>{% endblock %}

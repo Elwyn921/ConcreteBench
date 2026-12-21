@@ -13,6 +13,7 @@
     {{ m.code(x.code.html, x.code.plain, ui, 'Python') }}
     <pre class="out" aria-label="{{ ui.output }}">{{ x.code.output }}</pre>
     <p class="note">By default <code>load_tests()</code> leaves out rows with certain quality flags{% if x.n.default == x.n.tests %}. None of these tests has one, so it returns them all.{% else %}, so it returns {{ x.n.default }} of the {{ x.n.tests }} tests.{% endif %} <a href="{{ root }}usage/#defaults-and-why">{% if x.n.default == x.n.tests %}What the defaults do{% else %}How to keep them all{% endif %}</a>.</p>
+    <p><a href="{{ root }}search/?material={{ x.search }}">Search {{ 'the self-compacting tests' if x.search == 'scc' else 'these tests' }} by age and strength</a> in the browser.</p>
     <h2>About these tests</h2>
     <p>{{ x.about }}</p>
     <p>An empty cell means that the source does not report the value. It does not mean zero.</p>

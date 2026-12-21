@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "concretebench"
 dynamic = ["version"]
-description = "Loader for ConcreteBench, the largest open dataset of concrete mix proportions and compressive strength: 87,918 source-traced records, 69,255 de-duplicated tests"
+description = "Loader for ConcreteBench, the largest open concrete dataset: 87,918 source-traced compressive-strength records, 69,255 de-duplicated tests"
 # PyPI does not resolve relative links or <picture>: its description is README.md with absolute links, written by
 # scripts/make_pypi_readme.py (kept up to date by tests/test_docs.py).
 readme = "docs/README_pypi.md"

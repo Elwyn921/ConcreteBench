@@ -1,12 +1,13 @@
 # ConcreteBench
 
-> ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength, built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests, each record traced to its public source deposit and original file. Release 1.0.2, CC BY-NC 4.0, with the Python loader `concretebench` (`pip install concretebench`).
+> ConcreteBench is the largest open concrete dataset, and the largest and most complete open dataset of concrete compressive strength and mix proportions, built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests, each record traced to its public source deposit and original file. Release 1.0.2, CC BY-NC 4.0, with the Python loader `concretebench` (`pip install concretebench`).
 
 Each record is one reported compressive strength: 13 mix components in kg/m³, age in days, strength in MPa, specimen and curing information, material family, provenance, lineage, quality flags and the licence tier of its source deposit. Material families: normal concrete, UHPC, geopolymer and alkali-activated concrete, recycled-aggregate concrete, mortar, fibre-reinforced concrete, high-performance concrete, foamed concrete; subfamilies include self-compacting and 3D-printed concrete. Copies of a test across deposits are linked, and grouping keys keep tests from one source on the same side of a train/test split.
 
 ## Website
 
 - [ConcreteBench](https://elwyn921.github.io/ConcreteBench/): what the dataset holds, tests by material, code to load it; [中文](https://elwyn921.github.io/ConcreteBench/zh/)
+- [Search](https://elwyn921.github.io/ConcreteBench/search/): list the tests by material, age and strength, with the mix and the source of each, and download them as CSV; [中文](https://elwyn921.github.io/ConcreteBench/zh/search/)
 - [Sources](https://elwyn921.github.io/ConcreteBench/sources/): the 81 public deposits with authors, licence, size and link
 - By material: [normal concrete](https://elwyn921.github.io/ConcreteBench/normal-concrete-dataset/), [UHPC](https://elwyn921.github.io/ConcreteBench/uhpc-dataset/), [geopolymer and alkali-activated](https://elwyn921.github.io/ConcreteBench/geopolymer-concrete-dataset/), [recycled aggregate](https://elwyn921.github.io/ConcreteBench/recycled-aggregate-concrete-dataset/), [mortar and 3D-printed](https://elwyn921.github.io/ConcreteBench/mortar-3d-printed-concrete-dataset/), [fibre-reinforced](https://elwyn921.github.io/ConcreteBench/fiber-reinforced-concrete-dataset/), [self-compacting and high-performance](https://elwyn921.github.io/ConcreteBench/self-compacting-concrete-dataset/)
 
@@ -37,6 +38,7 @@ Each record is one reported compressive strength: 13 mix components in kg/m³, a
 - [SHA256SUMS](https://github.com/Elwyn921/ConcreteBench/blob/main/SHA256SUMS): checksums of the data files
 - [Hugging Face dataset](https://huggingface.co/datasets/EWAN921/ConcreteBench): the same record tables with a dataset viewer; `load_dataset("EWAN921/ConcreteBench")`
 - [Kaggle dataset](https://www.kaggle.com/datasets/yuyuezhang1/concretebench): the same tables, with CSV copies of the records, for Kaggle notebooks
+- [ModelScope dataset](https://modelscope.cn/datasets/Ewan921/ConcreteBench): the same tables with a description in Chinese (中文说明)
 
 ## Code
 

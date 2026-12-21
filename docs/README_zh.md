@@ -2,24 +2,25 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/banner_dark.svg">
-  <img alt="ConcreteBench：混凝土配比与抗压强度的公开数据集" src="figures/banner_light.svg" width="600">
+  <img alt="ConcreteBench：最大的公开混凝土数据集，抗压强度与配合比" src="figures/banner_light.svg" width="600">
 </picture>
 
-**最大、最全的公开混凝土配比与抗压强度数据集：跨数据集去重，每条记录都追溯到公开来源。**
+**最大的公开混凝土数据集：抗压强度与配合比，跨数据集去重，每条记录都追溯到公开来源。**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24637120.svg)](https://doi.org/10.5281/zenodo.24637120)
 [![Licence: CC BY-NC 4.0](https://img.shields.io/badge/licence-CC%20BY--NC%204.0-lightgrey)](../LICENSE.md)
 [![PyPI](https://img.shields.io/pypi/v/concretebench)](https://pypi.org/project/concretebench/)
 [![Hugging Face dataset](https://img.shields.io/badge/Hugging%20Face-dataset-ffcc4d)](https://huggingface.co/datasets/EWAN921/ConcreteBench)
 [![Kaggle dataset](https://img.shields.io/badge/Kaggle-dataset-20beff)](https://www.kaggle.com/datasets/yuyuezhang1/concretebench)
+[![ModelScope dataset](https://img.shields.io/badge/ModelScope-dataset-624aff)](https://modelscope.cn/datasets/Ewan921/ConcreteBench)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](../pyproject.toml)
 [![Independent tests: 69,255](https://img.shields.io/badge/independent%20tests-69%2C255-informational)](#数据集一览)
 
-[网站](https://elwyn921.github.io/ConcreteBench/zh/) · [快速上手](#快速上手用-python-加载数据) · [一览](#数据集一览) · [文档](#文档) · [常见问题](FAQ_zh.md) · [引用](#如何引用) · [English](../README.md)
+[网站](https://elwyn921.github.io/ConcreteBench/zh/) · [在线查询](https://elwyn921.github.io/ConcreteBench/zh/search/) · [快速上手](#快速上手用-python-加载数据) · [一览](#数据集一览) · [文档](#文档) · [常见问题](FAQ_zh.md) · [引用](#如何引用) · [English](../README.md)
 
 </div>
 
-ConcreteBench 是最大、最全的公开混凝土配比与抗压强度数据集，面向机器学习和基准评测：来自 81 个公开 deposit 的 87,918 条记录，去重后为 69,255 个独立试验。覆盖普通混凝土、高性能和超高性能混凝土（UHPC）、自密实混凝土、再生骨料混凝土、纤维混凝土、地聚物与碱激发混凝土，以及砂浆。每条记录都追溯到它的公开来源 deposit 和原始文件（有记录的还给出工作表和行号）；同一次试验在不同 deposit 里的副本被关联起来，每个试验只算一次。
+ConcreteBench 是最大、最全的公开混凝土抗压强度与配合比数据集，面向机器学习和基准评测：来自 81 个公开 deposit 的 87,918 条记录，去重后为 69,255 个独立试验。覆盖普通混凝土、高性能和超高性能混凝土（UHPC）、自密实混凝土、再生骨料混凝土、纤维混凝土、地聚物与碱激发混凝土，以及砂浆。每条记录都追溯到它的公开来源 deposit 和原始文件（有记录的还给出工作表和行号）；同一次试验在不同 deposit 里的副本被关联起来，每个试验只算一次。
 
 **直接用数据。** 一张单位统一的表（配比 kg/m³、龄期天、强度 MPa），可以按材料类型取用。→ [列说明](SCHEMA_zh.md)
 
@@ -45,6 +46,14 @@ print(f"{len(tests):,} tests, {groups.nunique():,} source groups, {len(cb.cite(t
 ```
 
 首次调用会从 `v1.0.2` 标签下载两张记录表（约 3 MB），校验 SHA-256 后缓存；在克隆的仓库里则直接读 `data/`。加载选项、默认值和缓存位置见 [USAGE.md](USAGE.md)（英文）。
+
+连 GitHub 不方便时，可以让加载包改从[魔搭 ModelScope](https://modelscope.cn/datasets/Ewan921/ConcreteBench) 下载同样的文件（`members` 表除外，它在魔搭上是 Parquet 版），在第一次加载之前设一个环境变量：
+
+```python
+import os
+
+os.environ["CONCRETEBENCH_BASE_URL"] = "https://modelscope.cn/datasets/Ewan921/ConcreteBench/resolve/master/data"
+```
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/overview_dark.png">

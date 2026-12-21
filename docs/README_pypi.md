@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img alt="ConcreteBench: open dataset of concrete mix designs and compressive strengths" src="https://raw.githubusercontent.com/Elwyn921/ConcreteBench/v1.0.2/docs/figures/banner_light.svg" width="600">
+<img alt="ConcreteBench: the largest open concrete dataset, compressive strengths and mix designs" src="https://raw.githubusercontent.com/Elwyn921/ConcreteBench/v1.0.2/docs/figures/banner_light.svg" width="600">
 
-**The largest open dataset of concrete mix designs and compressive strengths, de-duplicated and traced to its public sources.**
+**The largest open concrete dataset: compressive strengths and mix designs, de-duplicated and traced to their public sources.**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24637120.svg)](https://doi.org/10.5281/zenodo.24637120)
 [![Licence: CC BY-NC 4.0](https://img.shields.io/badge/licence-CC%20BY--NC%204.0-lightgrey)](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/LICENSE.md)
@@ -14,16 +14,15 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/pyproject.toml)
 [![Independent tests: 69,255](https://img.shields.io/badge/independent%20tests-69%2C255-informational)](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#dataset-at-a-glance)
 
-[Website](https://elwyn921.github.io/ConcreteBench/) · [Quickstart](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#quickstart-load-the-data-in-python) · [At a glance](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#dataset-at-a-glance) · [Docs](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#documentation) · [FAQ](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/docs/FAQ.md) · [Citation](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#how-to-cite) · [中文](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/docs/README_zh.md)
+[Website](https://elwyn921.github.io/ConcreteBench/) · [Search the tests](https://elwyn921.github.io/ConcreteBench/search/) · [Quickstart](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#quickstart-load-the-data-in-python) · [At a glance](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#dataset-at-a-glance) · [Docs](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#documentation) · [FAQ](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/docs/FAQ.md) · [Citation](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#how-to-cite) · [中文](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/docs/README_zh.md)
 
 </div>
 
-ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength, built
-for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent
-tests. It covers normal, high-performance and ultra-high-performance concrete (UHPC), self-compacting, recycled-aggregate,
-fibre-reinforced, geopolymer and alkali-activated concrete, and mortar. Every record is traced to its public source
-deposit and original file (sheet and row where recorded); copies of a test across deposits are linked, so each test is
-counted once.
+ConcreteBench is the largest and most complete open concrete compressive strength dataset, built for machine learning
+and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests. It covers normal,
+high-performance and ultra-high-performance concrete (UHPC), self-compacting, recycled-aggregate, fibre-reinforced,
+geopolymer and alkali-activated concrete, and mortar. Every record is traced to its public source deposit and original
+file (sheet and row where recorded); copies of a test across deposits are linked, so each test is counted once.
 
 **Use the data.** One table in common units (mix in kg/m³, age in days, strength in MPa), selectable by material
 family. → [Column reference](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/docs/SCHEMA.md)

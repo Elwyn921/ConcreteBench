@@ -2,16 +2,17 @@
 
 HOME = {
     "en": {
-        "title": "ConcreteBench: largest open concrete compressive strength dataset",
+        "title": "Largest open concrete compressive strength dataset | ConcreteBench",
         "description": (
-            "{rows} records of concrete mix proportions and compressive strength from {deposits} public deposits, "
-            "de-duplicated into {tests} tests. Parquet, CSV, Python loader."
+            "The largest open concrete dataset: {rows} compressive strength and mix design records from {deposits} "
+            "public deposits, {tests} independent tests. CSV, Parquet, Python."
         ),
-        "h1": "The largest open dataset of concrete mix designs and compressive strengths",
+        "h1": "The largest open concrete dataset",
         "lead": (
-            "ConcreteBench puts {rows} compressive-strength records from {deposits} public deposits into one table: "
-            "mix proportions in kg/m³, age in days, strength in MPa. Copies of the same test are linked, which leaves "
-            "{tests} independent tests, and every record leads back to the deposit and file it came from."
+            "ConcreteBench is the largest open dataset of concrete compressive strength and mix design: {rows} records "
+            "from {deposits} public deposits in one table, with mix proportions in kg/m³, age in days and strength in "
+            "MPa. Copies of the same test are linked, which leaves {tests} independent tests, and every record leads "
+            "back to the deposit and file it came from."
         ),
         "label_title": "Release {version}",
         "label": [
@@ -82,6 +83,7 @@ HOME = {
             ("GitHub", "{repo}", "Data, loader, documentation, and forms to report a value or suggest a source"),
             ("Hugging Face", "{hf}", 'Browse the table online, or <code>load_dataset("EWAN921/ConcreteBench")</code>'),
             ("Kaggle", "{kaggle}", "The same tables with CSV copies, and a starter notebook"),
+            ("ModelScope", "{modelscope}", "The same tables with a description in Chinese"),
             ("PyPI", "{pypi}", "<code>pip install concretebench</code>"),
             ("Zenodo", "https://doi.org/{doi}", "Every release archived with its own DOI"),
         ],
@@ -92,16 +94,16 @@ HOME = {
         ),
     },
     "zh": {
-        "title": "ConcreteBench：最大的公开混凝土配合比与抗压强度数据集",
+        "title": "最大的公开混凝土抗压强度数据集（含配合比） | ConcreteBench",
         "description": (
-            "来自 {deposits} 个公开数据库的 {rows} 条混凝土配合比与抗压强度记录，去重后为 {tests} 个独立试验。"
-            "Parquet、CSV 格式，附 Python 加载包，可直接用于机器学习。"
+            "最大的公开混凝土数据集：来自 {deposits} 个公开数据库的 {rows} 条抗压强度与配合比记录，"
+            "去重后为 {tests} 个独立试验。CSV、Parquet 格式，附 Python 加载包，可直接用于机器学习。"
         ),
-        "h1": "最大的公开混凝土配合比与抗压强度数据集",
+        "h1": "最大的公开混凝土数据集",
         "lead": (
-            "ConcreteBench 把 {deposits} 个公开 deposit 里的 {rows} 条抗压强度记录放进一张表：配合比 kg/m³、"
-            "龄期（天）、强度 MPa。同一次试验的副本已经关联起来，去重后是 {tests} 个独立试验；"
-            "每条记录都能追到它的来源 deposit 和原始文件。"
+            "ConcreteBench 是最大的公开混凝土抗压强度与配合比数据集：把 {deposits} 个公开 deposit 里的 {rows} 条记录"
+            "放进一张表，配合比 kg/m³、龄期（天）、强度 MPa。同一次试验的副本已经关联起来，"
+            "去重后是 {tests} 个独立试验；每条记录都能追到它的来源 deposit 和原始文件。"
         ),
         "label_title": "{version} 版",
         "label": [
@@ -148,6 +150,7 @@ HOME = {
         "places_title": "从哪里获取",
         "places": [
             ("GitHub", "{repo}", "数据、加载包、文档，以及报告数值错误和推荐新来源的表单"),
+            ("魔搭 ModelScope", "{modelscope}", "同样的表，附中文说明，不用连 GitHub 就能下载"),
             ("Hugging Face", "{hf}", '在线浏览表格，或 <code>load_dataset("EWAN921/ConcreteBench")</code>'),
             ("Kaggle", "{kaggle}", "同样的表，附 CSV 版本和入门 notebook"),
             ("PyPI", "{pypi}", "<code>pip install concretebench</code>"),
@@ -162,6 +165,8 @@ UI = {
     "en": {
         "skip": "Skip to content",
         "materials": "Materials",
+        "search": "Search",
+        "search_tests": "Search the tests",
         "sources": "Sources",
         "usage": "Usage",
         "faq": "FAQ",
@@ -171,6 +176,7 @@ UI = {
         "get_data": "Get the data",
         "records": "records",
         "output": "Output",
+        "tagline": "the largest open concrete dataset",
         "contact": "Yuyue Zhang, Department of Statistics, Purdue University",
         "report": "Report a value or suggest a source",
         "licence": "Data and code: CC BY-NC 4.0. Each record keeps the licence tier of its source deposit.",
@@ -178,6 +184,8 @@ UI = {
     "zh": {
         "skip": "跳到正文",
         "materials": "材料",
+        "search": "查询",
+        "search_tests": "查询试验",
         "sources": "来源",
         "usage": "用法",
         "faq": "常见问题",
@@ -187,6 +195,7 @@ UI = {
         "get_data": "获取数据",
         "records": "条记录",
         "output": "输出",
+        "tagline": "最大的公开混凝土数据集",
         "contact": "Yuyue Zhang，普渡大学统计系（Department of Statistics, Purdue University）",
         "report": "报告数值错误或推荐新来源",
         "licence": "数据和代码：CC BY-NC 4.0。每条记录保留其来源 deposit 的许可档。",
@@ -197,6 +206,7 @@ UI = {
 MATERIALS = [
     {
         "slug": "normal-concrete-dataset",
+        "search": "normal",
         "name": "Normal concrete",
         "zh": "普通混凝土",
         "where": 'tests["material_family"] == "normal"',
@@ -219,6 +229,7 @@ MATERIALS = [
     },
     {
         "slug": "uhpc-dataset",
+        "search": "uhpc",
         "name": "UHPC",
         "zh": "超高性能混凝土（UHPC）",
         "where": 'tests["material_family"] == "UHPC"',
@@ -236,6 +247,7 @@ MATERIALS = [
     },
     {
         "slug": "geopolymer-concrete-dataset",
+        "search": "geopolymer",
         "name": "Geopolymer and alkali-activated",
         "zh": "地聚物与碱激发混凝土",
         "where": 'tests["material_family"] == "geopolymer"',
@@ -253,6 +265,7 @@ MATERIALS = [
     },
     {
         "slug": "recycled-aggregate-concrete-dataset",
+        "search": "recycled",
         "name": "Recycled aggregate",
         "zh": "再生骨料混凝土",
         "where": 'tests["material_family"] == "recycled"',
@@ -270,6 +283,7 @@ MATERIALS = [
     },
     {
         "slug": "mortar-3d-printed-concrete-dataset",
+        "search": "mortar",
         "name": "Mortar and 3D-printed concrete",
         "zh": "砂浆与 3D 打印混凝土",
         "where": 'tests["material_family"] == "mortar"',
@@ -287,6 +301,7 @@ MATERIALS = [
     },
     {
         "slug": "fiber-reinforced-concrete-dataset",
+        "search": "fibre",
         "name": "Fibre-reinforced",
         "zh": "纤维混凝土",
         "where": 'tests["material_family"] == "fiber"',
@@ -304,6 +319,7 @@ MATERIALS = [
     },
     {
         "slug": "self-compacting-concrete-dataset",
+        "search": "scc",
         "name": "Self-compacting and high-performance",
         "zh": "自密实与高性能混凝土",
         "where": (
@@ -357,15 +373,222 @@ FIELDS = [
 ]
 
 SOURCES = {
-    "title": "{deposits} public concrete strength datasets in one list | ConcreteBench",
+    "title": "{deposits} public concrete datasets: size, licence, link | ConcreteBench",
     "description": (
         "A list of {deposits} public datasets with concrete compressive strength data: title, authors, repository, "
         "licence, size and link. All are combined in ConcreteBench."
     ),
-    "h1": "{deposits} public datasets of concrete strength",
+    "h1": "{deposits} public concrete datasets",
     "lead": (
-        "ConcreteBench is built on the work of the people who published these datasets. Each one is linked to its "
-        "original deposit. If you use rows that came from a deposit, please credit it: <code>cb.cite(tests)</code> "
-        "returns the attribution texts."
+        "These are the public datasets of concrete compressive strength that ConcreteBench combines, and it is built "
+        "on the work of the people who published them. Each one is linked to its original deposit. If you use rows "
+        "that came from a deposit, please credit it: <code>cb.cite(tests)</code> returns the attribution texts."
     ),
+}
+
+# The search page. A material is one or two values of a column; build.py makes the filter that the page runs and the
+# pandas filter that it shows from the same entry. In `found`, %t and %s are the counts of tests and of sources.
+SEARCH_MATERIALS = [
+    ("normal", "Normal concrete", "普通混凝土", "material_family", ["normal"]),
+    ("uhpc", "UHPC", "超高性能混凝土（UHPC）", "material_family", ["UHPC"]),
+    ("hpc", "High-performance concrete", "高性能混凝土（HPC）", "material_family", ["HPC"]),
+    ("scc", "Self-compacting concrete", "自密实混凝土（SCC）", "material_subfamily", ["SCC", "SCC_high_strength"]),
+    ("geopolymer", "Geopolymer and alkali-activated", "地聚物与碱激发混凝土", "material_family", ["geopolymer"]),
+    ("recycled", "Recycled aggregate", "再生骨料混凝土", "material_family", ["recycled"]),
+    ("rubber", "Rubberised concrete", "橡胶混凝土", "deposit_id", ["MENDELEY_hpnrd55h4c_v2"]),
+    ("fibre", "Fibre-reinforced", "纤维混凝土", "material_family", ["fiber"]),
+    ("mortar", "Mortar, 3D-printed included", "砂浆（含 3D 打印）", "material_family", ["mortar"]),
+    ("3dp", "3D-printed", "3D 打印混凝土", "material_subfamily", ["3DP"]),
+    ("foam", "Foamed concrete", "泡沫混凝土", "material_family", ["foam"]),
+    ("other", "Other cement-based", "其他水泥基材料", "material_family", ["other"]),
+]
+
+SEARCH = {
+    "en": {
+        "path": "search/",
+        "title": "Search concrete mixes by strength, age and material | ConcreteBench",
+        "description": (
+            "Search {default} concrete strength tests by material, age and strength. See the mix in kg/m³ and the "
+            "source of each test, and download the selection as CSV."
+        ),
+        "h1": "Search concrete mixes by strength, age and material",
+        "lead": (
+            "Choose a material, an age and a strength range to list the matching tests, each with its mix in kg/m³ "
+            "and the public dataset it came from. The selection downloads as a CSV file."
+        ),
+        "material": "Material",
+        "any": "Any material",
+        "age": "Age, days",
+        "strength": "Compressive strength, MPa",
+        "from": "from",
+        "to": "to",
+        "contains": "Contains",
+        "parts": {
+            "slag": "slag",
+            "fly_ash": "fly ash",
+            "silica_fume": "silica fume",
+            "limestone": "limestone",
+            "calcined_clay": "calcined clay",
+        },
+        "mix_only": "Only tests that report the mix",
+        "all": "Include the {left_out} tests that carry a quality flag",
+        "why": "what the flags mark",
+        "sort": "Order",
+        "orders": {
+            "": "As in the dataset",
+            "fc": "Strength, lowest first",
+            "-fc": "Strength, highest first",
+            "age": "Age, lowest first",
+            "-age": "Age, highest first",
+        },
+        "clear": "Clear",
+        "csv": "Download CSV",
+        "head": ["Material", "Age, d", "Strength, MPa", "Mix, kg/m³", "Specimen", "Source"],
+        "more": "Show {} more",
+        "code_title": "The same selection in Python",
+        "code": "The snippet follows your choices and returns the same tests with every column of the dataset.",
+        "note": (
+            "Values are as the source reports them, and an empty cell means not reported. Components reported as "
+            "zero are left out of the table and kept in the CSV file. The data are free for non-commercial use "
+            "(CC BY-NC 4.0); please credit the datasets behind your selection."
+        ),
+        "noscript": "This page needs JavaScript. The same table can be searched on Hugging Face.",
+        "loading": "Loading the tests…",
+        "failed": "The tests could not be loaded. Reload the page, or open the table on Hugging Face.",
+        "found": "%t from %s",
+        "test": ["{} test", "{} tests"],
+        "source": ["{} public dataset", "{} public datasets"],
+        "none": "No test matches. Widen the age or the strength range.",
+        "crossed": "No test matches: a lower limit is above its upper limit.",
+        "credit": "Datasets to credit: {}",
+        "credit_head": ["Dataset", "Repository", "Licence", "Tests"],
+        "shapes": {"cube": "cube", "cylinder": "cylinder", "prism": "prism", "other_AR": "other"},
+        "subfamilies": {
+            "3DP": "3D-printed",
+            "pavement": "pavement",
+            "SCC": "self-compacting",
+            "SCC_high_strength": "self-compacting, high strength",
+            "seawater_mixed": "seawater-mixed",
+            "EPS_lightweight_block": "lightweight EPS block",
+        },
+        "families": {
+            "normal": "Normal concrete",
+            "UHPC": "UHPC",
+            "HPC": "High-performance",
+            "geopolymer": "Geopolymer",
+            "recycled": "Recycled aggregate",
+            "fiber": "Fibre-reinforced",
+            "mortar": "Mortar",
+            "foam": "Foamed",
+            "other": "Other cement-based",
+        },
+        "mix": {
+            "cement": "cement",
+            "slag": "slag",
+            "fly_ash": "fly ash",
+            "silica_fume": "silica fume",
+            "limestone": "limestone",
+            "calcined_clay": "calcined clay",
+            "other_scm": "other SCM",
+            "water": "water",
+            "sp": "superplasticiser",
+            "coarse_agg": "coarse agg.",
+            "fine_agg": "fine agg.",
+            "inert_filler": "filler",
+            "activator": "activator",
+        },
+    },
+    "zh": {
+        "path": "zh/search/",
+        "title": "混凝土配合比查询：按材料、龄期、强度筛选 | ConcreteBench",
+        "description": (
+            "按材料、龄期和强度范围查 {default} 个混凝土抗压强度试验，直接看配合比（kg/m³）和数据出处，"
+            "结果可下载为 CSV。"
+        ),
+        "h1": "按材料、龄期和强度查混凝土试验",
+        "lead": (
+            "选材料、龄期和强度范围，列出符合条件的试验，每个都带配合比（kg/m³）和它来自哪个公开数据集。"
+            "选出来的结果可以下载为 CSV 文件。"
+        ),
+        "material": "材料",
+        "any": "全部材料",
+        "age": "龄期（天）",
+        "strength": "抗压强度（MPa）",
+        "from": "从",
+        "to": "到",
+        "contains": "含有",
+        "parts": {
+            "slag": "矿渣",
+            "fly_ash": "粉煤灰",
+            "silica_fume": "硅灰",
+            "limestone": "石灰石粉",
+            "calcined_clay": "煅烧黏土",
+        },
+        "mix_only": "只看报告了配合比的试验",
+        "all": "包括带质量标记的 {left_out} 个试验",
+        "why": "标记是什么（英文）",
+        "sort": "排序",
+        "orders": {
+            "": "数据集里的顺序",
+            "fc": "强度从低到高",
+            "-fc": "强度从高到低",
+            "age": "龄期从短到长",
+            "-age": "龄期从长到短",
+        },
+        "clear": "清除",
+        "csv": "下载 CSV",
+        "head": ["材料", "龄期（天）", "强度（MPa）", "配合比（kg/m³）", "试件", "来源"],
+        "more": "再显示 {} 个",
+        "code_title": "用 Python 得到同样的结果",
+        "code": "代码会跟着上面的选择变化，返回同一批试验，并带上数据集的全部列。",
+        "note": (
+            "数值与来源报告的一致，空白表示来源没有报告。报告为 0 的组分在表格里省略，在 CSV 里保留。"
+            "数据可免费用于非商业用途（CC BY-NC 4.0），使用时请署名所选试验背后的数据集。"
+        ),
+        "noscript": "这个页面需要 JavaScript。同一张表也可以在 Hugging Face 上查。",
+        "loading": "正在加载试验……",
+        "failed": "试验没有加载成功。请刷新页面，或在 Hugging Face 上打开这张表。",
+        "found": "%t，来自 %s",
+        "test": ["{} 个试验", "{} 个试验"],
+        "source": ["{} 个公开数据集", "{} 个公开数据集"],
+        "none": "没有符合条件的试验。把龄期或强度范围放宽一些。",
+        "crossed": "没有符合条件的试验：下限比上限还大。",
+        "credit": "需要署名的数据集：{} 个",
+        "credit_head": ["数据集", "平台", "许可", "试验"],
+        "shapes": {"cube": "立方体", "cylinder": "圆柱体", "prism": "棱柱体", "other_AR": "其他"},
+        "subfamilies": {
+            "3DP": "3D 打印",
+            "pavement": "路面",
+            "SCC": "自密实",
+            "SCC_high_strength": "高强自密实",
+            "seawater_mixed": "海水拌合",
+            "EPS_lightweight_block": "EPS 轻质砌块",
+        },
+        "families": {
+            "normal": "普通混凝土",
+            "UHPC": "UHPC",
+            "HPC": "高性能混凝土",
+            "geopolymer": "地聚物",
+            "recycled": "再生骨料",
+            "fiber": "纤维混凝土",
+            "mortar": "砂浆",
+            "foam": "泡沫混凝土",
+            "other": "其他水泥基",
+        },
+        "mix": {
+            "cement": "水泥",
+            "slag": "矿渣",
+            "fly_ash": "粉煤灰",
+            "silica_fume": "硅灰",
+            "limestone": "石灰石粉",
+            "calcined_clay": "煅烧黏土",
+            "other_scm": "其他掺合料",
+            "water": "水",
+            "sp": "减水剂",
+            "coarse_agg": "粗骨料",
+            "fine_agg": "细骨料",
+            "inert_filler": "填料",
+            "activator": "激发剂",
+        },
+    },
 }

@@ -4,8 +4,9 @@
     python3 site/build.py
 
 The words are in content.py and in docs/ (usage, FAQ), the markup in templates/. Every number is computed from data/
-with the loader. The site is an inventory like the README: counts, sources and how often a field is reported, and no
-measured value. The build stops if a link inside the site leads nowhere.
+with the loader. The site is an inventory like the README: counts, sources and how often a field is reported. The
+search page lists the tests one by one as they are in data/, without summaries of the measured values. The build stops
+if a link inside the site leads nowhere.
 """
 
 import contextlib
@@ -42,6 +43,7 @@ REPO = f"https://github.com/{cb._release.REPOSITORY}"
 RAW = f"https://raw.githubusercontent.com/{cb._release.REPOSITORY}/v{cb._release.VERSION}/data/"
 HF = "https://huggingface.co/datasets/EWAN921/ConcreteBench"
 KAGGLE = "https://www.kaggle.com/datasets/yuyuezhang1/concretebench"
+MODELSCOPE = "https://modelscope.cn/datasets/Ewan921/ConcreteBench"
 PYPI = "https://pypi.org/project/concretebench/"
 DOI = "10.5281/zenodo.24637120"
 EMAIL = "zhan6013@purdue.edu"
@@ -114,12 +116,14 @@ def tidy(text):
     return re.sub(r"\s+", " ", str(text)).strip()
 
 
-def overall(rows, reps, deposits):
+def overall(rows, reps, default, deposits):
     in_pages = reps.material_family.isin(["normal", "UHPC", "geopolymer", "recycled", "mortar", "fiber", "HPC"])
     return {
         "rows": f"{len(rows):,}",
         "tests": f"{rows.obs_cluster.nunique():,}",
         "valued": f"{len(reps):,}",
+        "default": f"{len(default):,}",
+        "left_out": f"{len(reps) - len(default):,}",
         "rest": f"{(~in_pages).sum():,}",
         "overlap": f"{((reps.material_family == 'normal') & (reps.material_subfamily == 'SCC')).sum():,}",
         "deposits": str(len(deposits)),
@@ -133,6 +137,7 @@ def overall(rows, reps, deposits):
         "repo": REPO,
         "hf": HF,
         "kaggle": KAGGLE,
+        "modelscope": MODELSCOPE,
         "pypi": PYPI,
         "doi": DOI,
     }
@@ -393,6 +398,44 @@ def material(spec, rows, reps, default, by_id):
     }
 
 
+# ---------------------------------------------------------------- the search page
+def search_filter(column, values):
+    """(mask of a table, the same filter as pandas code)"""
+    if len(values) == 1:
+        return lambda t: t[column] == values[0], f'tests["{column}"] == "{values[0]}"'
+    return lambda t: t[column].isin(values), f'tests["{column}"].isin({json.dumps(values)})'
+
+
+def search_data(reps, default, entries, deposits):
+    """The columns of the tests that the search page reads: numbers as in data/, names as positions in a list."""
+    number = lambda v: None if np.isnan(v) else int(v) if v == int(v) else float(v)  # noqa: E731
+
+    def names(column):
+        found = sorted(reps[column].dropna().unique())
+        if len(found) > 10:
+            raise SystemExit(f"search: {column} needs one digit per value")
+        code = {name: str(i) for i, name in enumerate(found)}
+        return {"names": found, "codes": "".join(reps[column].map(code).fillna("-"))}
+
+    position = {name: i for i, name in enumerate(deposits.deposit_id)}
+    keep = ("title", "creators", "year", "url", "repository", "cls", "licence")
+    listed = [{"id": i, **{k: d[k] for k in keep}} for i, d in zip(deposits.deposit_id, entries, strict=True)]
+    ids = reps.record_id.str[1:].astype(int)
+    return {
+        "release": VERSION,
+        "deposits": listed,
+        "id": [int(v) for v in np.diff(ids, prepend=0)],
+        "deposit": [position[i] for i in reps.deposit_id],
+        "left_out": "".join(np.where(reps.record_id.isin(set(default.record_id)), "0", "1")),
+        "material_family": names("material_family"),
+        "material_subfamily": names("material_subfamily"),
+        "specimen_shape": names("specimen_shape"),
+        "age_d": [number(v) for v in reps.age_d],
+        "fc_MPa": [number(v) for v in reps.fc_MPa],
+        "mix": {c: [number(v) for v in reps[c]] for c in cb.MIX},
+    }
+
+
 class Site:
     def __init__(self):
         env = Environment(
@@ -409,6 +452,7 @@ class Site:
             REPO=REPO,
             HF=HF,
             KAGGLE=KAGGLE,
+            MODELSCOPE=MODELSCOPE,
             PYPI=PYPI,
             DOI=DOI,
             EMAIL=EMAIL,
@@ -455,6 +499,7 @@ def check_links():
             if re.match(r"[a-z]+:", link):
                 continue
             target, _, anchor = link.partition("#")
+            target = target.partition("?")[0]
             place_ = DIST / target.lstrip("/") if target.startswith("/") else f.parent / target
             to = place_.resolve() if target else f.resolve()
             to = to / "index.html" if to.is_dir() else to
@@ -471,7 +516,7 @@ def last_change():
 
 def main():
     rows, reps, default, deposits = read_data()
-    n = overall(rows, reps, deposits)
+    n = overall(rows, reps, default, deposits)
     by_id = deposits.set_index("deposit_id", drop=False)
     entries = [deposit_entry(d, d.rows_raw) for d in deposits.itertuples()]
     materials = [material(spec, rows, reps, default, by_id) for spec in content.MATERIALS]
@@ -491,7 +536,8 @@ def main():
         {"name": shown, "cls": cls, "count": int(deposits.repository.str.startswith(name).sum())}
         for name, shown, cls in REPOSITORIES
     ]
-    keywords = ["concrete compressive strength", "concrete mix design", "concrete mix proportions", "cement"]
+    keywords = ["concrete dataset", "concrete compressive strength dataset", "concrete compressive strength"]
+    keywords += ["concrete strength data", "concrete mix design", "concrete mix proportions", "cement"]
     keywords += ["machine learning", "benchmark", "materials informatics", "UHPC", "geopolymer concrete"]
     keywords += ["recycled aggregate concrete", "self-compacting concrete", "mortar", "open data"]
 
@@ -500,13 +546,13 @@ def main():
         t = fill(content.HOME[lang], n)
         root, unit = "../" * path.count("/") or "./", content.UI[lang]["records"]
         about = dataset(
-            "ConcreteBench: concrete mix proportions and compressive strength",
+            "ConcreteBench: the largest open concrete compressive strength dataset",
             t["lead"],
             SITE,
             keywords,
             alternateName="ConcreteBench",
             identifier=f"https://doi.org/{DOI}",
-            sameAs=[f"https://doi.org/{DOI}", REPO, HF, KAGGLE, PYPI],
+            sameAs=[f"https://doi.org/{DOI}", REPO, HF, KAGGLE, MODELSCOPE, PYPI],
             isBasedOn=[d["doi"] for d in entries],
             hasPart=[{"@id": f"{SITE}{m['slug']}/#dataset"} for m in materials],
         )
@@ -541,6 +587,40 @@ def main():
         )
         jsonld = graph(part, breadcrumbs((m["h1"], path)))
         site.write("material.html", path, m["title"], m["description"], jsonld, x=m, materials=materials)
+
+    # the search page, English and Chinese
+    filters = {key: search_filter(column, values) for key, _, _, column, values in content.SEARCH_MATERIALS}
+    where = {
+        key: {"column": column, "values": values, "python": filters[key][1]}
+        for key, _, _, column, values in content.SEARCH_MATERIALS
+    }
+    both = (("en", "search/"), ("zh", "zh/search/"), ("x-default", "search/"))
+    for lang in ("en", "zh"):
+        s = fill(content.SEARCH[lang], n)
+        path = s["path"]
+        options = [
+            {"key": key, "name": zh if lang == "zh" else en, "count": f"{int(filters[key][0](default).sum()):,}"}
+            for key, en, zh, _, _ in content.SEARCH_MATERIALS
+        ]
+        used = ("found", "test", "source", "none", "crossed", "credit", "more", "failed")
+        words = {k: s[k] for k in (*used, "families", "subfamilies", "shapes", "mix")} | {"materials": where}
+        strings = Markup(json.dumps(words, ensure_ascii=False).replace("<", "\\u003c"))
+        app = {
+            "@type": "WebApplication",
+            "name": s["h1"],
+            "url": SITE + path,
+            "description": s["description"],
+            "applicationCategory": "ReferenceApplication",
+            "browserRequirements": "Requires JavaScript",
+            "isAccessibleForFree": True,
+            "about": {"@id": f"{SITE}#dataset"},
+        }
+        jsonld = graph(app, breadcrumbs((content.UI[lang]["search"], path)))
+        other = "search/" if lang == "zh" else "zh/search/"
+        context = {"s": s, "n": n, "options": options, "strings": strings}
+        site.write("search.html", path, s["title"], s["description"], jsonld, lang, both, other, **context)
+    table = json.dumps(search_data(reps, default, entries, deposits), ensure_ascii=False, separators=(",", ":"))
+    (DIST / "search" / "tests.json").write_text(table, encoding="utf-8")
 
     # the deposits
     s = fill(content.SOURCES, n)

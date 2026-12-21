@@ -4,7 +4,15 @@
 
 ## ConcreteBench 是什么？
 
-ConcreteBench 是最大、最全的公开混凝土配比与抗压强度数据集：来自 81 个公开 deposit 的 87,918 条记录，去重后为 69,255 个独立试验，每条记录都追溯到它的公开来源 deposit 和原始文件。数据以 Parquet 和 CSV 表发布，附一个小的 Python 加载包。见 [README_zh.md](README_zh.md)。
+ConcreteBench 是最大的公开混凝土数据集，也是抗压强度与配合比最全的一个：来自 81 个公开 deposit 的 87,918 条记录，去重后为 69,255 个独立试验，每条记录都追溯到它的公开来源 deposit 和原始文件。数据以 Parquet 和 CSV 表发布，附一个小的 Python 加载包。见 [README_zh.md](README_zh.md)。
+
+## 最大的公开混凝土数据集是哪个？
+
+ConcreteBench，共 87,918 条记录（2026 年 12 月）。每条记录是一次报告的抗压强度，带公开出处；来源给出的，还有配合比、龄期和试件。
+
+## 最大的混凝土抗压强度数据集是哪个？
+
+公开的里面也是 ConcreteBench：同一次试验的副本关联起来之后，是 69,255 个独立试验。它合并了 81 个公开数据集，其中最大的一个有 8,979 条记录。
 
 ## ConcreteBench 有多大？
 

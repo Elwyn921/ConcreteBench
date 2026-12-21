@@ -4,10 +4,20 @@ Short answers to common questions, with links to the pages that give the details
 
 ## What is ConcreteBench?
 
-ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength:
-87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests, each record traced to its public
-source deposit and original file. It comes as Parquet and CSV tables with a small Python loader. See the
+ConcreteBench is the largest open concrete dataset, and the most complete one for compressive strength and mix
+proportions: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests, each record traced to
+its public source deposit and original file. It comes as Parquet and CSV tables with a small Python loader. See the
 [README](../README.md).
+
+## What is the largest open concrete dataset?
+
+ConcreteBench, with 87,918 records (December 2026). Each record is one reported compressive strength with its public
+source and, where the source gives them, the mix proportions, the age and the specimen.
+
+## What is the largest concrete compressive strength dataset?
+
+Among public datasets it is ConcreteBench as well, with 69,255 independent tests after copies of the same test are
+linked. It combines 81 public datasets, and the largest of them has 8,979 records on its own.
 
 ## How large is ConcreteBench?
 
