@@ -113,7 +113,7 @@ Independent tests with values by material family (67,967 in all): [normal](https
 ```
 
 Please also credit the deposits behind the rows you use: `cb.cite(tests)` returns their attribution texts and licences.
-Metadata: [CITATION.cff](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/CITATION.cff). The DOI above and the badge resolve to the latest release; of the earlier ones, 1.0.1 is [10.5281/zenodo.25025613](https://doi.org/10.5281/zenodo.25025613) and 1.0.0 is [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121).
+Metadata: [CITATION.cff](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/CITATION.cff). The DOI above and the badge resolve to the latest release; release 1.0.2 is [10.5281/zenodo.25506449](https://doi.org/10.5281/zenodo.25506449), 1.0.1 is [10.5281/zenodo.25025613](https://doi.org/10.5281/zenodo.25025613) and 1.0.0 is [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121).
 
 ## Licence
 
