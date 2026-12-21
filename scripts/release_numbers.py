@@ -30,6 +30,45 @@ DATA = os.environ.get("CONCRETE_RELEASE_DIR", os.path.join(ROOT, "data"))
 VAL = os.path.join(ROOT, "validation")
 
 
+COUNTRY = {  # spellings used by the sources -> one name; the data keep the source's spelling
+    "AR": "Argentina",
+    "AU": "Australia",
+    "BH": "Bahrain",
+    "BR": "Brazil",
+    "CA": "Canada",
+    "CHINA": "China",
+    "CL": "Chile",
+    "CN": "China",
+    "CZ": "Czechia",
+    "DE": "Germany",
+    "FI": "Finland",
+    "FR": "France",
+    "GB": "United Kingdom",
+    "HR": "Croatia",
+    "IL": "Israel",
+    "IR": "Iran",
+    "IT": "Italy",
+    "JP": "Japan",
+    "KR": "Korea",
+    "NL": "Netherlands",
+    "NO": "Norway",
+    "NZ": "New Zealand",
+    "PT": "Portugal",
+    "SE": "Sweden",
+    "SG": "Singapore",
+    "TH": "Thailand",
+    "TR": "Turkey",
+    "UK": "United Kingdom",
+    "US": "United States",
+    "USA": "United States",
+}
+
+
+def count_countries(country) -> int:
+    """Number of countries and regions in a `country` column, each counted once however the sources spell it."""
+    return len({COUNTRY.get(c.upper(), c) for c in country.dropna()})
+
+
 def load():
     """The two record tables (stacked), members, deposits, papers and the BCC per-paper licences."""
     rows = pd.concat(
@@ -125,7 +164,7 @@ def numbers():
     n["tests_with_specimen_shape_share"] = round(float(reps.specimen_shape.notna().mean()), 4)
     n["rows_with_specimen_shape_share"] = round(float(valued.specimen_shape.notna().mean()), 4)
     n["tests_with_country_share"] = round(float(reps.country.notna().mean()), 6)
-    n["countries"] = int(reps.country.dropna().nunique())
+    n["countries"] = count_countries(reps.country)
     n["tests_with_curing_regime_share"] = round(float(reps.curing_regime.notna().mean()), 4)
     n["tests_with_mix_kg_share"] = round(float(1 - valued[valued.is_representative].flag_no_mix_kg.mean()), 6)
 

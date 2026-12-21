@@ -19,6 +19,8 @@ from matplotlib.patches import FancyBboxPatch, Polygon
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # run from a clone without installing
+from release_numbers import count_countries
+
 import concretebench as cb
 
 matplotlib.use("Agg")
@@ -123,7 +125,7 @@ def numbers():
         sources=int(r1.paper_level_source.nunique()),
         traced=int(r1.paper_id_cluster.notna().sum()),
         valued=len(reps),
-        countries=int(reps.country.dropna().nunique()),
+        countries=count_countries(reps.country),
     )
     n["copies"] = n["rows"] - n["tests"]
     rows_per_deposit = records.groupby("deposit_id").size()
@@ -479,7 +481,7 @@ def draw(theme, n, fam, tier, dep, cover, out):
     colw, x0s = 0.31, [0.0, 0.345, 0.69]
     for i, (label, share) in enumerate(cover):
         cx, cyy = x0s[i % 3], 0.52 if i < 3 else 0.10
-        extra = f"  ({n['countries']} countries)" if label == "country" else ""
+        extra = f" or region  ({n['countries']})" if label == "country" else ""
         ax.text(cx, cyy + 0.2, label + extra, color=t["fg"], fontsize=12, va="center")
         ax.text(
             cx + colw, cyy + 0.2, f"{share:.1%}", color=t["fg"], fontsize=12, fontweight="bold", va="center", ha="right"
