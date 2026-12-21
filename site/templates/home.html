@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% block main %}
+<section class="hero wrap">
+  <div>
+    <h1>{{ t.h1 }}</h1>
+    <p class="lead">{{ t.lead }}</p>
+    {{ m.code('<pre><code>pip install concretebench</code></pre>'|safe, 'pip install concretebench', ui) }}
+    <p class="actions"><a class="button" href="#get">{{ ui.get_data }}</a> <a href="{{ HF }}">Hugging Face</a> <a href="{{ KAGGLE }}">Kaggle</a> <a href="{{ REPO }}">GitHub</a></p>
+  </div>
+  <dl class="tag">
+    <div class="tag-head"><dt>{{ t.label_title }}</dt><dd><time datetime="{{ DATE }}">{{ DATE }}</time></dd></div>
+    {% for k, v in t.label %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}
+    <div><dt>DOI</dt><dd><a href="https://doi.org/{{ DOI }}">{{ DOI }}</a></dd></div>
+  </dl>
+</section>
+
+<section class="wrap cut">
+  <h2>{{ t.cut_title }}</h2>
+  <p>{{ t.cut }}</p>
+  <figure>
+    {{ cut_wide }}
+    {{ cut_tall }}
+    <figcaption>
+      <ul class="legend">{% for r in repositories %}<li><i class="dot {{ r.cls }}" aria-hidden="true"></i>{{ r.name }} <span class="num">{{ r.count }}</span></li>{% endfor %}</ul>
+      <a href="{{ root }}sources/">{{ t.cut_link }}</a>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="wrap" id="materials">
+  <h2>{{ t.materials_title }}</h2>
+  <p>{{ t.materials }}</p>
+  <table class="materials">
+    <thead><tr>{% for h in t.materials_head %}<th scope="col"{% if loop.index in (2, 3) %} class="r"{% endif %}>{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>
+    {% for x in materials %}
+    <tr><th scope="row"><a href="{{ root }}{{ x.slug }}/">{{ x.zh if lang == 'zh' else x.name }}</a></th><td class="r num big">{{ x.n.tests }}</td><td class="r num">{{ x.n.deposits }}</td>{{ m.bar(x.age) }}{{ m.bar(x.mix) }}</tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="note">{{ t.materials_note }}</p>
+</section>
+
+<section class="wrap">
+  <h2>{{ t.record_title }}</h2>
+  <dl class="record">{% for k, v in t.record %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+  <p><a href="{{ REPO }}/blob/main/docs/{{ 'SCHEMA_zh.md' if lang == 'zh' else 'SCHEMA.md' }}">{{ t.record_link }}</a></p>
+</section>
+
+<section class="wrap">
+  <h2>{{ t.load_title }}</h2>
+  <p>{{ t.load }}</p>
+  {{ m.code(quickstart.html, quickstart.plain, ui, 'Python') }}
+  <pre class="out" aria-label="{{ ui.output }}">{{ quickstart.output }}</pre>
+  <p><a href="{{ root }}usage/">{{ t.load_link }}</a></p>
+</section>
+
+<section class="wrap" id="get">
+  <h2>{{ t.places_title }}</h2>
+  <table class="get"><tbody>
+  {% for name, url, what in t.places %}<tr><th scope="row"><a href="{{ url }}">{{ name }}</a></th><td>{{ what }}</td></tr>{% endfor %}
+  </tbody></table>
+</section>
+
+<section class="wrap" id="cite">
+  <h2>{{ t.cite_title }}</h2>
+  {{ m.code(bibtex.html, bibtex.plain, ui, 'BibTeX') }}
+  <p>{{ t.cite }}</p>
+</section>
+{% endblock %}

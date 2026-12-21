@@ -14,7 +14,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/pyproject.toml)
 [![Independent tests: 69,255](https://img.shields.io/badge/independent%20tests-69%2C255-informational)](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/README.md#dataset-at-a-glance)
 
-[Quickstart](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/README.md#quickstart-load-the-data-in-python) · [At a glance](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/README.md#dataset-at-a-glance) · [Docs](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/README.md#documentation) · [FAQ](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/docs/FAQ.md) · [Citation](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/README.md#how-to-cite) · [中文](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/docs/README_zh.md)
+[Website](https://elwyn921.github.io/ConcreteBench/) · [Quickstart](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/README.md#quickstart-load-the-data-in-python) · [At a glance](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/README.md#dataset-at-a-glance) · [Docs](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/README.md#documentation) · [FAQ](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/docs/FAQ.md) · [Citation](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/README.md#how-to-cite) · [中文](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.1/docs/README_zh.md)
 
 </div>
 
@@ -76,8 +76,13 @@ in a clone the loader reads `data/` directly. Options, defaults and cache locati
 | Material families | normal, UHPC, geopolymer, recycled aggregate, mortar, fibre-reinforced, HPC, foamed, other |
 | Licence tiers | CC BY 4.0 or MIT: 74 deposits, 74,092 rows · CC BY-NC: 3, 12,535 · lineage only, no values: 4, 1,291 |
 
-Independent tests with values by material family (67,967 in all): normal 39,361 · UHPC 8,045 · geopolymer 6,473 ·
-recycled aggregate 6,015 · mortar 3,479 · fibre-reinforced 1,943 · HPC 1,020 · foamed 34 · other 1,597.
+Independent tests with values by material family (67,967 in all): [normal](https://elwyn921.github.io/ConcreteBench/normal-concrete-dataset/) 39,361 ·
+[UHPC](https://elwyn921.github.io/ConcreteBench/uhpc-dataset/) 8,045 ·
+[geopolymer](https://elwyn921.github.io/ConcreteBench/geopolymer-concrete-dataset/) 6,473 ·
+[recycled aggregate](https://elwyn921.github.io/ConcreteBench/recycled-aggregate-concrete-dataset/) 6,015 ·
+[mortar](https://elwyn921.github.io/ConcreteBench/mortar-3d-printed-concrete-dataset/) 3,479 ·
+[fibre-reinforced](https://elwyn921.github.io/ConcreteBench/fiber-reinforced-concrete-dataset/) 1,943 ·
+[HPC](https://elwyn921.github.io/ConcreteBench/self-compacting-concrete-dataset/) 1,020 · foamed 34 · other 1,597.
 
 ## Documentation
 

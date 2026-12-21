@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block main %}
+<article class="wrap doc">
+  <p class="crumb"><a href="{{ root }}{{ 'zh/' if lang == 'zh' else '' }}">ConcreteBench</a></p>
+  {{ body }}
+</article>
+{% endblock %}

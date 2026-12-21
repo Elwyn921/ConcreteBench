@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% block main %}
+<section class="wrap page-head">
+  <p class="crumb"><a href="{{ root }}">ConcreteBench</a></p>
+  <h1>{{ s.h1 }}</h1>
+  <p class="lead">{{ s.lead }}</p>
+</section>
+<section class="wrap">
+  {{ m.deposits(deposits, 'Records', root) }}
+  <p class="note">Records are counted before copies are linked. “Lineage only” means that ConcreteBench keeps the identifiers of the rows and not their values, because of the licence of the deposit. The full table, with checksums and attribution texts, is <a href="{{ REPO }}/blob/main/data/deposits.csv">deposits.csv</a>. <a href="{{ REPO }}/issues/new/choose">Suggest a dataset</a> that is missing here.</p>
+</section>
+{% endblock %}

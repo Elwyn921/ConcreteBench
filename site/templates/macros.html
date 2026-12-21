@@ -1,0 +1,21 @@
+{% macro code(html, plain, ui, label='') %}
+<div class="code">{% if label %}<span class="lang">{{ label }}</span>{% endif %}<button type="button" class="copy" data-copy="{{ plain }}" data-done="{{ ui.copied }}">{{ ui.copy_label }}</button>{{ html }}</div>
+{% endmacro %}
+
+{% macro bar(share) %}<td class="bar"><span class="track"><i style="width:{{ '%.1f' % (share * 100) }}%"></i></span><span class="num">{{ pct(share) }}</span></td>{% endmacro %}
+
+{% macro deposits(rows, count_head, root) %}
+<table class="deposits">
+<thead><tr><th scope="col">Dataset</th><th scope="col">Repository</th><th scope="col">Licence</th><th scope="col" class="r">{{ count_head }}</th></tr></thead>
+<tbody>
+{% for d in rows %}
+<tr{% if d.anchor %} id="{{ d.anchor }}"{% endif %}>
+<td><a href="{{ d.url }}">{{ d.title }}</a><span class="by">{{ d.creators }} ({{ d.year }})</span></td>
+<td><i class="dot {{ d.cls }}" aria-hidden="true"></i>{{ d.repository }}</td>
+<td>{{ d.licence }}</td>
+<td class="r num">{{ '{:,}'.format(d.count) }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endmacro %}

@@ -4,6 +4,12 @@
 
 Each record is one reported compressive strength: 13 mix components in kg/m³, age in days, strength in MPa, specimen and curing information, material family, provenance, lineage, quality flags and the licence tier of its source deposit. Material families: normal concrete, UHPC, geopolymer and alkali-activated concrete, recycled-aggregate concrete, mortar, fibre-reinforced concrete, high-performance concrete, foamed concrete; subfamilies include self-compacting and 3D-printed concrete. Copies of a test across deposits are linked, and grouping keys keep tests from one source on the same side of a train/test split.
 
+## Website
+
+- [ConcreteBench](https://elwyn921.github.io/ConcreteBench/): what the dataset holds, tests by material, code to load it; [中文](https://elwyn921.github.io/ConcreteBench/zh/)
+- [Sources](https://elwyn921.github.io/ConcreteBench/sources/): the 81 public deposits with authors, licence, size and link
+- By material: [normal concrete](https://elwyn921.github.io/ConcreteBench/normal-concrete-dataset/), [UHPC](https://elwyn921.github.io/ConcreteBench/uhpc-dataset/), [geopolymer and alkali-activated](https://elwyn921.github.io/ConcreteBench/geopolymer-concrete-dataset/), [recycled aggregate](https://elwyn921.github.io/ConcreteBench/recycled-aggregate-concrete-dataset/), [mortar and 3D-printed](https://elwyn921.github.io/ConcreteBench/mortar-3d-printed-concrete-dataset/), [fibre-reinforced](https://elwyn921.github.io/ConcreteBench/fiber-reinforced-concrete-dataset/), [self-compacting and high-performance](https://elwyn921.github.io/ConcreteBench/self-compacting-concrete-dataset/)
+
 ## Docs
 
 - [README](https://github.com/Elwyn921/ConcreteBench/blob/main/README.md): what the dataset is, quickstart, numbers at a glance, citation

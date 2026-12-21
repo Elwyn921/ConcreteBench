@@ -60,6 +60,7 @@ ruff check . && ruff format --check .        # the checks the workflow runs
 | [`docs/DATASHEET.md`](docs/DATASHEET.md) | motivation, composition, collection, uses, distribution, maintenance |
 | [`validation/`](validation/) | the evidence tables behind every quality statement |
 | [`scripts/`](scripts/) | `release_numbers.py` (every number in the documentation), `quickstart.py`, figure scripts |
+| [`site/`](site/) | the website: `python3 site/build.py` writes it to `site/dist` from `data/` and `docs/` |
 | [`build/`](build/) | the code that produced `data/` (a provenance record; its inputs are not distributed) |
 | [`tests/`](tests/) | tests of the release, the loader and the documentation links |
 | [`SHA256SUMS`](SHA256SUMS) | checksums of the files in `data/` |

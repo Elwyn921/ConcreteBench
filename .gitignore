@@ -15,6 +15,9 @@ __pycache__/
 /build/bdist.*/
 /dist/
 
+# The built website (site/build.py)
+/site/dist/
+
 # Virtual environments
 .venv/
 venv/
