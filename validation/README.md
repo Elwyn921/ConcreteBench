@@ -1,7 +1,7 @@
 # validation/: evidence tables
 
 Tables that back the statements in the [README](../README.md), the [datasheet](../docs/DATASHEET.md) and the
-[known issues](../docs/KNOWN_ISSUES.md) (release 1.0.1). Cluster ids and record ids are those of `data/`.
+[known issues](../docs/KNOWN_ISSUES.md) (release 1.0.2). Cluster ids and record ids are those of `data/`.
 
 Each table is one of two kinds:
 

@@ -1,6 +1,6 @@
 # Notes by deposit
 
-Facts about single deposits of release 1.0.1 that a user may need: which flag or correction concerns their rows, how
+Facts about single deposits of release 1.0.2 that a user may need: which flag or correction concerns their rows, how
 many rows, and what was seen in the released values or in the original files. Values are released as each source
 reports them, apart from the corrections of 1.0.0 listed here. What each flag marks and how to filter on it is in
 [KNOWN_ISSUES.md](KNOWN_ISSUES.md); column definitions are in [SCHEMA.md](SCHEMA.md). Deposits are named by their

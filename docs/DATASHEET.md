@@ -16,7 +16,7 @@ tags:
   - deduplication
 ---
 
-# Datasheet: ConcreteBench (release 1.0.1)
+# Datasheet: ConcreteBench (release 1.0.2)
 
 The YAML block above is the metadata a Hugging Face dataset card expects. Numbers below are printed by
 `python3 scripts/release_numbers.py`; column definitions are in [SCHEMA.md](SCHEMA.md).
@@ -101,7 +101,7 @@ The YAML block above is the metadata a Hugging Face dataset card expects. Number
 ## Distribution
 
 - **Where.** <https://github.com/Elwyn921/ConcreteBench>; files in `data/` with checksums in `SHA256SUMS`, tagged per
-  release (`v1.0.1`).
+  release (`v1.0.2`).
 - **Licence.** CC BY-NC 4.0 for the whole repository ([LICENSE.md](../LICENSE.md), legal code in
   [LICENSES/CC-BY-NC-4.0.txt](../LICENSES/CC-BY-NC-4.0.txt)). The underlying records keep the
   licences of their source deposits, recorded per row in `license_class`; users credit the original deposits

@@ -1,6 +1,6 @@
 # Known issues
 
-What a user of release 1.0.1 needs to know, with the columns that let you filter. Values are as reported, except ten
+What a user of release 1.0.2 needs to know, with the columns that let you filter. Values are as reported, except ten
 confirmed corrections of column-mapping errors (section 10); every issue below is marked by a flag or a lineage column.
 All counts are printed by `python3 scripts/release_numbers.py`. `concretebench.load_tests()` already drops the rows of
 section 1, the tests marked `flag_volume_impossible` or `flag_aggregate_packing` (section 9; together

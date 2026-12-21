@@ -3,6 +3,14 @@
 All notable changes to ConcreteBench are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and release numbers follow MAJOR.MINOR.PATCH.
 
+## [1.0.2] - 2026-12-21
+
+- The data files are byte-identical to 1.0.1 (`SHA256SUMS`).
+- The Zenodo record cites the 81 source deposits, 79 of them by DOI, so that citation indexes credit their authors.
+- The documentation counts 44 countries and regions, not 61: spellings and abbreviations of one name are counted once.
+- A website, <https://elwyn921.github.io/ConcreteBench/>: what the dataset holds by material and by source, the usage
+  guide and the FAQ. PyPI, the Hugging Face dataset and the Kaggle dataset are linked from the README.
+
 ## [1.0.1] - 2026-12-09
 
 - Identifiers: `record_id` is an opaque serial number (`R000001` … `R087918`); `dataset_origin` takes the values

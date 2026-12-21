@@ -11,7 +11,7 @@ source deposit and original file. It comes as Parquet and CSV tables with a smal
 
 ## How large is ConcreteBench?
 
-Release 1.0.1 has 87,918 records from 81 public deposits, forming 69,255 independent tests from at least 1,141
+Release 1.0.2 has 87,918 records from 81 public deposits, forming 69,255 independent tests from at least 1,141
 paper-level sources; 67,967 of the tests carry values. By material family: normal 39,361 · UHPC 8,045 · geopolymer
 6,473 · recycled aggregate 6,015 · mortar 3,479 · fibre-reinforced 1,943 · HPC 1,020 · foamed 34 · other 1,597.
 

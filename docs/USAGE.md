@@ -25,7 +25,7 @@ The loader looks for the release files in this order:
 2. the environment variable `CONCRETEBENCH_DATA`;
 3. the `data/` folder of the repository the package sits in (a clone, or an editable install);
 4. a per-user cache, filled on first use from the release tag on GitHub
-   (`https://raw.githubusercontent.com/Elwyn921/ConcreteBench/v1.0.1/data/<file>`).
+   (`https://raw.githubusercontent.com/Elwyn921/ConcreteBench/v1.0.2/data/<file>`).
 
 Only data files are downloaded, and only those a call needs: the two record tables (about 3 MB) for `load_tests` and
 `load_rows`, and a companion table when it is asked for. No code is downloaded: the fill rules used by
@@ -36,9 +36,9 @@ call fails.
 
 | System | Cache folder |
 |---|---|
-| macOS | `~/Library/Caches/concretebench/1.0.1` |
-| Linux | `$XDG_CACHE_HOME/concretebench/1.0.1` (default `~/.cache/concretebench/1.0.1`) |
-| Windows | `%LOCALAPPDATA%\concretebench\Cache\1.0.1` |
+| macOS | `~/Library/Caches/concretebench/1.0.2` |
+| Linux | `$XDG_CACHE_HOME/concretebench/1.0.2` (default `~/.cache/concretebench/1.0.2`) |
+| Windows | `%LOCALAPPDATA%\concretebench\Cache\1.0.2` |
 
 `CONCRETEBENCH_CACHE` sets another folder, and `cb.cache_dir()` shows the one in use. Offline, use a clone or pass
 `data=` with a folder holding the release files.
@@ -119,7 +119,7 @@ for train, test in GroupKFold(n_splits=5).split(tests, groups=tests["paper_level
     ...
 ```
 
-Compilations without row-level papers count as one source (`flag_unsplit_compilation`). 1.0.1 ships no official split;
+Compilations without row-level papers count as one source (`flag_unsplit_compilation`). 1.0.2 ships no official split;
 official splits and baseline models are planned for a later version.
 
 ## Without the package

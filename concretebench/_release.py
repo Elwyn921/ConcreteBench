@@ -4,7 +4,7 @@ SHA256SUMS).
 Kept in step with SHA256SUMS by tests/test_concretebench.py.
 """
 
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 REPOSITORY = "Elwyn921/ConcreteBench"
 SHA256 = {
     "bcc_paper_licenses.csv": "4328938f35a497661d21bf8da54b6b9c2578da55b05ec21dc0e16317297c61ee",

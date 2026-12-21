@@ -23,7 +23,7 @@ ConcreteBench 是最大、最全的公开混凝土配比与抗压强度数据集
 
 **直接用数据。** 一张单位统一的表（配比 kg/m³、龄期天、强度 MPa），可以按材料类型取用。→ [列说明](SCHEMA_zh.md)
 
-**评测模型。** `load_tests()` 直接给出独立试验，每个一行，已去掉带标记的行；另附分组键（`cb.GROUP_KEYS`），划分训练 / 测试集时可以让同一来源的试验落在同一侧。1.0.1 版提供的是这些分组键；官方划分和基线模型计划在后续版本加入。→ [不泄漏的划分](USAGE.md#splitting-without-leakage)
+**评测模型。** `load_tests()` 直接给出独立试验，每个一行，已去掉带标记的行；另附分组键（`cb.GROUP_KEYS`），划分训练 / 测试集时可以让同一来源的试验落在同一侧。1.0.2 版提供的是这些分组键；官方划分和基线模型计划在后续版本加入。→ [不泄漏的划分](USAGE.md#splitting-without-leakage)
 
 ## 快速上手：用 Python 加载数据
 
@@ -44,7 +44,7 @@ print(f"{len(tests):,} tests, {groups.nunique():,} source groups, {len(cb.cite(t
 61,790 tests, 1,129 source groups, 73 deposits to credit
 ```
 
-首次调用会从 `v1.0.1` 标签下载两张记录表（约 3 MB），校验 SHA-256 后缓存；在克隆的仓库里则直接读 `data/`。加载选项、默认值和缓存位置见 [USAGE.md](USAGE.md)（英文）。
+首次调用会从 `v1.0.2` 标签下载两张记录表（约 3 MB），校验 SHA-256 后缓存；在克隆的仓库里则直接读 `data/`。加载选项、默认值和缓存位置见 [USAGE.md](USAGE.md)（英文）。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/overview_dark.png">
@@ -61,7 +61,7 @@ print(f"{len(tests):,} tests, {groups.nunique():,} source groups, {len(cb.cite(t
 
 ## 数据集一览
 
-| | 1.0.1 版 |
+| | 1.0.2 版 |
 |---|---|
 | 记录 | 87,918 行，每行是一次报告的抗压强度 |
 | 独立试验 | 69,255 个；其余 18,663 行是关联到所属试验的副本 |
@@ -94,7 +94,7 @@ print(f"{len(tests):,} tests, {groups.nunique():,} source groups, {len(cb.cite(t
   author       = {Zhang, Yuyue},
   title        = {{ConcreteBench}: Public Concrete Compressive-Strength Records, De-duplicated and Traced to Their Sources},
   year         = {2026},
-  version      = {1.0.1},
+  version      = {1.0.2},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.24637120},
   howpublished = {\url{https://github.com/Elwyn921/ConcreteBench}},
@@ -103,7 +103,7 @@ print(f"{len(tests):,} tests, {groups.nunique():,} source groups, {len(cb.cite(t
 ```
 
 同时请署名所用行背后的原 deposit：`cb.cite(tests)` 返回它们的署名文本和许可。元数据见 [CITATION.cff](../CITATION.cff)。
-上面的 DOI 和顶部徽章始终指向最新版本；1.0.1 版的 DOI 是 [10.5281/zenodo.25025613](https://doi.org/10.5281/zenodo.25025613)，1.0.0 版的是 [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121)。
+上面的 DOI 和顶部徽章始终指向最新版本；此前的 1.0.1 版 DOI 是 [10.5281/zenodo.25025613](https://doi.org/10.5281/zenodo.25025613)，1.0.0 版的是 [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121)。
 
 ## 许可
 

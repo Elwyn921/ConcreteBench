@@ -30,7 +30,7 @@ counted once.
 family. → [Column reference](docs/SCHEMA.md)
 
 **Evaluate models.** `load_tests()` gives the independent tests directly, one row each with flagged rows dropped, plus
-grouping keys (`cb.GROUP_KEYS`) that keep tests from one source on the same side of a train/test split. Release 1.0.1
+grouping keys (`cb.GROUP_KEYS`) that keep tests from one source on the same side of a train/test split. Release 1.0.2
 provides these keys; official splits and baseline models are planned for a later version.
 → [Splitting without leakage](docs/USAGE.md#splitting-without-leakage)
 
@@ -53,7 +53,7 @@ print(f"{len(tests):,} tests, {groups.nunique():,} source groups, {len(cb.cite(t
 61,790 tests, 1,129 source groups, 73 deposits to credit
 ```
 
-The first call downloads the two record tables (about 3 MB) from the `v1.0.1` tag, checks their SHA-256 and caches them;
+The first call downloads the two record tables (about 3 MB) from the `v1.0.2` tag, checks their SHA-256 and caches them;
 in a clone the loader reads `data/` directly. Options, defaults and cache locations: [docs/USAGE.md](docs/USAGE.md).
 
 <picture>
@@ -71,7 +71,7 @@ in a clone the loader reads `data/` directly. Options, defaults and cache locati
 
 ## Dataset at a glance
 
-| | Release 1.0.1 |
+| | Release 1.0.2 |
 |---|---|
 | Records | 87,918 rows, each one reported compressive strength |
 | Independent tests | 69,255; the other 18,663 rows are linked copies |
@@ -108,7 +108,7 @@ Independent tests with values by material family (67,967 in all): [normal](https
   author       = {Zhang, Yuyue},
   title        = {{ConcreteBench}: Public Concrete Compressive-Strength Records, De-duplicated and Traced to Their Sources},
   year         = {2026},
-  version      = {1.0.1},
+  version      = {1.0.2},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.24637120},
   howpublished = {\url{https://github.com/Elwyn921/ConcreteBench}},
@@ -117,7 +117,7 @@ Independent tests with values by material family (67,967 in all): [normal](https
 ```
 
 Please also credit the deposits behind the rows you use: `cb.cite(tests)` returns their attribution texts and licences.
-Metadata: [CITATION.cff](CITATION.cff). The DOI above and the badge resolve to the latest release; release 1.0.1 is [10.5281/zenodo.25025613](https://doi.org/10.5281/zenodo.25025613), release 1.0.0 is [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121).
+Metadata: [CITATION.cff](CITATION.cff). The DOI above and the badge resolve to the latest release; of the earlier ones, 1.0.1 is [10.5281/zenodo.25025613](https://doi.org/10.5281/zenodo.25025613) and 1.0.0 is [10.5281/zenodo.24637121](https://doi.org/10.5281/zenodo.24637121).
 
 ## Licence
 

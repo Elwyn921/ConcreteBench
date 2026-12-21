@@ -11,7 +11,7 @@ abstract: >-
   aggregate, fibre-reinforced, geopolymer and alkali-activated concrete and mortar. Every record is traced to its
   public source deposit and original file and carries the licence tier of its source and quality flags, including
   plausibility marks validated against the original files.
-version: "1.0.1"
+version: "1.0.2"
 doi: 10.5281/zenodo.24637120
 identifiers:
   - type: doi
@@ -23,7 +23,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24637121
     description: Version 1.0.0
-date-released: "2026-12-09"
+date-released: "2026-12-21"
 repository-code: "https://github.com/Elwyn921/ConcreteBench"
 url: "https://github.com/Elwyn921/ConcreteBench"
 authors:

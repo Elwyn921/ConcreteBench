@@ -1,6 +1,6 @@
 # Column reference
 
-Reference for every column of the files in `data/` (release 1.0.1). This English version is authoritative; a Chinese
+Reference for every column of the files in `data/` (release 1.0.2). This English version is authoritative; a Chinese
 version is in [SCHEMA_zh.md](SCHEMA_zh.md). Every column of `records_*` is listed here (a test checks it).
 
 **One row = one reported strength value**: one mix × one age × one reported compressive strength. For specimen- or

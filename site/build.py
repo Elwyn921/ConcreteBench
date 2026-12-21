@@ -46,7 +46,7 @@ PYPI = "https://pypi.org/project/concretebench/"
 DOI = "10.5281/zenodo.24637120"
 EMAIL = "zhan6013@purdue.edu"
 VERSION = cb._release.VERSION
-DATE = "2026-12-09"  # of the release
+DATE = "2026-12-21"  # of the release
 GOOGLE_META = "CYCAGzStm0yna2jbgOBWIA3FAzJ3wno1UC9sC_t7RjQ"  # Search Console, the owner's account
 
 REPOSITORIES = [  # name in deposits.csv, name shown, CSS class

@@ -1,6 +1,6 @@
 # ConcreteBench
 
-> ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength, built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests, each record traced to its public source deposit and original file. Release 1.0.1, CC BY-NC 4.0, with the Python loader `concretebench` (`pip install concretebench`).
+> ConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength, built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests, each record traced to its public source deposit and original file. Release 1.0.2, CC BY-NC 4.0, with the Python loader `concretebench` (`pip install concretebench`).
 
 Each record is one reported compressive strength: 13 mix components in kg/m³, age in days, strength in MPa, specimen and curing information, material family, provenance, lineage, quality flags and the licence tier of its source deposit. Material families: normal concrete, UHPC, geopolymer and alkali-activated concrete, recycled-aggregate concrete, mortar, fibre-reinforced concrete, high-performance concrete, foamed concrete; subfamilies include self-compacting and 3D-printed concrete. Copies of a test across deposits are linked, and grouping keys keep tests from one source on the same side of a train/test split.
 
