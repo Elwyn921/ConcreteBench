@@ -296,20 +296,27 @@ def variables():
     return out
 
 
-def dataset(name, description, url, keywords, **more):
+def dataset_ref(name, description, url):
+    """A dataset as hasPart and isPartOf name it. Google reads it as a dataset of its own, so an @id is not enough."""
     return {
         "@type": "Dataset",
         "@id": f"{url}#dataset",
         "name": name,
         "description": description,
         "url": url,
+        "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "creator": PERSON,
+    }
+
+
+def dataset(name, description, url, keywords, **more):
+    return {
+        **dataset_ref(name, description, url),
         "version": VERSION,
         "datePublished": "2026-11-28",
         "dateModified": DATE,
-        "license": "https://creativecommons.org/licenses/by-nc/4.0/",
         "isAccessibleForFree": True,
         "keywords": keywords,
-        "creator": PERSON,
         "variableMeasured": variables(),
         "distribution": [
             {"@type": "DataDownload", "name": f, "encodingFormat": kind, "contentUrl": RAW + f} for f, kind in FILES
@@ -542,11 +549,14 @@ def main():
     keywords += ["recycled aggregate concrete", "self-compacting concrete", "mortar", "open data"]
 
     # home, English and Chinese
+    name = "ConcreteBench: the largest open concrete compressive strength dataset"
+    whole = dataset_ref(name, fill(content.HOME["en"], n)["lead"], SITE)
+    parts = [dataset_ref(f"{m['h1']} (ConcreteBench)", m["lead"], f"{SITE}{m['slug']}/") for m in materials]
     for lang, path in (("en", ""), ("zh", "zh/")):
         t = fill(content.HOME[lang], n)
         root, unit = "../" * path.count("/") or "./", content.UI[lang]["records"]
         about = dataset(
-            "ConcreteBench: the largest open concrete compressive strength dataset",
+            whole["name"],
             t["lead"],
             SITE,
             keywords,
@@ -554,7 +564,7 @@ def main():
             identifier=f"https://doi.org/{DOI}",
             sameAs=[f"https://doi.org/{DOI}", REPO, HF, KAGGLE, MODELSCOPE, PYPI],
             isBasedOn=[d["doi"] for d in entries],
-            hasPart=[{"@id": f"{SITE}{m['slug']}/#dataset"} for m in materials],
+            hasPart=parts,
         )
         website = {"@type": "WebSite", "name": "ConcreteBench", "url": SITE, "inLanguage": ["en", "zh-CN"]}
         site.write(
@@ -582,7 +592,7 @@ def main():
             m["lead"],
             SITE + path,
             [*m["keywords"], "compressive strength", "dataset", "machine learning"],
-            isPartOf={"@type": "Dataset", "@id": f"{SITE}#dataset", "name": "ConcreteBench", "url": SITE},
+            isPartOf=whole,
             isBasedOn=[d["doi"] for d in m["deposits"]],
         )
         jsonld = graph(part, breadcrumbs((m["h1"], path)))
