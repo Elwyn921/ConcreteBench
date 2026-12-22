@@ -16,7 +16,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](../pyproject.toml)
 [![Independent tests: 69,255](https://img.shields.io/badge/independent%20tests-69%2C255-informational)](#数据集一览)
 
-[网站](https://elwyn921.github.io/ConcreteBench/zh/) · [在线查询](https://elwyn921.github.io/ConcreteBench/zh/search/) · [快速上手](#快速上手用-python-加载数据) · [一览](#数据集一览) · [文档](#文档) · [常见问题](FAQ_zh.md) · [引用](#如何引用) · [English](../README.md)
+[网站](https://concretedataset.org/zh/) · [在线查询](https://concretedataset.org/zh/search/) · [快速上手](#快速上手用-python-加载数据) · [一览](#数据集一览) · [文档](#文档) · [常见问题](FAQ_zh.md) · [引用](#如何引用) · [English](../README.md)
 
 </div>
 

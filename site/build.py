@@ -1,4 +1,4 @@
-"""Build the ConcreteBench website (https://elwyn921.github.io/ConcreteBench/) into site/dist.
+"""Build the ConcreteBench website (https://concretedataset.org/) into site/dist.
 
     pip install pandas pyarrow jinja2 markdown-it-py pygments
     python3 site/build.py
@@ -38,7 +38,7 @@ from release_numbers import count_countries  # noqa: E402
 
 import concretebench as cb  # noqa: E402
 
-SITE = "https://elwyn921.github.io/ConcreteBench/"
+SITE = "https://concretedataset.org/"
 REPO = f"https://github.com/{cb._release.REPOSITORY}"
 RAW = f"https://raw.githubusercontent.com/{cb._release.REPOSITORY}/v{cb._release.VERSION}/data/"
 HF = "https://huggingface.co/datasets/EWAN921/ConcreteBench"
@@ -582,7 +582,13 @@ def main():
             hasPart=parts,
             image=f"{SITE}concrete-dataset.jpg",
         )
-        website = {"@type": "WebSite", "name": "ConcreteBench", "url": SITE, "inLanguage": ["en", "zh-CN"]}
+        website = {
+            "@type": "WebSite",
+            "name": "ConcreteBench",
+            "alternateName": SITE.split("/")[2],  # what a search engine may show if it does not take the name
+            "url": SITE,
+            "inLanguage": ["en", "zh-CN"],
+        }
         site.write(
             "home.html",
             path,
@@ -689,6 +695,7 @@ def main():
     urlset = '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
     sitemap = f'<?xml version="1.0" encoding="UTF-8"?>\n{urlset}\n{urls}</urlset>\n'
     (DIST / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
     check_links()
     print(f"built {len(site.paths)} pages in {DIST.relative_to(ROOT)}")
 

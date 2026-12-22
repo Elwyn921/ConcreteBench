@@ -1,4 +1,4 @@
-# Builds the website from data/, docs/ and site/ and deploys it to https://elwyn921.github.io/ConcreteBench/.
+# Builds the website from data/, docs/ and site/ and deploys it to https://concretedataset.org/.
 # Settings > Pages > Source: GitHub Actions.
 name: pages
 

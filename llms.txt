@@ -6,23 +6,23 @@ Each record is one reported compressive strength: 13 mix components in kg/m³, a
 
 ## Website
 
-- [ConcreteBench](https://elwyn921.github.io/ConcreteBench/): what the dataset holds, tests by material, code to load it; [中文](https://elwyn921.github.io/ConcreteBench/zh/)
-- [Search](https://elwyn921.github.io/ConcreteBench/search/): list the tests by material, age and strength, with the mix and the source of each, and download them as CSV; [中文](https://elwyn921.github.io/ConcreteBench/zh/search/)
-- [Sources](https://elwyn921.github.io/ConcreteBench/sources/): the 81 public deposits with authors, licence, size and link
-- By material: [normal concrete](https://elwyn921.github.io/ConcreteBench/normal-concrete-dataset/), [UHPC](https://elwyn921.github.io/ConcreteBench/uhpc-dataset/), [geopolymer and alkali-activated](https://elwyn921.github.io/ConcreteBench/geopolymer-concrete-dataset/), [recycled aggregate](https://elwyn921.github.io/ConcreteBench/recycled-aggregate-concrete-dataset/), [mortar and 3D-printed](https://elwyn921.github.io/ConcreteBench/mortar-3d-printed-concrete-dataset/), [fibre-reinforced](https://elwyn921.github.io/ConcreteBench/fiber-reinforced-concrete-dataset/), [self-compacting and high-performance](https://elwyn921.github.io/ConcreteBench/self-compacting-concrete-dataset/)
+- [ConcreteBench](https://concretedataset.org/): what the dataset holds, tests by material, code to load it; [中文](https://concretedataset.org/zh/)
+- [Search](https://concretedataset.org/search/): list the tests by material, age and strength, with the mix and the source of each, and download them as CSV; [中文](https://concretedataset.org/zh/search/)
+- [Sources](https://concretedataset.org/sources/): the 81 public deposits with authors, licence, size and link
+- By material: [normal concrete](https://concretedataset.org/normal-concrete-dataset/), [UHPC](https://concretedataset.org/uhpc-dataset/), [geopolymer and alkali-activated](https://concretedataset.org/geopolymer-concrete-dataset/), [recycled aggregate](https://concretedataset.org/recycled-aggregate-concrete-dataset/), [mortar and 3D-printed](https://concretedataset.org/mortar-3d-printed-concrete-dataset/), [fibre-reinforced](https://concretedataset.org/fiber-reinforced-concrete-dataset/), [self-compacting and high-performance](https://concretedataset.org/self-compacting-concrete-dataset/)
 
 ## Docs
 
 - [README](https://github.com/Elwyn921/ConcreteBench/blob/main/README.md): what the dataset is, quickstart, numbers at a glance, citation
-- [Usage](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/USAGE.md): installing, where the data come from, loader functions and defaults, splitting without leakage
-- [FAQ](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/FAQ.md): what ConcreteBench is, its size, uses, loading in Python, licence, offline use
+- [Usage](https://concretedataset.org/usage/): installing, where the data come from, loader functions and defaults, splitting without leakage
+- [FAQ](https://concretedataset.org/faq/): what ConcreteBench is, its size, uses, loading in Python, licence, offline use
 - [Column reference](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/SCHEMA.md): every column and flag of the data files, and the plausibility marks
 - [Known issues](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/KNOWN_ISSUES.md): what each quality flag marks, how many rows it concerns and how to filter on it
 - [Provenance](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/PROVENANCE.md): tracing a record to its source deposit and file, how copies of a test are linked
 - [Licensing](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/LICENSING.md): licence tiers, commercial use, attribution
 - [Datasheet](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/DATASHEET.md): motivation, composition, collection, uses, distribution, maintenance
 - [Validation](https://github.com/Elwyn921/ConcreteBench/blob/main/validation/README.md): evidence tables for the de-duplication and the quality marks
-- [Chinese README](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/README_zh.md): 中文说明, with the Chinese [column reference](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/SCHEMA_zh.md) and [FAQ](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/FAQ_zh.md)
+- [Chinese README](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/README_zh.md): 中文说明, with the Chinese [column reference](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/SCHEMA_zh.md) and [FAQ](https://concretedataset.org/zh/faq/)
 - [Changelog](https://github.com/Elwyn921/ConcreteBench/blob/main/CHANGELOG.md): changes by release
 - [Citation metadata](https://github.com/Elwyn921/ConcreteBench/blob/main/CITATION.cff): how to cite (DOI 10.5281/zenodo.24637120)
 
