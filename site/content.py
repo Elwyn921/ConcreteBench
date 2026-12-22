@@ -2,13 +2,24 @@
 
 HOME = {
     "en": {
-        "title": "Largest open concrete compressive strength dataset | ConcreteBench",
+        "title": "Largest open concrete dataset: {rows} strength records | ConcreteBench",
         "description": (
-            "The largest open concrete dataset: {rows} compressive strength and mix design records from {deposits} "
-            "public deposits, {tests} independent tests. CSV, Parquet, Python."
+            "Look up concrete mixes by material, age and strength in your browser or in Python. Normal, UHPC, "
+            "geopolymer, recycled and 3D-printed. Free for research."
         ),
         "h1": "The largest open concrete dataset",
+        "h1_count": "{rows} strength records",
         "lead": (
+            "ConcreteBench is the largest open dataset of concrete compressive strength and mix design. Search it here "
+            "by material, age and strength, download what you need as CSV, or load it in Python. The {rows} records "
+            "come from {deposits} public deposits. Copies of the same test are linked, which leaves {tests} "
+            "independent tests, and every record leads back to the deposit and file it came from."
+        ),
+        "picture": (
+            "A cut concrete cube. Each of its {deposits} coloured stones is one public dataset, and its size is the "
+            "number of records."
+        ),
+        "summary": (
             "ConcreteBench is the largest open dataset of concrete compressive strength and mix design: {rows} records "
             "from {deposits} public deposits in one table, with mix proportions in kg/m³, age in days and strength in "
             "MPa. Copies of the same test are linked, which leaves {tests} independent tests, and every record leads "
@@ -94,13 +105,20 @@ HOME = {
         ),
     },
     "zh": {
-        "title": "最大的公开混凝土抗压强度数据集（含配合比） | ConcreteBench",
+        "title": "最大的公开混凝土数据集：{rows} 条强度记录 | ConcreteBench",
         "description": (
-            "最大的公开混凝土数据集：来自 {deposits} 个公开数据库的 {rows} 条抗压强度与配合比记录，"
-            "去重后为 {tests} 个独立试验。CSV、Parquet 格式，附 Python 加载包，可直接用于机器学习。"
+            "在线按材料、龄期、强度查混凝土配合比，也可以下载 CSV 或用 Python 加载。普通混凝土、UHPC、地聚物、"
+            "再生骨料、3D 打印都有，每条记录都能查到出处，科研免费用。"
         ),
         "h1": "最大的公开混凝土数据集",
+        "h1_count": "{rows} 条强度记录",
         "lead": (
+            "ConcreteBench 是最大的公开混凝土抗压强度与配合比数据集。可以直接在这里按材料、龄期和强度查，下载成 CSV，"
+            "或者用 Python 加载。{rows} 条记录来自 {deposits} 个公开 deposit；同一次试验的副本已经关联起来，"
+            "去重后是 {tests} 个独立试验，每条记录都能追到来源 deposit 和原始文件。"
+        ),
+        "picture": "切开的混凝土立方体：{deposits} 颗彩色石子各代表一个公开数据集，大小按记录数。",
+        "summary": (
             "ConcreteBench 是最大的公开混凝土抗压强度与配合比数据集：把 {deposits} 个公开 deposit 里的 {rows} 条记录"
             "放进一张表，配合比 kg/m³、龄期（天）、强度 MPa。同一次试验的副本已经关联起来，"
             "去重后是 {tests} 个独立试验；每条记录都能追到它的来源 deposit 和原始文件。"
@@ -211,8 +229,8 @@ MATERIALS = [
         "zh": "普通混凝土",
         "where": 'tests["material_family"] == "normal"',
         "var": "normal",
-        "title": "Concrete mix design dataset: {tests} tests | ConcreteBench",
-        "h1": "Normal concrete mix design dataset",
+        "title": "Normal concrete mix design dataset: {tests} strength tests | ConcreteBench",
+        "dataset": "Normal concrete mix design dataset",
         "what": "normal concrete, with and without supplementary cementitious materials",
         "short": "normal concrete",
         "about": (
@@ -234,8 +252,8 @@ MATERIALS = [
         "zh": "超高性能混凝土（UHPC）",
         "where": 'tests["material_family"] == "UHPC"',
         "var": "uhpc",
-        "title": "UHPC compressive strength dataset: {tests} tests | ConcreteBench",
-        "h1": "UHPC compressive strength dataset",
+        "title": "UHPC dataset: {tests} compressive strength tests | ConcreteBench",
+        "dataset": "UHPC compressive strength dataset",
         "what": "ultra-high-performance concrete (UHPC)",
         "short": "ultra-high-performance concrete (UHPC)",
         "about": (
@@ -253,7 +271,7 @@ MATERIALS = [
         "where": 'tests["material_family"] == "geopolymer"',
         "var": "geopolymer",
         "title": "Geopolymer concrete dataset: {tests} strength tests | ConcreteBench",
-        "h1": "Geopolymer and alkali-activated concrete dataset",
+        "dataset": "Geopolymer and alkali-activated concrete dataset",
         "what": "geopolymer and alkali-activated concrete",
         "short": "geopolymer and alkali-activated concrete",
         "about": (
@@ -270,8 +288,8 @@ MATERIALS = [
         "zh": "再生骨料混凝土",
         "where": 'tests["material_family"] == "recycled"',
         "var": "recycled",
-        "title": "Recycled aggregate concrete dataset: {tests} tests | ConcreteBench",
-        "h1": "Recycled aggregate concrete dataset",
+        "title": "Recycled aggregate concrete dataset: {tests} strength tests | ConcreteBench",
+        "dataset": "Recycled aggregate concrete dataset",
         "what": "concrete with recycled aggregate or waste materials",
         "short": "recycled aggregate concrete",
         "about": (
@@ -289,7 +307,7 @@ MATERIALS = [
         "where": 'tests["material_family"] == "mortar"',
         "var": "mortar",
         "title": "Mortar and 3D-printed concrete dataset: {tests} tests | ConcreteBench",
-        "h1": "Mortar and 3D-printed concrete dataset",
+        "dataset": "Mortar and 3D-printed concrete dataset",
         "what": "mortar and 3D-printed concrete",
         "short": "mortar and 3D-printed concrete",
         "about": (
@@ -306,8 +324,8 @@ MATERIALS = [
         "zh": "纤维混凝土",
         "where": 'tests["material_family"] == "fiber"',
         "var": "fibre",
-        "title": "Fiber-reinforced concrete dataset: {tests} tests | ConcreteBench",
-        "h1": "Fibre-reinforced concrete dataset",
+        "title": "Fiber-reinforced concrete dataset: {tests} strength tests | ConcreteBench",
+        "dataset": "Fibre-reinforced concrete dataset",
         "what": "fibre-reinforced (fiber-reinforced) concrete",
         "short": "fiber-reinforced concrete",
         "about": (
@@ -326,8 +344,8 @@ MATERIALS = [
             '(tests["material_family"] == "HPC") | tests["material_subfamily"].isin(["SCC", "SCC_high_strength"])'
         ),
         "var": "scc_hpc",
-        "title": "Self-compacting concrete dataset: {tests} tests | ConcreteBench",
-        "h1": "Self-compacting and high-performance concrete dataset",
+        "title": "Self-compacting concrete dataset: {tests} SCC and HPC tests | ConcreteBench",
+        "dataset": "Self-compacting and high-performance concrete dataset",
         "what": "self-compacting concrete (SCC) and high-performance concrete (HPC)",
         "short": "self-compacting and high-performance concrete",
         "about": (
@@ -341,10 +359,19 @@ MATERIALS = [
 
 MATERIAL_PAGE = {
     "description": (
-        "{tests} compressive strength tests of {short} from {deposits} public deposits: mix in kg/m³, age, source. "
-        "CSV, Parquet, Python loader."
+        "Filter tests of {short} by age and strength, see the source and reported mix of each, and download them as "
+        "CSV. Free for research."
     ),
     "lead": (
+        "{tests} independent compressive-strength tests of {what}, from {deposits} public deposits and at least "
+        "{papers} papers or datasets. Filter them by age and strength, see the mix in kg/m³ where the source reports "
+        "it, and download your selection as CSV."
+    ),
+    "picture": (
+        "A cut concrete cube in which every stone is a public dataset. The {deposits} coloured ones have tests of "
+        "{short}."
+    ),
+    "summary": (
         "{tests} independent compressive-strength tests of {what}, collected from {deposits} public deposits and at "
         "least {papers} papers or datasets. Mix proportions in kg/m³, age in days, strength in MPa, one row per test."
     ),
@@ -408,13 +435,13 @@ SEARCH = {
         "path": "search/",
         "title": "Search concrete mixes by strength, age and material | ConcreteBench",
         "description": (
-            "Search {default} concrete strength tests by material, age and strength. See the mix in kg/m³ and the "
-            "source of each test, and download the selection as CSV."
+            "Pick a material, an age and a strength range to see the matching concrete tests, with source and "
+            "reported mix in kg/m³. Download them as CSV."
         ),
         "h1": "Search concrete mixes by strength, age and material",
         "lead": (
-            "Choose a material, an age and a strength range to list the matching tests, each with its mix in kg/m³ "
-            "and the public dataset it came from. The selection downloads as a CSV file."
+            "Choose a material, an age and a strength range to list the matching tests, each with the public dataset "
+            "it came from and, where the source reports it, its mix in kg/m³. The selection downloads as a CSV file."
         ),
         "material": "Material",
         "any": "Any material",

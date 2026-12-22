@@ -5,6 +5,7 @@
   <p class="crumb"><a href="{{ root }}">ConcreteBench</a> / <a href="{{ root }}#materials">{{ ui.materials }}</a></p>
   <h1>{{ x.h1 }}</h1>
   <p class="lead">{{ x.lead }}</p>
+  <p class="actions"><a class="button" href="{{ root }}search/?material={{ x.search }}">Search {{ 'the self-compacting tests' if x.search == 'scc' else 'these tests' }}</a> <a class="button plain" href="{{ root }}#get">Get the data</a></p>
 </section>
 
 <section class="wrap split">
@@ -13,21 +14,23 @@
     {{ m.code(x.code.html, x.code.plain, ui, 'Python') }}
     <pre class="out" aria-label="{{ ui.output }}">{{ x.code.output }}</pre>
     <p class="note">By default <code>load_tests()</code> leaves out rows with certain quality flags{% if x.n.default == x.n.tests %}. None of these tests has one, so it returns them all.{% else %}, so it returns {{ x.n.default }} of the {{ x.n.tests }} tests.{% endif %} <a href="{{ root }}usage/#defaults-and-why">{% if x.n.default == x.n.tests %}What the defaults do{% else %}How to keep them all{% endif %}</a>.</p>
-    <p><a href="{{ root }}search/?material={{ x.search }}">Search {{ 'the self-compacting tests' if x.search == 'scc' else 'these tests' }} by age and strength</a> in the browser.</p>
     <h2>About these tests</h2>
     <p>{{ x.about }}</p>
     <p>An empty cell means that the source does not report the value. It does not mean zero.</p>
   </div>
-  <dl class="tag">
-    <div class="tag-head"><dt>{{ x.name }}</dt><dd>{{ VERSION }}</dd></div>
-    <div><dt>Independent tests</dt><dd>{{ x.n.tests }}</dd></div>
-    <div><dt>Records, copies included</dt><dd>{{ x.n.rows }}</dd></div>
-    <div><dt>Public deposits</dt><dd>{{ x.n.deposits }}</dd></div>
-    <div><dt>Paper-level sources</dt><dd>at least {{ x.n.papers }}</dd></div>
-    <div><dt>Files</dt><dd>Parquet and CSV</dd></div>
-    <div><dt>Licence</dt><dd>CC BY-NC 4.0</dd></div>
-    <div><dt>Download</dt><dd><a href="{{ REPO }}/tree/main/data">GitHub</a>, <a href="{{ HF }}">Hugging Face</a>, <a href="{{ KAGGLE }}">Kaggle</a></dd></div>
-  </dl>
+  <div class="side">
+    <img src="{{ root }}{{ x.slug }}.jpg" width="1280" height="670" alt="{{ x.picture }}">
+    <dl class="tag">
+      <div class="tag-head"><dt>{{ x.name }}</dt><dd>{{ VERSION }}</dd></div>
+      <div><dt>Independent tests</dt><dd>{{ x.n.tests }}</dd></div>
+      <div><dt>Records, copies included</dt><dd>{{ x.n.rows }}</dd></div>
+      <div><dt>Public deposits</dt><dd>{{ x.n.deposits }}</dd></div>
+      <div><dt>Paper-level sources</dt><dd>at least {{ x.n.papers }}</dd></div>
+      <div><dt>Files</dt><dd>Parquet and CSV</dd></div>
+      <div><dt>Licence</dt><dd>CC BY-NC 4.0</dd></div>
+      <div><dt>Download</dt><dd><a href="{{ REPO }}/tree/main/data">GitHub</a>, <a href="{{ HF }}">Hugging Face</a>, <a href="{{ KAGGLE }}">Kaggle</a></dd></div>
+    </dl>
+  </div>
 </section>
 
 <section class="wrap">

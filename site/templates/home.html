@@ -3,16 +3,19 @@
 {% block main %}
 <section class="hero wrap">
   <div>
-    <h1>{{ t.h1 }}</h1>
+    <h1>{{ t.h1 }}{{ '：' if lang == 'zh' else ':' }} <span class="count">{{ t.h1_count }}</span></h1>
     <p class="lead">{{ t.lead }}</p>
     {{ m.code('<pre><code>pip install concretebench</code></pre>'|safe, 'pip install concretebench', ui) }}
     <p class="actions"><a class="button" href="{{ root }}{{ 'zh/' if lang == 'zh' else '' }}search/">{{ ui.search_tests }}</a> <a class="button plain" href="#get">{{ ui.get_data }}</a> {% if lang == 'zh' %}<a href="{{ MODELSCOPE }}">魔搭</a> {% endif %}<a href="{{ HF }}">Hugging Face</a> <a href="{{ KAGGLE }}">Kaggle</a> <a href="{{ REPO }}">GitHub</a></p>
   </div>
-  <dl class="tag">
-    <div class="tag-head"><dt>{{ t.label_title }}</dt><dd><time datetime="{{ DATE }}">{{ DATE }}</time></dd></div>
-    {% for k, v in t.label %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}
-    <div><dt>DOI</dt><dd><a href="https://doi.org/{{ DOI }}">{{ DOI }}</a></dd></div>
-  </dl>
+  <div class="side">
+    <img src="{{ root }}concrete-dataset.jpg" width="1280" height="670" alt="{{ t.picture }}">
+    <dl class="tag">
+      <div class="tag-head"><dt>{{ t.label_title }}</dt><dd><time datetime="{{ DATE }}">{{ DATE }}</time></dd></div>
+      {% for k, v in t.label %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}
+      <div><dt>DOI</dt><dd><a href="https://doi.org/{{ DOI }}">{{ DOI }}</a></dd></div>
+    </dl>
+  </div>
 </section>
 
 <section class="wrap cut">

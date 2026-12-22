@@ -6,13 +6,17 @@
 <title>{{ page.title }}</title>
 <meta name="description" content="{{ page.description }}">
 {% if page.path != '404.html' %}
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="{{ SITE }}{{ page.path }}">
 {% endif %}
 {% for code, path in page.alternates %}
 <link rel="alternate" hreflang="{{ code }}" href="{{ SITE }}{{ path }}">
 {% endfor %}
 <link rel="alternate" type="text/plain" href="{{ SITE }}llms.txt" title="llms.txt">
+<link rel="icon" href="{{ root }}favicon.ico" sizes="48x48">
 <link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ root }}icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{{ root }}icon-192.png">
 <link rel="stylesheet" href="{{ root }}style.css">
 <meta name="google-site-verification" content="{{ GOOGLE_META }}">
 <meta name="msvalidate.01" content="{{ BING_META }}">
@@ -25,10 +29,10 @@
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.description }}">
 <meta property="og:url" content="{{ SITE }}{{ page.path }}">
-<meta property="og:image" content="{{ SITE }}og.png">
+<meta property="og:image" content="{{ SITE }}{{ page.image }}.jpg">
 <meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="ConcreteBench: the largest open concrete dataset, mix designs and compressive strengths">
+<meta property="og:image:height" content="670">
+<meta property="og:image:alt" content="A cut concrete cube in which every stone is one public dataset">
 <meta name="twitter:card" content="summary_large_image">
 {% if page.jsonld %}
 <script type="application/ld+json">{{ page.jsonld }}</script>
@@ -39,7 +43,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="{{ root }}{{ 'zh/' if lang == 'zh' else '' }}">
-      <svg viewBox="50 24 84 96" width="26" height="30" aria-hidden="true">{{ cube }}</svg>
+      <img src="{{ root }}favicon.svg" width="30" height="30" alt="">
       <span>Concrete<b>Bench</b></span>
     </a>
     <nav aria-label="{{ 'Main' if lang == 'en' else '主导航' }}">

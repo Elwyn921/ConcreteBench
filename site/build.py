@@ -325,6 +325,13 @@ def dataset(name, description, url, keywords, **more):
     }
 
 
+def webpage(path, name, image, main):
+    """The page, to say which picture stands for it in search results."""
+    picture = {"@type": "ImageObject", "url": f"{SITE}{image}.jpg", "width": 1280, "height": 670}
+    page = {"@type": "WebPage", "@id": SITE + path, "url": SITE + path, "name": name}
+    return {**page, "primaryImageOfPage": picture, "mainEntity": {"@id": main["@id"]}}
+
+
 def graph(*nodes):
     text = json.dumps({"@context": "https://schema.org", "@graph": list(nodes)}, ensure_ascii=False)
     return Markup(text.replace("<", "\\u003c"))
@@ -390,13 +397,13 @@ def material(spec, rows, reps, default, by_id):
         f'print(f"{{len({spec["var"]}):,}} tests from {{{spec["var"]}.deposit_id.nunique()}} deposits")'
     )
     fields = [{"column": c, "name": name, "share": float(tests[c].notna().mean())} for c, name in content.FIELDS]
-    texts = {k: fill(spec[k], n) for k in ("title", "h1", "about", "name", "zh")}
+    texts = {k: fill(spec[k], n) for k in ("title", "dataset", "about", "name", "zh")}
     return {
         **spec,
         **texts,
+        **fill(content.MATERIAL_PAGE, n),
+        "h1": texts["title"].partition(" | ")[0],  # a search engine takes the one or the other as its title
         "n": n,
-        "lead": fill(content.MATERIAL_PAGE["lead"], n),
-        "description": fill(content.MATERIAL_PAGE["description"], n),
         "age": float(tests.age_d.notna().mean()),
         "mix": float(1 - tests.flag_no_mix_kg.mean()),
         "code": {"html": code(source, "python"), "plain": source, "output": run(source)},
@@ -452,8 +459,6 @@ class Site:
             lstrip_blocks=True,
             undefined=StrictUndefined,
         )
-        svg = (ROOT / "docs" / "figures" / "banner_light.svg").read_text(encoding="utf-8")
-        cube = Markup("".join(re.findall(r"<(?:polygon|circle)[^>]*/>", svg)))
         env.globals.update(
             SITE=SITE,
             REPO=REPO,
@@ -467,12 +472,23 @@ class Site:
             DATE=DATE,
             GOOGLE_META=GOOGLE_META,
             BING_META=BING_META,
-            cube=cube,
             pct=pct,
         )
-        self.env, self.cube, self.paths = env, cube, []
+        self.env, self.paths = env, []
 
-    def write(self, template, path, title, description, jsonld=None, lang="en", alternates=(), other=None, **context):
+    def write(
+        self,
+        template,
+        path,
+        title,
+        description,
+        jsonld=None,
+        lang="en",
+        alternates=(),
+        other=None,
+        image=None,
+        **context,
+    ):
         root = "../" * path.count("/") or "./"
         if path == "404.html":
             root = SITE  # served at any depth
@@ -481,6 +497,7 @@ class Site:
             "title": title,
             "description": description,
             "jsonld": jsonld,
+            "image": image or "concrete-dataset",
             "alternates": alternates,
             "other": other if other is not None else ("" if lang == "zh" else "zh/"),
         }
@@ -531,8 +548,6 @@ def main():
     shutil.rmtree(DIST, ignore_errors=True)
     shutil.copytree(HERE / "static", DIST)
     site = Site()
-    svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 24 96 96">{site.cube}</svg>'
-    (DIST / "favicon.svg").write_text(svg, encoding="utf-8")
     shutil.copy(ROOT / "llms.txt", DIST / "llms.txt")
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -550,14 +565,14 @@ def main():
 
     # home, English and Chinese
     name = "ConcreteBench: the largest open concrete compressive strength dataset"
-    whole = dataset_ref(name, fill(content.HOME["en"], n)["lead"], SITE)
-    parts = [dataset_ref(f"{m['h1']} (ConcreteBench)", m["lead"], f"{SITE}{m['slug']}/") for m in materials]
+    whole = dataset_ref(name, fill(content.HOME["en"], n)["summary"], SITE)
+    parts = [dataset_ref(f"{m['dataset']} (ConcreteBench)", m["summary"], f"{SITE}{m['slug']}/") for m in materials]
     for lang, path in (("en", ""), ("zh", "zh/")):
         t = fill(content.HOME[lang], n)
         root, unit = "../" * path.count("/") or "./", content.UI[lang]["records"]
         about = dataset(
             whole["name"],
-            t["lead"],
+            t["summary"],
             SITE,
             keywords,
             alternateName="ConcreteBench",
@@ -565,6 +580,7 @@ def main():
             sameAs=[f"https://doi.org/{DOI}", REPO, HF, KAGGLE, MODELSCOPE, PYPI],
             isBasedOn=[d["doi"] for d in entries],
             hasPart=parts,
+            image=f"{SITE}concrete-dataset.jpg",
         )
         website = {"@type": "WebSite", "name": "ConcreteBench", "url": SITE, "inLanguage": ["en", "zh-CN"]}
         site.write(
@@ -572,7 +588,7 @@ def main():
             path,
             t["title"],
             t["description"],
-            graph(website, about),
+            graph(website, webpage(path, t["title"], "concrete-dataset", about), about),
             lang,
             (("en", ""), ("zh", "zh/"), ("x-default", "")),
             t=t,
@@ -588,15 +604,18 @@ def main():
     for m in materials:
         path = f"{m['slug']}/"
         part = dataset(
-            f"{m['h1']} (ConcreteBench)",
-            m["lead"],
+            f"{m['dataset']} (ConcreteBench)",
+            m["summary"],
             SITE + path,
             [*m["keywords"], "compressive strength", "dataset", "machine learning"],
             isPartOf=whole,
             isBasedOn=[d["doi"] for d in m["deposits"]],
+            image=f"{SITE}{m['slug']}.jpg",
         )
-        jsonld = graph(part, breadcrumbs((m["h1"], path)))
-        site.write("material.html", path, m["title"], m["description"], jsonld, x=m, materials=materials)
+        jsonld = graph(webpage(path, m["title"], m["slug"], part), part, breadcrumbs((m["name"], path)))
+        site.write(
+            "material.html", path, m["title"], m["description"], jsonld, image=m["slug"], x=m, materials=materials
+        )
 
     # the search page, English and Chinese
     filters = {key: search_filter(column, values) for key, _, _, column, values in content.SEARCH_MATERIALS}
@@ -651,7 +670,7 @@ def main():
     both = (("en", "faq/"), ("zh", "zh/faq/"), ("x-default", "faq/"))
     body = document("USAGE.md", "../", pages)
     title = "Load concrete strength data in Python: ConcreteBench usage"
-    about = "Install the loader, load 61,790 concrete strength tests as a pandas table, and split them without leakage."
+    about = "Install the loader, load the concrete strength tests as one pandas table, and split them without leakage."
     site.write("doc.html", "usage/", title, about, graph(breadcrumbs(("Usage", "usage/"))), body=body)
     body = document("FAQ.md", "../", pages)
     title = "Concrete strength dataset FAQ: size, licence, use | ConcreteBench"
