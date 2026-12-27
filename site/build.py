@@ -549,6 +549,7 @@ def main():
     shutil.copytree(HERE / "static", DIST)
     site = Site()
     shutil.copy(ROOT / "llms.txt", DIST / "llms.txt")
+    shutil.copy(ROOT / "docs" / "ConcreteBench.pdf", DIST)
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     quick, bib = fenced(readme, "python", "load_tests"), fenced(readme, "bibtex")
