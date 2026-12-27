@@ -14,7 +14,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/pyproject.toml)
 [![Independent tests: 69,255](https://img.shields.io/badge/independent%20tests-69%2C255-informational)](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#dataset-at-a-glance)
 
-[Website](https://concretedataset.org/) · [Search the tests](https://concretedataset.org/search/) · [Quickstart](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#quickstart-load-the-data-in-python) · [At a glance](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#dataset-at-a-glance) · [Docs](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#documentation) · [FAQ](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/docs/FAQ.md) · [Citation](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#how-to-cite) · [中文](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/docs/README_zh.md)
+[Website](https://concretedataset.org/) · [Search the tests](https://concretedataset.org/search/) · [Paper (PDF)](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/ConcreteBench.pdf) · [Quickstart](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#quickstart-load-the-data-in-python) · [At a glance](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#dataset-at-a-glance) · [Docs](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#documentation) · [FAQ](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/docs/FAQ.md) · [Citation](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/README.md#how-to-cite) · [中文](https://github.com/Elwyn921/ConcreteBench/blob/v1.0.2/docs/README_zh.md)
 
 </div>
 

@@ -15,7 +15,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
 [![Independent tests: 69,255](https://img.shields.io/badge/independent%20tests-69%2C255-informational)](#dataset-at-a-glance)
 
-[Website](https://concretedataset.org/) · [Search the tests](https://concretedataset.org/search/) · [Quickstart](#quickstart-load-the-data-in-python) · [At a glance](#dataset-at-a-glance) · [Docs](#documentation) · [FAQ](docs/FAQ.md) · [Citation](#how-to-cite) · [中文](docs/README_zh.md)
+[Website](https://concretedataset.org/) · [Search the tests](https://concretedataset.org/search/) · [Paper (PDF)](https://github.com/Elwyn921/ConcreteBench/blob/main/docs/ConcreteBench.pdf) · [Quickstart](#quickstart-load-the-data-in-python) · [At a glance](#dataset-at-a-glance) · [Docs](#documentation) · [FAQ](docs/FAQ.md) · [Citation](#how-to-cite) · [中文](docs/README_zh.md)
 
 </div>
 
